@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Admin sign in · KICT Navigator</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="login-page">
+  <span class="blob blob-1"></span>
+  <span class="blob blob-2"></span>
+  <span class="blob blob-3"></span>
+
+  <main class="login-card panel">
+    <a href="index.html" class="login-back"><i class="fas fa-arrow-left"></i> Back to navigator</a>
+
+    <div class="login-head">
+      <span class="brand-mark"><i class="fas fa-user-shield"></i></span>
+      <h1>Admin sign in</h1>
+      <p>Manage places, connections and floor-plan details for KICT Navigator.</p>
+    </div>
+
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label for="username">Username</label>
+        <div class="search-wrapper">
+          <i class="fas fa-user field-icon"></i>
+          <input class="input" id="username" name="username" autocomplete="username" required autofocus>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="search-wrapper">
+          <i class="fas fa-lock field-icon"></i>
+          <input class="input" id="password" name="password" type="password" autocomplete="current-password" required>
+          <button type="button" class="reveal" id="reveal" aria-label="Show password"><i class="fas fa-eye"></i></button>
+        </div>
+      </div>
+
+      <p id="loginError" class="form-error" role="alert" hidden></p>
+
+      <button class="btn-primary" id="loginBtn" type="submit">
+        <i class="fas fa-right-to-bracket"></i> Sign in
+      </button>
+    </form>
+  </main>
+
+<script>
+  const form = document.getElementById("loginForm");
+  const errorBox = document.getElementById("loginError");
+  const button = document.getElementById("loginBtn");
+  const password = document.getElementById("password");
+
+  fetch("/admin/auth/me").then(r => r.json()).then(me => {
+    if (me.authenticated) location.replace("/admin.html");
+  });
+
+  document.getElementById("reveal").onclick = () => {
+    password.type = password.type === "password" ? "text" : "password";
+  };
+
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    errorBox.hidden = true;
+    button.disabled = true;
+    button.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Signing in…';
+
+    try {
+      const res = await fetch("/admin/auth/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username: form.username.value.trim(), password: password.value })
+      });
+      const data = await res.json();
+
+      if (!res.ok) throw new Error(data.error || "Could not sign in.");
+      location.replace("/admin.html");
+    } catch (err) {
+      errorBox.textContent = err.message;
+      errorBox.hidden = false;
+      button.disabled = false;
+      button.innerHTML = '<i class="fas fa-right-to-bracket"></i> Sign in';
+      password.select();
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Admin · KICT Navigator</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="admin-page">
+
+  <header class="topbar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><i class="fas fa-compass"></i></span>
+      <span>KICT <strong>Navigator</strong></span>
+      <span class="admin-badge">Admin</span>
+    </a>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="editor" role="tab"><i class="fas fa-draw-polygon"></i> <span>Map editor</span></button>
+      <button class="tab" data-tab="places" role="tab"><i class="fas fa-location-dot"></i> <span>Places</span></button>
+      <button class="tab" data-tab="issues" role="tab"><i class="fas fa-triangle-exclamation"></i> <span>Issues</span><b class="tab-badge" id="issueBadge" hidden>0</b></button>
+      <button class="tab" data-tab="settings" role="tab"><i class="fas fa-gear"></i> <span>Settings</span></button>
+    </nav>
+
+    <div class="top-actions">
+      <a class="btn-ghost" href="index.html" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View site</a>
+      <button class="btn-ghost" id="logoutBtn"><i class="fas fa-right-from-bracket"></i> <span id="meName">Sign out</span></button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+
+    <!-- ===== MAP EDITOR ===== -->
+    <section id="tab-editor" class="tab-panel">
+      <div class="editor-grid">
+
+        <div class="panel editor-panel">
+          <div class="editor-toolbar">
+            <div class="floor-bar" id="edFloors"></div>
+
+            <div class="segmented tools" id="edTools">
+              <button class="tool active" data-tool="select" title="Select and drag points"><i class="fas fa-arrow-pointer"></i> Select</button>
+              <button class="tool" data-tool="add" title="Click the map to add a point"><i class="fas fa-circle-plus"></i> Add point</button>
+              <button class="tool" data-tool="connect" title="Click two points to connect them"><i class="fas fa-link"></i> Connect</button>
+            </div>
+
+            <div class="toggles">
+              <label class="check"><input type="checkbox" id="optLabels" checked> Labels</label>
+              <label class="check"><input type="checkbox" id="optEdges" checked> Connections</label>
+            </div>
+          </div>
+
+          <div class="ed-viewport" id="edViewport">
+            <div class="ed-stage" id="edStage">
+              <img id="edImg" alt="Floor plan" draggable="false">
+              <svg id="edSvg" aria-hidden="false"></svg>
+            </div>
+
+            <div class="map-controls">
+              <button type="button" id="edZoomIn" title="Zoom in"><i class="fas fa-plus"></i></button>
+              <button type="button" id="edZoomOut" title="Zoom out"><i class="fas fa-minus"></i></button>
+              <button type="button" id="edFit" title="Fit to screen"><i class="fas fa-expand"></i></button>
+            </div>
+            <div class="zoom-badge" id="edZoom">100%</div>
+          </div>
+
+          <div class="editor-hint" id="edHint"></div>
+        </div>
+
+        <aside class="panel inspector" id="inspector"></aside>
+      </div>
+    </section>
+
+    <!-- ===== PLACES ===== -->
+    <section id="tab-places" class="tab-panel" hidden>
+      <div class="stats" id="stats"></div>
+
+      <div class="panel health" id="health"></div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2><i class="fas fa-location-dot"></i> All places</h2>
+          <input class="input compact" id="placeSearch" type="search" placeholder="Search places…">
+          <select class="input compact" id="placeFloor"></select>
+          <select class="input compact" id="placeType"></select>
+          <button class="btn-primary compact" id="addPlaceBtn"><i class="fas fa-plus"></i> Add place</button>
+        </div>
+        <div class="table-wrap">
+          <table class="places-table">
+            <thead>
+              <tr><th>Name</th><th>Level</th><th>Block</th><th>Type</th><th>Links</th><th>Photo</th><th></th></tr>
+            </thead>
+            <tbody id="placesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ISSUES ===== -->
+    <section id="tab-issues" class="tab-panel" hidden>
+      <div class="stats" id="issueStats"></div>
+
+      <div class="issues-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <h2><i class="fas fa-triangle-exclamation"></i> Reported problems</h2>
+            <div class="segmented filters" id="issueFilters">
+              <button class="tool active" data-filter="active">Active</button>
+              <button class="tool" data-filter="review">Needs review</button>
+              <button class="tool" data-filter="closed">Closed</button>
+            </div>
+          </div>
+          <div id="issueList" class="issue-list"></div>
+        </div>
+
+        <form class="panel" id="issueForm">
+          <div class="panel-head"><h2><i class="fas fa-bullhorn"></i> Raise a problem</h2></div>
+          <div class="card-pad">
+            <p class="muted">Staff reports are confirmed straight away, and routes will avoid blocked places.</p>
+            <div class="field"><label for="issuePlace">Where</label>
+              <select class="input plain" id="issuePlace" required></select></div>
+            <div class="field"><label for="issueKind">What</label>
+              <select class="input plain" id="issueKind" required></select></div>
+            <div class="field"><label for="issueNote">Details (shown publicly)</label>
+              <textarea class="input plain" id="issueNote" maxlength="280" placeholder="e.g. Lift maintenance until 5 pm"></textarea></div>
+            <div class="field"><label for="issueHours">Show for</label>
+              <select class="input plain" id="issueHours">
+                <option value="2">2 hours</option><option value="8">8 hours</option>
+                <option value="24" selected>1 day</option><option value="72">3 days</option>
+                <option value="168">1 week</option><option value="0">Until I resolve it</option>
+              </select></div>
+            <button class="btn-primary" type="submit"><i class="fas fa-bullhorn"></i> Publish warning</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== SETTINGS ===== -->
+    <section id="tab-settings" class="tab-panel" hidden>
+      <div class="settings-grid">
+
+        <form class="panel settings-card" id="pwForm">
+          <div class="panel-head"><h2><i class="fas fa-key"></i> Change password</h2></div>
+          <div class="card-pad">
+            <div class="field"><label for="pwCurrent">Current password</label>
+              <input class="input plain" id="pwCurrent" type="password" autocomplete="current-password" required></div>
+            <div class="field"><label for="pwNew">New password (min. 8 characters)</label>
+              <input class="input plain" id="pwNew" type="password" autocomplete="new-password" minlength="8" required></div>
+            <div class="field"><label for="pwConfirm">Confirm new password</label>
+              <input class="input plain" id="pwConfirm" type="password" autocomplete="new-password" required></div>
+            <p class="form-error" id="pwError" hidden></p>
+            <button class="btn-primary" type="submit"><i class="fas fa-floppy-disk"></i> Update password</button>
+          </div>
+        </form>
+
+        <div class="panel settings-card">
+          <div class="panel-head"><h2><i class="fas fa-users-gear"></i> Administrators</h2></div>
+          <div class="card-pad">
+            <ul class="links-list admin-list" id="adminList"></ul>
+
+            <form id="addAdminForm" class="add-admin" autocomplete="off">
+              <div class="section-label">Add an administrator</div>
+              <div class="row">
+                <div class="field"><label for="newAdminName">Username</label>
+                  <input class="input plain" id="newAdminName" required minlength="3" maxlength="30" placeholder="e.g. siti.a"></div>
+                <div class="field"><label for="newAdminPass">Password (min. 8)</label>
+                  <input class="input plain" id="newAdminPass" type="password" required minlength="8" autocomplete="new-password"></div>
+              </div>
+              <button class="btn-primary" type="submit"><i class="fas fa-user-plus"></i> Add admin</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="panel settings-card">
+          <div class="panel-head"><h2><i class="fas fa-box-archive"></i> Backup</h2></div>
+          <div class="card-pad">
+            <p class="muted">Download everything — points, connections and place details — as one JSON file.
+              The original <code>nodes.json</code> is also kept once as <code>nodes.backup.json</code> the first time you save.</p>
+            <a class="btn-primary" href="/admin/api/export"><i class="fas fa-download"></i> Download backup</a>
+          </div>
+        </div>
+
+        <div class="panel settings-card">
+          <div class="panel-head"><h2><i class="fas fa-circle-info"></i> How it works</h2></div>
+          <div class="card-pad how">
+            <p><b>Points</b> are spots on a floor plan. Join them with <b>connections</b> and the app finds routes along them.</p>
+            <p>Turn a point into a <b>place</b> to make it searchable, and give it a photo and details.</p>
+            <p>Elevator / stairs points must have <code>Elevator</code> / <code>Stairs</code> in their ID, and need a connection to the matching point on the next level.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="plan.js"></script>
+<script src="search.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

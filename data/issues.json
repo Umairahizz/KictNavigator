@@ -1,0 +1,37 @@
+[
+  {
+    "id": "12a6091049f7",
+    "locationId": "L4D_Stairs_L",
+    "label": "Stairs – Block D",
+    "floor": 4,
+    "kind": "blocked",
+    "note": "",
+    "status": "reported",
+    "source": "user",
+    "reporters": [
+      "bdd0d7d770058075"
+    ],
+    "fixedBy": [],
+    "createdAt": 1795668365182,
+    "updatedAt": 1795668365182,
+    "expiresAt": 1795711565182
+  },
+  {
+    "id": "7c4b980e4f89",
+    "locationId": "L5D_TR02",
+    "label": "ICT TL D5-02",
+    "floor": 5,
+    "kind": "maintenance",
+    "note": "",
+    "status": "dismissed",
+    "source": "user",
+    "reporters": [
+      "bdd0d7d770058075"
+    ],
+    "fixedBy": [],
+    "createdAt": 1795673384231,
+    "updatedAt": 1795673653876,
+    "expiresAt": 1795716584231,
+    "resolvedBy": "nis"
+  }
+]
