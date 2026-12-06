@@ -88,6 +88,27 @@ function saveIssues() {
   issues = issues.filter(i => isActive(i) || i.updatedAt > cutoff);
   fs.writeFileSync(ISSUES_FILE + ".tmp", JSON.stringify(issues, null, 2));
   fs.renameSync(ISSUES_FILE + ".tmp", ISSUES_FILE);
+  persistIssuesToMongo();
+}
+
+// Optional cloud persistence: set MONGODB_URI (e.g. MongoDB Atlas free tier) so reports
+// survive restarts/redeploys on hosts without a disk. Without it, issues.json is used.
+let issuesCol = null;
+function persistIssuesToMongo() {
+  if (!issuesCol) return;
+  issuesCol.replaceOne({ _id: "issues" }, { _id: "issues", list: issues }, { upsert: true })
+    .catch(e => console.error("Mongo save failed:", e.message));
+}
+async function initMongo() {
+  if (!process.env.MONGODB_URI) return;
+  const { MongoClient } = require("mongodb");
+  const client = new MongoClient(process.env.MONGODB_URI);
+  await client.connect();
+  issuesCol = client.db(process.env.MONGODB_DB || "kict").collection("store");
+  const doc = await issuesCol.findOne({ _id: "issues" });
+  if (doc) issues = doc.list;
+  else persistIssuesToMongo(); // first run: seed from local file
+  console.log(`Issues loaded from MongoDB (${issues.length})`);
 }
 
 const isActive = issue =>
@@ -781,6 +802,8 @@ app.use((err, req, res, next) => {
   bad(res, "Something went wrong on the server.", 500);
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running at http://localhost:${PORT}`);
-});
+initMongo()
+  .catch(e => { console.error("MongoDB unavailable, using local file:", e.message); issuesCol = null; })
+  .then(() => app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
+  }));
