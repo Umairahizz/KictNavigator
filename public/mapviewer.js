@@ -81,6 +81,7 @@ function createMapViewer(wrapper, floorKey, route) {
   let smoothTimer = 0;
   let pendingFit = null;
   let touched = false;   // true once the visitor has moved or zoomed the map
+  let autoFit = null;    // route box framed automatically; re-applied when the level becomes visible/resized
 
   /* ----- View transform ----- */
 
@@ -115,6 +116,7 @@ function createMapViewer(wrapper, floorKey, route) {
   // Zoom keeping the point (px, py), in viewport coordinates, fixed.
   function zoomAt(factor, px, py, smooth) {
     touched = true;
+    autoFit = null;
     const next = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, view.scale * factor));
     const ratio = next / view.scale;
     view.x = px - (px - view.x) * ratio;
@@ -137,6 +139,7 @@ function createMapViewer(wrapper, floorKey, route) {
   }
 
   function home(smooth) {
+    autoFit = null;
     const w = viewport.clientWidth;
     const h = viewport.clientHeight;
 
@@ -158,6 +161,7 @@ function createMapViewer(wrapper, floorKey, route) {
     }
     pendingFit = null;
     touched = true;
+    autoFit = box;
 
     const fw = Math.max((box.maxX - box.minX) / canvas.width, 0.02);
     const fh = Math.max((box.maxY - box.minY) / canvas.height * (stageHeight() / vh), 0.02);
@@ -178,6 +182,7 @@ function createMapViewer(wrapper, floorKey, route) {
     if (!vw || !vh) return;
 
     touched = true;
+    autoFit = null;
     view.scale = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, scale));
     view.x = vw * anchorX - (point.x / canvas.width) * vw * view.scale;
     view.y = vh * anchorY - (point.y / canvas.height) * stageHeight() * view.scale;
@@ -279,6 +284,7 @@ function createMapViewer(wrapper, floorKey, route) {
 
     dragMoved = true;
     touched = true;
+    autoFit = null;
     viewport.classList.add("dragging");
     view.x += dx;
     view.y += dy;
@@ -306,6 +312,7 @@ function createMapViewer(wrapper, floorKey, route) {
   // Re-layout when the viewport size changes (also fires when it first becomes visible).
   new ResizeObserver(() => {
     if (pendingFit) fitTo(pendingFit);
+    else if (autoFit) fitTo(autoFit);
     else if (!touched && !route) home(false);   // rotated phone, resized window...
     else apply();
   }).observe(viewport);
