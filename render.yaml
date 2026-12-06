@@ -1,0 +1,16 @@
+# Render Blueprint - free plan.
+# Free plan has no persistent disk: admin edits and visitor reports reset on restart/deploy.
+# Edit the map locally, then commit + push to redeploy.
+services:
+  - type: web
+    name: kict-navigator
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        sync: false   # Render asks you for this on first deploy; never put the password here
