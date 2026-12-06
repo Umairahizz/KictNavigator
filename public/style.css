@@ -13,7 +13,7 @@
   --ok: #76906a;
   --danger: #a2594a;
   --radius: 18px;
-  --radius-sm: 12px;
+  --radius-sm: 13px;
   --shadow: 0 1px 2px rgba(57, 46, 38, 0.05), 0 12px 32px rgba(57, 46, 38, 0.07);
   --shadow-lg: 0 18px 50px rgba(57, 46, 38, 0.22);
 }
@@ -2511,3 +2511,21 @@ button.rs-floor:hover { transform: translateY(-1px); }
 
 /* Room names that spill past a small room keep a light outline so they stay readable. */
 .plan-room text.plan-label-halo { paint-order: stroke; stroke: #fbf8f1; stroke-width: 3.5px; stroke-linejoin: round; }
+
+
+/* QR "You are here" banner */
+.qr-banner{display:flex;align-items:center;gap:10px;padding:10px 12px;margin-bottom:12px;border-radius:12px;
+  background:#e8f5ee;color:#14532d;border:1px solid #b7e0c7;font-size:.9rem}
+.qr-banner[hidden]{display:none}
+.qr-banner.error{background:#fdecec;color:#7f1d1d;border-color:#f3b8b8}
+.qr-banner span{flex:1}
+.qr-banner button{border:0;background:transparent;color:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+
+/* In-page QR scanner */
+.scan-btn{margin-left:8px;padding:2px 10px;border:1px solid currentColor;border-radius:999px;background:transparent;
+  color:inherit;font:inherit;font-size:.78rem;font-weight:700;cursor:pointer}
+.scan-modal{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.8);display:flex;align-items:center;justify-content:center;padding:16px}
+.scan-modal[hidden]{display:none}
+.scan-box{width:min(420px,100%);background:#111;color:#fff;border-radius:16px;padding:12px;text-align:center}
+.scan-box video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#000}
+.scan-close{margin-top:8px;padding:10px 20px;border:0;border-radius:10px;font-weight:700;cursor:pointer}

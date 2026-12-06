@@ -90,6 +90,7 @@ function showTab(name) {
   if (name === "editor") requestAnimationFrame(() => { applyView(); renderOverlay(); });
   if (name === "places") renderPlaces();
   if (name === "issues") loadAdminIssues();
+  if (name === "qr") loadQr();
 }
 
 document.querySelectorAll(".tab").forEach(tab => { tab.onclick = () => showTab(tab.dataset.tab); });
@@ -1137,3 +1138,44 @@ function refreshAll() {
   setFloor(state.floor);
   renderPlaces();
 })();
+
+
+/* ---------- QR codes ---------- */
+
+const qrEsc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+async function loadQr() {
+  try {
+    const data = await api("GET", "/admin/api/qr");
+    $("qrBase").value = data.baseUrl;
+    $("qrBase").placeholder = data.effectiveBase;
+    $("qrBaseNote").textContent = data.baseUrl ? "" : `Using ${data.effectiveBase} (this server). Set the real address before printing.`;
+
+    $("qrTable").innerHTML = `<thead><tr><th>Code</th><th>Block</th><th>Level</th><th>Starting point (node)</th><th>Link</th><th></th></tr></thead><tbody>` +
+      data.codes.map(c => `<tr>
+        <td><strong>${qrEsc(c.id)}</strong>${c.error ? `<div class="hint" style="color:#b91c1c">${qrEsc(c.error)}</div>` : ""}</td>
+        <td>${qrEsc(c.block)}</td><td>${c.floor}</td>
+        <td><select data-qr="${qrEsc(c.id)}">${c.candidates.map(n =>
+          `<option value="${qrEsc(n.id)}" ${n.id === c.nodeId ? "selected" : ""}>${qrEsc(n.label)} (${qrEsc(n.id)})</option>`).join("")}</select>
+          ${c.custom ? `<button class="tool" data-reset="${qrEsc(c.id)}" title="Back to automatic">Reset</button>` : ""}</td>
+        <td><a href="${qrEsc(c.url)}" target="_blank" rel="noopener">${qrEsc(c.url)}</a></td>
+        <td><a class="tool" href="/admin/api/qr/${qrEsc(c.id)}/image.png">PNG</a>
+            <a class="tool" href="/admin/api/qr/${qrEsc(c.id)}/image.svg">SVG</a>
+            <a class="tool" href="/admin/api/qr-sheet?ids=${qrEsc(c.id)}" target="_blank">Print</a></td>
+      </tr>`).join("") + "</tbody>";
+
+    $("qrTable").querySelectorAll("select[data-qr]").forEach(sel => sel.onchange = async () => {
+      try { await api("PUT", "/admin/api/qr/" + sel.dataset.qr, { nodeId: sel.value }); toast("Saved."); loadQr(); }
+      catch (err) { toast(err.message, "error"); loadQr(); }
+    });
+    $("qrTable").querySelectorAll("[data-reset]").forEach(b => b.onclick = async () => {
+      await api("DELETE", "/admin/api/qr/" + b.dataset.reset); loadQr();
+    });
+  } catch (err) { toast(err.message, "error"); }
+}
+
+$("qrBaseForm").onsubmit = async e => {
+  e.preventDefault();
+  try { await api("PUT", "/admin/api/qr-settings", { baseUrl: $("qrBase").value }); toast("Saved."); loadQr(); }
+  catch (err) { toast(err.message, "error"); }
+};

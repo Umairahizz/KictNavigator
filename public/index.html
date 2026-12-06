@@ -67,9 +67,11 @@
           <h2><i class="fas fa-route"></i> Plan your route</h2>
         </div>
 
+        <div id="qrBanner" class="qr-banner" hidden role="status"></div>
+
         <div class="locations">
           <div class="field">
-            <label for="startSearch">From</label>
+            <label for="startSearch">From <button type="button" class="scan-btn" id="scanBtn" onclick="openQrScanner()"><i class="fas fa-qrcode"></i> Scan QR</button></label>
             <div class="search-wrapper">
               <i class="fas fa-circle-dot field-icon dot-from"></i>
               <input type="text" id="startSearch" class="input" placeholder="Search start location"
@@ -175,6 +177,15 @@
 
   <footer class="footer">KICT Indoor Navigation · Final Year Project</footer>
 
+<div id="scanModal" class="scan-modal" hidden role="dialog" aria-label="Scan a QR code">
+  <div class="scan-box">
+    <video id="scanVideo" playsinline muted></video>
+    <p id="scanMsg">Point the camera at a KICT QR code.</p>
+    <button type="button" class="scan-close" onclick="closeQrScanner()">Cancel</button>
+  </div>
+</div>
+
+<script src="/vendor/jsQR.js"></script>
 <script src="plan.js"></script>
 <script src="search.js"></script>
 <script src="script.js"></script>

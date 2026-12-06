@@ -7,9 +7,26 @@ const dijkstra = require("./graph");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const DATA_DIR = path.join(__dirname, "data");
 const PUBLIC_DIR = path.join(__dirname, "public");
-const PHOTO_DIR = path.join(PUBLIC_DIR, "photos");
+// On a host with a persistent disk, set DATA_DIR to a folder on that disk.
+// Data and photos live there; the bundled copies seed it on first run.
+const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(__dirname, "data");
+const PHOTO_DIR = process.env.DATA_DIR ? path.join(DATA_DIR, "photos") : path.join(PUBLIC_DIR, "photos");
+
+function seedDir(from, to) {
+  if (path.resolve(from) === path.resolve(to) || !fs.existsSync(from)) return;
+  fs.mkdirSync(to, { recursive: true });
+  for (const e of fs.readdirSync(from, { withFileTypes: true })) {
+    const dest = path.join(to, e.name);
+    if (fs.existsSync(dest)) continue;
+    if (e.isDirectory()) seedDir(path.join(from, e.name), dest);
+    else fs.copyFileSync(path.join(from, e.name), dest);
+  }
+}
+if (process.env.DATA_DIR) {
+  seedDir(path.join(__dirname, "data"), DATA_DIR);
+  seedDir(path.join(PUBLIC_DIR, "photos"), PHOTO_DIR);
+}
 const NODES_FILE = path.join(DATA_DIR, "nodes.json");
 const LOCATIONS_FILE = path.join(DATA_DIR, "locations.json");
 const PLANS_FILE = path.join(DATA_DIR, "plans.json");
@@ -453,6 +470,9 @@ app.use("/admin/api", requireAdmin, api);
 
 api.get("/data", (req, res) => res.json(snapshot()));
 
+/* ---- QR "You are here" codes (see qr.js) ---- */
+require("./qr")({ app, api, building, dataDir: DATA_DIR, readJSON, writeJSON, bad, text });
+
 /* ---- reported issues ---- */
 
 api.get("/issues", (req, res) => {
@@ -750,6 +770,8 @@ api.delete("/admins/:user", (req, res) => {
 
 /* ---------- Static files & errors ---------- */
 
+app.use("/photos", express.static(PHOTO_DIR));
+app.get("/vendor/jsQR.js", (req, res) => res.sendFile(path.join(__dirname, "node_modules/jsqr/dist/jsQR.js")));
 app.use(express.static(PUBLIC_DIR));
 
 app.use((err, req, res, next) => {

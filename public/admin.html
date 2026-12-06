@@ -27,6 +27,7 @@
       <button class="tab active" data-tab="editor" role="tab"><i class="fas fa-draw-polygon"></i> <span>Map editor</span></button>
       <button class="tab" data-tab="places" role="tab"><i class="fas fa-location-dot"></i> <span>Places</span></button>
       <button class="tab" data-tab="issues" role="tab"><i class="fas fa-triangle-exclamation"></i> <span>Issues</span><b class="tab-badge" id="issueBadge" hidden>0</b></button>
+      <button class="tab" data-tab="qr" role="tab"><i class="fas fa-qrcode"></i> <span>QR codes</span></button>
       <button class="tab" data-tab="settings" role="tab"><i class="fas fa-gear"></i> <span>Settings</span></button>
     </nav>
 
@@ -140,6 +141,25 @@
             <button class="btn-primary" type="submit"><i class="fas fa-bullhorn"></i> Publish warning</button>
           </div>
         </form>
+      </div>
+    </section>
+
+    <!-- ===== QR CODES ===== -->
+    <section id="tab-qr" class="tab-panel" hidden>
+      <div class="panel">
+        <div class="panel-head">
+          <h2><i class="fas fa-qrcode"></i> “You are here” QR codes</h2>
+          <a class="btn-primary" href="/admin/api/qr-sheet" target="_blank"><i class="fas fa-print"></i> Print all</a>
+        </div>
+        <p class="hint">One code per block and level. Each opens the navigator with that point already set as the starting location.
+          Elevator points are only offered for Blocks B and D.</p>
+        <form id="qrBaseForm" class="qr-base">
+          <label>Public address printed in the codes
+            <input class="input" id="qrBase" placeholder="https://your-site.example"></label>
+          <button class="btn-primary" type="submit">Save</button>
+          <small id="qrBaseNote"></small>
+        </form>
+        <div class="table-wrap"><table class="places-table" id="qrTable"></table></div>
       </div>
     </section>
 

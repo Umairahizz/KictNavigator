@@ -59,6 +59,7 @@ window.addEventListener("DOMContentLoaded", async () => {
   const placeCount = $("placeCount");
   if (placeCount && LOCATIONS.length) placeCount.textContent = `${LOCATIONS.length} places`;
   renderInitialFloorMaps();
+  applyScannedQr();
 
   document.querySelectorAll('input[name="routePreference"]').forEach(radio => {
     radio.addEventListener("change", () => {
@@ -733,4 +734,111 @@ function clearRoute() {
       <i class="fas fa-signs-post"></i>
       <p>Choose a start and destination, then press <strong>Find route</strong>.</p>
     </div>`);
+}
+
+
+/* ---------- QR "You are here" ---------- */
+
+// A QR code opens  /?qr=KICT-A4 : look the code up, then fill in the From box.
+// If anything is wrong the normal search boxes still work.
+async function applyScannedQr() {
+  const id = new URLSearchParams(location.search).get("qr");
+  if (!id) return;
+  const banner = $("qrBanner");
+  const show = (html, error) => { banner.innerHTML = html; banner.classList.toggle("error", !!error); banner.hidden = false; };
+
+  try {
+    const res = await fetch("/api/qr/" + encodeURIComponent(id));
+    if (!res.ok) throw new Error();
+    const qr = await res.json();
+    const place = LOCATIONS.find(l => l.id === qr.nodeId) ||
+      { id: qr.nodeId, label: qr.label, floor: qr.floor, block: qr.block };
+
+    selectLocation("start", place);
+    show(`<i class="fas fa-location-crosshairs"></i> <span><strong>You are here:</strong> Block ${escapeHtml(qr.block)}, Level ${qr.floor} (${escapeHtml(qr.position.toLowerCase())}). Now choose where you want to go.</span>
+          <button type="button" onclick="changeScannedStart()">Not here?</button>`);
+    $("endSearch").focus({ preventScroll: true });
+  } catch {
+    show(`<i class="fas fa-circle-exclamation"></i> <span>That QR code was not recognised. Please search for your starting point below.</span>`, true);
+  }
+}
+
+function changeScannedStart() {
+  $("qrBanner").hidden = true;
+  $("startSearch").value = "";
+  $("startSearch").focus();
+  searchLocation("start");
+}
+
+
+/* ---------- Built-in QR scanner ---------- */
+
+let scanStream = null;
+
+async function openQrScanner() {
+  const modal = $("scanModal"), video = $("scanVideo"), msg = $("scanMsg");
+  msg.textContent = "Point the camera at a KICT QR code.";
+
+  if (!navigator.mediaDevices?.getUserMedia) {
+    alert("Camera scanning needs a secure (https) connection. You can also scan with your phone's normal camera, or search for your start below.");
+    return;
+  }
+
+  try {
+    scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
+  } catch {
+    alert("Could not use the camera. Allow camera access, or search for your start below.");
+    return;
+  }
+
+  modal.hidden = false;
+  video.srcObject = scanStream;
+  await video.play().catch(() => {});
+
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  const detector = "BarcodeDetector" in window ? new BarcodeDetector({ formats: ["qr_code"] }) : null;
+
+  const tick = async () => {
+    if (!scanStream) return;
+    if (video.readyState >= 2 && video.videoWidth) {
+      let value = "";
+      try {
+        if (detector) {
+          const found = await detector.detect(video);
+          value = found[0]?.rawValue || "";
+        } else {
+          canvas.width = video.videoWidth;
+          canvas.height = video.videoHeight;
+          ctx.drawImage(video, 0, 0);
+          const img = ctx.getImageData(0, 0, canvas.width, canvas.height);
+          value = jsQR(img.data, img.width, img.height)?.data || "";
+        }
+      } catch { /* try the next frame */ }
+
+      const id = qrIdFrom(value);
+      if (id) {
+        closeQrScanner();
+        history.replaceState(null, "", "?qr=" + encodeURIComponent(id));
+        return applyScannedQr();
+      }
+      if (value) msg.textContent = "That is not a KICT navigator code. Try another.";
+    }
+    setTimeout(() => requestAnimationFrame(tick), 150);
+  };
+  tick();
+}
+
+// Accepts the full link printed in the code, or just the code id.
+function qrIdFrom(value) {
+  if (!value) return "";
+  try { const id = new URL(value).searchParams.get("qr"); if (id) return id; } catch { /* not a link */ }
+  return /^KICT-[A-Z]\d$/i.test(value.trim()) ? value.trim() : "";
+}
+
+function closeQrScanner() {
+  if (scanStream) scanStream.getTracks().forEach(t => t.stop());
+  scanStream = null;
+  $("scanVideo").srcObject = null;
+  $("scanModal").hidden = true;
 }
