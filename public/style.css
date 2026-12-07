@@ -541,8 +541,8 @@ h1, h2, h4, p { margin: 0; }
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 12px 16px;
-  font-size: 14px;
+  padding: 14px 18px;
+  font-size: 17px;
   font-weight: 700;
   border-bottom: 1px solid var(--line);
   background: var(--surface-2);
@@ -1306,10 +1306,10 @@ body.accessibility-mode .btn-ghost { font-size: 15px; padding: 10px 14px; }
 /* Earthy base + a supporting cast: sky, sage, honey, clay, plum. */
 
 :root {
-  --c-sky: #5f8892;
-  --c-sage: #6f865f;
-  --c-honey: #a9782a;
-  --c-clay: #a8604a;
+  --c-sky: #4a727c;
+  --c-sage: #586f49;
+  --c-honey: #8f6320;
+  --c-clay: #9a5340;
   --c-plum: #7a5f6e;
   --on-color: #ffffff;
 }
@@ -1790,7 +1790,7 @@ body { min-height: 100dvh; overflow-x: hidden; }
   .floor-bar { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
   .maps-head > .btn-ghost { margin-left: auto; }
   #mapsContainer { padding: 10px; }
-  .map-title { padding: 10px 12px; font-size: 13px; }
+  .map-title { padding: 12px 14px; font-size: 15px; }
 
   .map-viewport { height: clamp(340px, 62dvh, 560px); }
   .map-controls { top: 10px; right: 10px; }
@@ -1947,10 +1947,13 @@ body { min-height: 100dvh; overflow-x: hidden; }
 /* ============ Reported issues ============ */
 
 :root {
-  --warn: #c98a1d;
+  --warn: #a86f0f;
   --warn-soft: color-mix(in srgb, #e0a82e 18%, var(--surface));
-  --bad: #c4505a;
+  --bad: #b03d48;
   --bad-soft: color-mix(in srgb, #c4505a 14%, var(--surface));
+}
+@media (prefers-color-scheme: dark) {
+  :root { --warn: #e0a82e; --bad: #e0707a; }
 }
 
 /* Top bar button */
@@ -2550,3 +2553,107 @@ button.rs-floor:hover { transform: translateY(-1px); }
   .topbar .brand .brand-mark,
   .topbar .brand > span:not(.admin-badge) { display: none; }   /* phones: the logo alone, so the nav fits */
 }
+
+
+/* ---------- Accessibility extras ---------- */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 1000;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--ink, #2b221b);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link { min-height: 44px; display: inline-flex; align-items: center; }
+.skip-link:focus { top: 12px; }
+
+/* A visible focus ring for keyboard users on every control. */
+a:focus-visible, button:focus-visible, [role="button"]:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--c-sky, #4a86a8);
+  outline-offset: 2px;
+}
+#main:focus { outline: none; }
+
+.stepfree-badge {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 10px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--c-sage, #6a8f6a) 55%, transparent);
+  background: color-mix(in srgb, var(--c-sage, #6a8f6a) 14%, var(--surface, #fff));
+  color: var(--ink);
+  line-height: 1.4;
+}
+.stepfree-badge i { font-size: 20px; margin-top: 2px; color: var(--c-sage, #4f7a54); }
+.stepfree-badge small { color: var(--muted); font-size: 0.85em; }
+
+
+/* ---------- Visual accessibility: text size, high contrast, shapes, tap targets ---------- */
+
+/* Text size: scales the planner, directions, header and footer (the map has its own zoom). */
+body.text-lg .topbar, body.text-lg .hero-inner, body.text-lg .layout > aside, body.text-lg .footer { zoom: 1.15; }
+body.text-xl .topbar, body.text-xl .hero-inner, body.text-xl .layout > aside, body.text-xl .footer { zoom: 1.3; }
+
+.a11y-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 2px; }
+.a11y-row .label { color: var(--muted); font-size: 13px; font-weight: 700; margin-right: 2px; }
+.textsize { display: inline-flex; border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; }
+.textsize button {
+  min-width: 46px; min-height: 44px; padding: 0 10px;
+  border: 0; background: transparent; color: var(--ink);
+  font: 700 15px "Plus Jakarta Sans", sans-serif; cursor: pointer;
+}
+.textsize button + button { border-left: 1.5px solid var(--line); }
+.textsize button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+
+/* High contrast: black on white, thick borders, always-visible outlines, darker route. */
+body.high-contrast {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #ffffff;
+  --ink: #000000; --muted: #1a1a1a; --line: #000000;
+  --accent: #000000; --accent-ink: #ffffff; --accent-soft: #e8e8e8;
+  --c-sky: #00455c; --c-sage: #1d5420; --c-honey: #6b4300; --c-clay: #7a2e18; --c-plum: #5a2d4a;
+  --warn: #7a4a00; --bad: #8f1d28;
+  color-scheme: light;
+  background: #fff;
+}
+body.high-contrast .panel, body.high-contrast .input, body.high-contrast .chip,
+body.high-contrast .btn-ghost, body.high-contrast .route-choice, body.high-contrast .floor-bar,
+body.high-contrast .map-wrapper, body.high-contrast .route-summary, body.high-contrast .stepfree-badge {
+  border: 2px solid #000;
+  box-shadow: none;
+}
+body.high-contrast a { text-decoration: underline; }
+body.high-contrast .hero p, body.high-contrast .hero .eyebrow, body.high-contrast .hero-chips span { color: #fff; }
+body.high-contrast .map-viewport { --route: #004d1a; }
+body.high-contrast .route-line { stroke-width: 8px; }
+body.high-contrast .route-casing { stroke: #fff; stroke-width: 15px; }
+body.high-contrast .marker-label { color: #000; -webkit-text-stroke: 4px #fff; }
+body.high-contrast :focus-visible { outline: 4px solid #000; outline-offset: 3px; box-shadow: 0 0 0 7px #fff; }
+
+/* Issue badges: shape as well as colour. Reported = circle + dashed pulse; confirmed = rounded square + solid pulse. */
+.issue-badge.confirmed { border-radius: 9px; }
+.issue-badge.confirmed::after { border-radius: 13px; }
+.issue-badge:not(.confirmed)::after { border-style: dashed; }
+.issue-badge::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; }   /* 46px tap area */
+
+/* Tap targets of at least 44px on phones and touch screens. */
+@media (max-width: 960px), (pointer: coarse) {
+  .map-controls button { width: 44px; height: 44px; }
+  .floor-side-btn, .chip, .btn-ghost, .route-choice, .nav-report, .topnav a, .swap-btn, .scan-btn, .transfer-bubble { min-height: 44px; }
+  .floor-side-btn { min-width: 46px; }
+  .swap-btn { min-width: 44px; }
+  .block-bar button, .map-jump button, .scan-close { min-height: 44px; }
+  .rs-floor, .rs-alt, .rs-stop, .topbar .brand { min-height: 44px; }
+  .rs-floor { min-width: 44px; display: inline-grid; place-items: center; }
+  button, .btn-ghost, .chip { min-width: 44px; }
+}
+
+/* Bigger text: stack the three route options so they never run off the card. */
+body.text-lg .segmented, body.text-xl .segmented { grid-template-columns: 1fr; }
+
+.chip[hidden] { display: none !important; }

@@ -16,6 +16,8 @@
 
 <body>
 
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   <header class="topbar">
     <a href="index.html" class="brand">
       <img class="iium-logo" src="iium-logo.webp" alt="International Islamic University Malaysia" width="96" height="36">
@@ -55,7 +57,7 @@
     </div>
   </section>
 
-  <main class="layout">
+  <main class="layout" id="main" tabindex="-1">
 
     <!-- Active problems reported by visitors and staff -->
     <div id="issueBar" class="issue-bar" hidden></div>
@@ -118,11 +120,23 @@
 
         <div class="chips">
           <button id="accessibilityBtn" type="button" class="chip" onclick="toggleAccessibilityMode()" aria-pressed="false">
-            <i class="fas fa-wheelchair"></i> Accessibility Mode: OFF
+            <i class="fas fa-wheelchair" aria-hidden="true"></i> Accessibility Mode: OFF
           </button>
           <button id="voiceBtn" type="button" class="chip" onclick="toggleVoice()" aria-pressed="false">
             <i class="fas fa-volume-up"></i> Voice Navigation: OFF
           </button>
+          <button id="contrastBtn" type="button" class="chip" hidden onclick="toggleContrast()" aria-pressed="false">
+            <i class="fas fa-circle-half-stroke" aria-hidden="true"></i> High Contrast: OFF
+          </button>
+        </div>
+
+        <div class="a11y-row" role="group" aria-label="Text size">
+          <span class="label">Text size</span>
+          <div class="textsize">
+            <button type="button" data-size="md" aria-pressed="true" aria-label="Normal text" onclick="setTextSize('md')">A</button>
+            <button type="button" data-size="lg" aria-pressed="false" aria-label="Large text" onclick="setTextSize('lg')" style="font-size:17px">A</button>
+            <button type="button" data-size="xl" aria-pressed="false" aria-label="Extra large text" onclick="setTextSize('xl')" style="font-size:20px">A</button>
+          </div>
         </div>
 
         <button class="btn-primary" onclick="findRoute()">
@@ -138,7 +152,7 @@
           </button>
         </div>
         <div id="directionsSection" class="directions-section">
-          <div id="output">
+          <div id="output" role="status" aria-live="polite" aria-atomic="false">
             <div class="empty-state">
               <i class="fas fa-signs-post"></i>
               <p>Choose a start and destination, then press <strong>Find route</strong>.</p>
@@ -154,7 +168,7 @@
       <div class="panel-head maps-head">
         <h2><i class="fas fa-layer-group"></i> Floor plans</h2>
 
-        <div class="floor-bar has-thumb" aria-label="Floor selector">
+        <div class="floor-bar has-thumb" role="group" aria-label="Floor selector">
           <span class="floor-thumb" aria-hidden="true"></span>
           <button class="floor-side-btn active" data-floor="all" onclick="changeLevel('all')" title="Whole building (top view)"><i class="fas fa-building"></i> Building</button>
           <button class="floor-side-btn" data-floor="1" onclick="changeLevel('1')">L1</button>
@@ -169,7 +183,7 @@
         </button>
       </div>
 
-      <div id="routeSummary" class="route-summary" hidden></div>
+      <div id="routeSummary" class="route-summary" aria-live="polite" hidden></div>
 
       <div id="mapsContainer"></div>
     </section>

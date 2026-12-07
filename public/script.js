@@ -2,8 +2,8 @@
 const FLOOR_MAPS = {};
 
 const FLOOR_LABELS = {
-  "1": "Level 1",
-  "2": "Level 2",
+  "1": "Level 1 (Block A - E)",
+  "2": "Level 2 (Block A - E)",
   "3": "Level 3 (Block A - E)",
   "4": "Level 4 (Block A - E)",
   "5": "Level 5 (Block B - E)"
@@ -112,18 +112,36 @@ function swapLocations() {
   resetFloorButtonsBeforeRoute();
 }
 
-function toggleAccessibilityMode() {
-  state.accessibility = !state.accessibility;
-  document.body.classList.toggle("accessibility-mode", state.accessibility);
+const A11Y_KEY = "kict.accessibility";
 
-  setChip("accessibilityBtn", "fa-wheelchair", "Accessibility Mode", state.accessibility);
+function setAccessibility(on, save = true) {
+  state.accessibility = on;
+  document.body.classList.toggle("accessibility-mode", on);
 
-  if (state.accessibility) {
+  setChip("accessibilityBtn", "fa-wheelchair", "Accessibility Mode", on);
+  renderContrast();
+
+  if (on) {
     // Accessible routes avoid stairs, so lock the preference to elevator.
     const elevator = document.querySelector('input[name="routePreference"][value="elevator"]');
     elevator.checked = true;
     elevator.dispatchEvent(new Event("change"));
   }
+
+  if (save) {
+    try { localStorage.setItem(A11Y_KEY, on ? "1" : "0"); } catch { /* private mode: just don't remember */ }
+  }
+}
+
+const toggleAccessibilityMode = () => setAccessibility(!state.accessibility);
+
+// Remember the choice between visits; with no saved choice, follow the device's high-contrast setting.
+function restoreAccessibility() {
+  let saved = null;
+  try { saved = localStorage.getItem(A11Y_KEY); } catch { /* storage unavailable */ }
+
+  if (saved === "1") setAccessibility(true, false);
+  else if (saved === null && window.matchMedia("(prefers-contrast: more)").matches) setAccessibility(true, false);
 }
 
 function toggleVoice() {
@@ -237,6 +255,7 @@ function updateAvailableFloorButtons(routeFloors) {
 function setActiveFloorButton(floor) {
   document.querySelectorAll(".floor-side-btn").forEach(btn => {
     btn.classList.toggle("active", btn.dataset.floor === floor);
+    btn.setAttribute("aria-pressed", btn.dataset.floor === floor);
   });
   moveFloorThumb();
 }
@@ -613,11 +632,34 @@ function renderTextRoute(steps, preference, data = {}) {
   showOutput(`
     <div class="directions-title">🚶 Walking Directions</div>
     <div class="route-badge">Route preference: <strong>${getPreferenceText(preference)}</strong></div>
+    ${stepFreeBadge(steps, data)}
     ${routeNoticesHtml(data)}
     ${items}
   `);
 
   applyDirectionsVisibility();
+}
+
+// Shown in Accessibility Mode: confirms the route has no stairs and names the lifts it uses.
+function stepFreeBadge(steps, data) {
+  if (!state.accessibility || !data.path) return "";
+
+  const lifts = [];
+  data.path.forEach((id, i) => {
+    const node = data.nodes[id];
+    const prev = data.nodes[data.path[i - 1]];
+    if (node && /Elevator|Lift/.test(id) && isFloorChange(prev, node)) {
+      const name = node.label || "Elevator";
+      if (!lifts.includes(name)) lifts.push(name);
+    }
+  });
+
+  const meters = steps.reduce((sum, step) => sum + (step.meters || 0), 0);
+  const minutes = Math.max(1, Math.round(meters / 0.8 / 60));   // an unhurried 0.8 m/s
+  const via = lifts.length ? ` via ${lifts.map(escapeHtml).join(", ")}` : "";
+
+  return `<div class="stepfree-badge" role="note"><i class="fas fa-wheelchair" aria-hidden="true"></i>
+    <span><strong>Step-free route</strong>${via}<br><small>About ${meters} m · roughly ${minutes} min at an unhurried pace</small></span></div>`;
 }
 
 function getTurnDirection(prev, current, next) {
@@ -841,4 +883,42 @@ function closeQrScanner() {
   scanStream = null;
   $("scanVideo").srcObject = null;
   $("scanModal").hidden = true;
+}
+
+const CONTRAST_KEY = "kict.contrast";
+const TEXT_KEY = "kict.textsize";
+const remember = (key, value) => { try { localStorage.setItem(key, value); } catch { /* storage unavailable */ } };
+const recall = key => { try { return localStorage.getItem(key); } catch { return null; } };
+
+// High contrast is an accessibility-mode option: its button only shows (and it only applies) while the mode is on.
+// The choice is remembered, so switching the mode back on restores it.
+let contrastWanted = false;
+
+function renderContrast() {
+  const active = state.accessibility && contrastWanted;
+  document.body.classList.toggle("high-contrast", active);
+  $("contrastBtn").hidden = !state.accessibility;
+  setChip("contrastBtn", "fa-circle-half-stroke", "High Contrast", active);
+}
+
+function setContrast(on, save = true) {
+  contrastWanted = on;
+  renderContrast();
+  if (save) remember(CONTRAST_KEY, on ? "1" : "0");
+}
+const toggleContrast = () => setContrast(!contrastWanted);
+
+function setTextSize(size, save = true) {
+  if (!["md", "lg", "xl"].includes(size)) size = "md";
+  document.body.classList.remove("text-lg", "text-xl");
+  if (size !== "md") document.body.classList.add("text-" + size);
+  document.querySelectorAll(".textsize button").forEach(b => b.setAttribute("aria-pressed", b.dataset.size === size));
+  if (save) remember(TEXT_KEY, size);
+}
+
+restoreAccessibility();
+{
+  const contrast = recall(CONTRAST_KEY);
+  setContrast(contrast === "1" || (contrast === null && state.accessibility && window.matchMedia("(prefers-contrast: more)").matches), false);
+  setTextSize(recall(TEXT_KEY) || "md", false);
 }

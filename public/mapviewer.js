@@ -656,7 +656,7 @@ function createMapViewer(wrapper, floorKey, route) {
       if (onFloor(prevId)) {
         stage.insertAdjacentHTML("beforeend", `
           <div class="route-pin route-transfer" style="${pct(a)}">
-            <button type="button" class="transfer-bubble go" onclick="changeLevel('${b.floor}')" title="Show Level ${b.floor}">
+            <button type="button" class="transfer-bubble go" onclick="changeLevel('${b.floor}')" title="Show Level ${b.floor}" aria-label="${verb} ${up ? "up" : "down"} to Level ${b.floor}. Show that level.">
               <span class="transfer-icon"><i class="fas ${icon}"></i></span>
               <span>${verb} ${up ? "up" : "down"} to Level ${b.floor}</span>
               <i class="fas fa-arrow-right transfer-go"></i>

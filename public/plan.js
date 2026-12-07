@@ -155,9 +155,6 @@ function planMarkup(plan, places, nodes, floorKey, helpers) {
         </filter>
       </defs>
       <rect width="${w}" height="${h}" class="plan-ground"/>
-      <rect width="${w}" height="208" class="plan-header"/>
-      <text x="46" y="108" class="plan-title">${esc(plan.title)}</text>
-      <text x="48" y="150" class="plan-subtitle">${esc(plan.subtitle)}  ·  ${esc(plan.caption)}</text>
       ${court}${floors}${dividers}${walkways}${corridors}${rooms}${toilets}${badges}${blocks}
     </svg>`;
 }
