@@ -2529,3 +2529,24 @@ button.rs-floor:hover { transform: translateY(-1px); }
 .scan-box{width:min(420px,100%);background:#111;color:#fff;border-radius:16px;padding:12px;text-align:center}
 .scan-box video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#000}
 .scan-close{margin-top:8px;padding:10px 20px;border:0;border-radius:10px;font-weight:700;cursor:pointer}
+
+
+/* ---------- IIUM logo ---------- */
+.iium-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #fff;                 /* keeps the black wordmark readable in dark mode */
+  object-fit: contain;
+}
+.brand .iium-logo { margin-right: 4px; }
+.iium-logo-lg { height: 76px; margin: 0 auto 14px; padding: 4px 12px; }
+@media (max-width: 560px) {
+  .iium-logo { height: 30px; }
+  .iium-logo-lg { height: 60px; }
+  .topbar .brand { gap: 6px; white-space: nowrap; }
+  .topbar .brand .brand-mark,
+  .topbar .brand > span:not(.admin-badge) { display: none; }   /* phones: the logo alone, so the nav fits */
+}
