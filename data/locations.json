@@ -6926,7 +6926,7 @@
     "phone": "",
     "email": "",
     "tags": [],
-    "photo": "",
+    "photo": "photos/L1A_Room_2.jpg?v=1796762908118",
     "shape": [
       [
         1591,
@@ -6951,6 +6951,7 @@
       98,
       121,
       50
-    ]
+    ],
+    "shortLabel": ""
   }
 ]
