@@ -2671,3 +2671,7 @@ body.text-lg .segmented, body.text-xl .segmented { grid-template-columns: 1fr; }
 .plan-site .ov-aisle-line { stroke: #f6f1e6; }
 .plan-site .ov-lot-label { fill: #8a7a68; }
 .plan-site .ov-pavilion { fill: #e6d9bf; stroke: #c9a86a; }
+
+/* Place photos: fit the whole picture inside the box (nothing cropped); spare space shows a dark backdrop. */
+.card-photo:not(.slim) { background: #1f1914; }
+.card-photo img { object-fit: contain; object-position: center; }
