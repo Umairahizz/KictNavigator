@@ -3,6 +3,7 @@ const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 const dijkstra = require("./graph");
+const persist = require("./persist");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -52,6 +53,7 @@ function writeJSON(file, data) {
   const tmp = file + ".tmp";
   fs.writeFileSync(tmp, JSON.stringify(data, null, 2));
   fs.renameSync(tmp, file);
+  persist.push(file);
 }
 
 const building = readJSON(NODES_FILE);
@@ -161,7 +163,10 @@ function hashPassword(password, salt = crypto.randomBytes(16).toString("hex")) {
   return { salt, hash: crypto.scryptSync(password, salt, 64).toString("hex") };
 }
 
-const saveAdmins = () => fs.writeFileSync(ADMIN_FILE, JSON.stringify({ users: admins }, null, 2));
+const saveAdmins = () => {
+  fs.writeFileSync(ADMIN_FILE, JSON.stringify({ users: admins }, null, 2));
+  persist.push(ADMIN_FILE);
+};
 
 function loadAdmins() {
   if (fs.existsSync(ADMIN_FILE)) {
@@ -698,7 +703,7 @@ api.delete("/locations/:id", (req, res) => {
 function removePhotoFiles(id) {
   for (const ext of ["jpg", "png", "webp"]) {
     const file = path.join(PHOTO_DIR, `${id}.${ext}`);
-    if (fs.existsSync(file)) fs.unlinkSync(file);
+    if (fs.existsSync(file)) { fs.unlinkSync(file); persist.drop(file); }
   }
 }
 
@@ -715,7 +720,9 @@ api.post("/locations/:id/photo", (req, res) => {
   const ext = match[1] === "jpeg" ? "jpg" : match[1];
   fs.mkdirSync(PHOTO_DIR, { recursive: true });
   removePhotoFiles(location.id);
-  fs.writeFileSync(path.join(PHOTO_DIR, `${location.id}.${ext}`), buffer);
+  const photoFile = path.join(PHOTO_DIR, `${location.id}.${ext}`);
+  fs.writeFileSync(photoFile, buffer);
+  persist.push(photoFile);
 
   location.photo = `photos/${location.id}.${ext}?v=${Date.now()}`;
   saveLocations();

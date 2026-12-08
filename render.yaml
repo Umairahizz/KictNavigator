@@ -1,6 +1,6 @@
 # Render Blueprint - free plan.
-# Free plan has no persistent disk: admin edits and visitor reports reset on restart/deploy.
-# Edit the map locally, then commit + push to redeploy.
+# Free plan has no persistent disk. Set MONGODB_URI (free MongoDB Atlas) so admin edits,
+# photos, admin accounts and visitor reports are saved forever and survive restarts/deploys.
 services:
   - type: web
     name: kict-navigator
@@ -14,3 +14,5 @@ services:
         value: admin
       - key: ADMIN_PASS
         sync: false   # Render asks you for this on first deploy; never put the password here
+      - key: MONGODB_URI
+        sync: false   # paste your MongoDB Atlas connection string in the Render dashboard

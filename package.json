@@ -4,7 +4,7 @@
   "description": "Web-based indoor navigation system for KICT building",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node start.js"
   },
   "dependencies": {
     "express": "^4.18.2",
