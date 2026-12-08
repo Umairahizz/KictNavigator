@@ -1673,7 +1673,7 @@ body {
   overflow: hidden;
 }
 
-.plan-ground { fill: #fbf8f1; }
+.plan-ground { fill: #f3ede2; }
 .plan-header { fill: #f1eadf; }
 
 .plan-title { fill: #392e26; font: 600 66px "Fraunces", Georgia, serif; letter-spacing: -1px; }
@@ -1725,7 +1725,8 @@ body {
 .map-viewport.has-plan .room.is-start { fill: color-mix(in srgb, #3f9b68 34%, transparent); stroke: #3f9b68; }
 .map-viewport.has-plan .room.is-end { fill: color-mix(in srgb, #c4505a 34%, transparent); stroke: #c4505a; }
 
-.map-viewport.has-plan { background: #fbf8f1; }
+.map-viewport.has-plan,
+.map-viewport.has-plan:fullscreen { background: #f3ede2; }
 .hide-regions .toggle-rooms { opacity: 0.6; }
 
 
