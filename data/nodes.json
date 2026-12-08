@@ -2,398 +2,398 @@
   "nodes": {
     "L4E_TL02": {
       "x": 220,
-      "y": 929,
+      "y": 795,
       "floor": 4,
       "block": "E",
       "label": "TL E4-02"
     },
     "L4E_TL01": {
-      "x": 220,
-      "y": 1091,
+      "x": 204,
+      "y": 912,
       "floor": 4,
       "block": "E",
       "label": "TL E4-01"
     },
     "L4E_LR20": {
-      "x": 264,
-      "y": 949,
+      "x": 267,
+      "y": 801,
       "floor": 4,
       "block": "E",
       "label": "ICT LR 20"
     },
     "L4E_CyberRange": {
-      "x": 264,
-      "y": 1105,
+      "x": 251,
+      "y": 918,
       "floor": 4,
       "block": "E",
       "label": "Cyber Range"
     },
     "L4D_TL_D404": {
-      "x": 288,
-      "y": 702,
+      "x": 342,
+      "y": 552,
       "floor": 4,
       "block": "D",
       "label": "TL D4-04"
     },
     "L4D_TL9": {
-      "x": 357,
-      "y": 633,
+      "x": 402,
+      "y": 503,
       "floor": 4,
       "block": "D",
       "label": "ICT LT 9"
     },
     "L4D_TL8": {
-      "x": 446,
-      "y": 544,
+      "x": 463,
+      "y": 455,
       "floor": 4,
       "block": "D",
       "label": "ICT LT 8"
     },
     "L4D_TL7": {
-      "x": 532,
-      "y": 458,
+      "x": 493,
+      "y": 431,
       "floor": 4,
       "block": "D",
       "label": "ICT LT 7"
     },
     "L4D_LT2": {
-      "x": 320,
-      "y": 732,
+      "x": 372,
+      "y": 588,
       "floor": 4,
       "block": "D",
       "label": "ICT LT2"
     },
     "L4D_LT1": {
-      "x": 517,
-      "y": 535,
+      "x": 523,
+      "y": 467,
       "floor": 4,
       "block": "D",
       "label": "ICT LT1"
     },
     "L4C_ICT_LR19": {
-      "x": 731,
-      "y": 422,
+      "x": 677,
+      "y": 350,
       "floor": 4,
       "block": "C",
       "label": "ICT LR 19"
     },
     "L4C_HCILab": {
-      "x": 817,
-      "y": 422,
+      "x": 755,
+      "y": 350,
       "floor": 4,
       "block": "C",
       "label": "TL C4-02"
     },
     "L4C_ACMLab": {
-      "x": 901,
-      "y": 422,
+      "x": 834,
+      "y": 350,
       "floor": 4,
       "block": "C",
       "label": "ACM-ICPC Lab"
     },
     "L4C_CiscoLab": {
-      "x": 989,
-      "y": 422,
+      "x": 912,
+      "y": 350,
       "floor": 4,
       "block": "C",
       "label": "Cisco Lab"
     },
     "L4C_OfficeArea": {
-      "x": 1091,
-      "y": 453,
+      "x": 990,
+      "y": 350,
       "floor": 4,
       "block": "C",
       "label": "Office Area"
     },
     "L4C_LecturersRoom": {
-      "x": 833,
-      "y": 500,
+      "x": 794,
+      "y": 416,
       "floor": 4,
       "block": "C",
       "label": "Lecturers' Room"
     },
     "L4B_Dept_CS": {
-      "x": 1290,
-      "y": 652,
+      "x": 1204,
+      "y": 550,
       "floor": 4,
       "block": "B",
       "label": "Department of Computer Science"
     },
     "L4B_Dept_LIS": {
-      "x": 1408,
-      "y": 855,
+      "x": 1269,
+      "y": 595,
       "floor": 4,
       "block": "B",
       "label": "Department of Library and Information Science"
     },
     "L4B_Dept_IS": {
-      "x": 1408,
-      "y": 1009,
+      "x": 1391,
+      "y": 701,
       "floor": 4,
       "block": "B",
       "label": "Department of Information Systems"
     },
     "L4B_RU10": {
-      "x": 1226,
-      "y": 650,
+      "x": 1145,
+      "y": 566,
       "floor": 4,
       "block": "B",
       "label": "Research Unit 10"
     },
     "L4B_RU9": {
-      "x": 1309,
-      "y": 733,
+      "x": 1243,
+      "y": 633,
       "floor": 4,
       "block": "B",
       "label": "Research Unit 9"
     },
     "L4B_RU8": {
-      "x": 1364,
-      "y": 973,
+      "x": 1330,
+      "y": 704,
       "floor": 4,
       "block": "B",
       "label": "Research Unit 8"
     },
     "L4A_IIIT": {
-      "x": 1376,
-      "y": 1294,
+      "x": 1452,
+      "y": 958,
       "floor": 4,
       "block": "A",
       "label": "IIIT Office"
     },
     "L4A_RU7": {
-      "x": 1232,
-      "y": 1376,
+      "x": 1389,
+      "y": 1068,
       "floor": 4,
       "block": "A",
       "label": "Research Unit 7"
     },
     "L4A_RU6": {
-      "x": 1160,
-      "y": 1448,
+      "x": 1379,
+      "y": 1145,
       "floor": 4,
       "block": "A",
       "label": "Research Unit 6"
     },
     "L4E_Stairs": {
-      "x": 242,
-      "y": 1217,
+      "x": 253,
+      "y": 1062,
       "floor": 4,
       "block": "E",
       "label": "Stairs – Block E"
     },
     "L4D_Stairs_L": {
-      "x": 242,
-      "y": 856,
+      "x": 250,
+      "y": 602,
       "floor": 4,
       "block": "D",
       "label": "Stairs – Block D"
     },
     "L4D_Elevator": {
-      "x": 244,
-      "y": 777,
+      "x": 310,
+      "y": 704,
       "floor": 4,
       "block": "D",
       "label": "Elevator – Block D"
     },
     "L4C_Stairs_L": {
-      "x": 638,
-      "y": 444,
+      "x": 563,
+      "y": 340,
       "floor": 4,
       "block": "C",
       "label": "Stairs 1 – Block C"
     },
     "L4C_Stairs_R": {
-      "x": 1099,
-      "y": 492,
+      "x": 987,
+      "y": 502,
       "floor": 4,
       "block": "C",
       "label": "Stairs 2 – Block C"
     },
     "L4B_Stairs": {
-      "x": 1386,
-      "y": 1175,
+      "x": 1326,
+      "y": 861,
       "floor": 4,
       "block": "B",
       "label": "Stairs 2 – Block B"
     },
     "L4B_Elevator": {
-      "x": 1386,
-      "y": 1102,
+      "x": 1381,
+      "y": 915,
       "floor": 4,
       "block": "B",
       "label": "Elevator – Block B"
     },
     "L4A_Stairs": {
-      "x": 1161,
-      "y": 1478,
+      "x": 1441,
+      "y": 1199,
       "floor": 4,
       "block": "A",
       "label": "Stairs 2 – Block A"
     },
     "L5E_TL01": {
-      "x": 220,
-      "y": 968,
+      "x": 125,
+      "y": 714,
       "floor": 5,
       "block": "E",
       "label": "ICT TL E5-01"
     },
     "L5E_TL02": {
-      "x": 220,
-      "y": 1118,
+      "x": 110,
+      "y": 833,
       "floor": 5,
       "block": "E",
       "label": "ICT TL E5-02"
     },
     "L5E_TL04": {
-      "x": 264,
-      "y": 966,
+      "x": 172,
+      "y": 720,
       "floor": 5,
       "block": "E",
       "label": "ICT TL E5-04"
     },
     "L5E_TL03": {
-      "x": 264,
-      "y": 1109,
+      "x": 157,
+      "y": 839,
       "floor": 5,
       "block": "E",
       "label": "ICT TL E5-03"
     },
     "L5D_TR04": {
-      "x": 255,
-      "y": 735,
+      "x": 254,
+      "y": 476,
       "floor": 5,
       "block": "D",
       "label": "ICT TL D5-04"
     },
     "L5D_TR03": {
-      "x": 358,
-      "y": 632,
+      "x": 319,
+      "y": 436,
       "floor": 5,
       "block": "D",
       "label": "ICT TL D5-03"
     },
     "L5D_TR02": {
-      "x": 455,
-      "y": 535,
+      "x": 384,
+      "y": 396,
       "floor": 5,
       "block": "D",
       "label": "ICT TL D5-02"
     },
     "L5D_TR01": {
-      "x": 530,
-      "y": 460,
+      "x": 451,
+      "y": 355,
       "floor": 5,
       "block": "D",
       "label": "ICT TL D5-01"
     },
     "L5C_LecturersRooms": {
-      "x": 944,
-      "y": 422,
+      "x": 896,
+      "y": 310,
       "floor": 5,
       "block": "C",
       "label": "Lecturers' Rooms (North)"
     },
     "L5C_LecturersRooms_Centre": {
-      "x": 856,
-      "y": 466,
+      "x": 814,
+      "y": 357,
       "floor": 5,
       "block": "C",
       "label": "Lecturers' Rooms (Centre)"
     },
     "L5C_LecturersRooms_West": {
-      "x": 703,
-      "y": 466,
+      "x": 646,
+      "y": 443,
       "floor": 5,
       "block": "C",
       "label": "Lecturers' Rooms (West)"
     },
     "L5B_ConfRoom": {
-      "x": 1306,
-      "y": 668,
+      "x": 1299,
+      "y": 534,
       "floor": 5,
       "block": "B",
       "label": "KICT Conference Room"
     },
     "L5B_VIP_Lounge": {
-      "x": 1408,
-      "y": 820,
+      "x": 1432,
+      "y": 608,
       "floor": 5,
       "block": "B",
       "label": "VIP Lounge"
     },
     "L5B_GeneralOffice": {
-      "x": 1408,
-      "y": 967,
+      "x": 1470,
+      "y": 721,
       "floor": 5,
       "block": "B",
       "label": "KICT General Office"
     },
     "L5E_Stairs": {
-      "x": 242,
-      "y": 1217,
+      "x": 156,
+      "y": 991,
       "floor": 5,
       "block": "E",
       "label": "Stairs – Block E"
     },
     "L5D_Stairs_L": {
-      "x": 242,
-      "y": 856,
+      "x": 123,
+      "y": 588,
       "floor": 5,
       "block": "D",
       "label": "Stairs – Block D"
     },
     "L5D_Elevator": {
-      "x": 244,
-      "y": 777,
+      "x": 302,
+      "y": 539,
       "floor": 5,
       "block": "D",
       "label": "Elevator – Block D"
     },
     "L5D_Stairs_R": {
-      "x": 638,
-      "y": 444,
+      "x": 534,
+      "y": 279,
       "floor": 5,
       "block": "C",
       "label": "Stairs 1 – Block C"
     },
     "L5C_Stairs": {
-      "x": 1099,
-      "y": 492,
+      "x": 1051,
+      "y": 486,
       "floor": 5,
       "block": "C",
       "label": "Stairs 2 – Block C"
     },
     "L5B_Stairs": {
-      "x": 1386,
-      "y": 1175,
+      "x": 1321,
+      "y": 869,
       "floor": 5,
       "block": "B",
       "label": "Stairs 2 – Block B"
     },
     "L5B_Elevator": {
-      "x": 1386,
-      "y": 1102,
+      "x": 1392,
+      "y": 705,
       "floor": 5,
       "block": "B",
       "label": "Elevator – Block B"
     },
     "L2E_Conference": {
-      "x": 166,
+      "x": 168,
       "y": 842,
       "floor": 2,
       "block": "D",
       "label": "IIUM Academy Conference Room"
     },
     "L2E_Meeting": {
-      "x": 115,
+      "x": 113,
       "y": 914,
       "floor": 2,
       "block": "E",
       "label": "IIUM Academy Meeting Room"
     },
     "L2E_Dean": {
-      "x": 138,
+      "x": 136,
       "y": 757,
       "floor": 2,
       "block": "E",
@@ -407,29 +407,29 @@
       "label": "Stairs – Block E"
     },
     "L2D_ICT_LR13": {
-      "x": 432,
-      "y": 414,
+      "x": 431,
+      "y": 412,
       "floor": 2,
       "block": "D",
       "label": "ICT LR 13"
     },
     "L2D_ICT_LR14": {
-      "x": 301,
-      "y": 501,
+      "x": 300,
+      "y": 499,
       "floor": 2,
       "block": "D",
       "label": "ICT LR 14"
     },
     "L2D_ISBF_Library": {
-      "x": 454,
-      "y": 448,
+      "x": 455,
+      "y": 450,
       "floor": 2,
       "block": "D",
       "label": "ISBF Library"
     },
     "L2D_ICT_LR14A": {
-      "x": 323,
-      "y": 534,
+      "x": 324,
+      "y": 536,
       "floor": 2,
       "block": "D",
       "label": "ICT LR 14A"
@@ -561,29 +561,29 @@
       "label": "Staff Common Area"
     },
     "L2B_IIUM_Advanced": {
-      "x": 1128,
-      "y": 581,
+      "x": 1129,
+      "y": 580,
       "floor": 2,
       "block": "B",
       "label": "IIUM Advanced Technologies"
     },
     "L2B_CITA": {
-      "x": 1242,
-      "y": 525,
+      "x": 1241,
+      "y": 523,
       "floor": 2,
       "block": "B",
       "label": "CITA"
     },
     "L2B_IAS_Research": {
-      "x": 1287,
-      "y": 619,
+      "x": 1285,
+      "y": 620,
       "floor": 2,
       "block": "B",
       "label": "IAS Research Unit"
     },
     "L2B_Lecturers": {
-      "x": 1343,
-      "y": 627,
+      "x": 1345,
+      "y": 626,
       "floor": 2,
       "block": "B",
       "label": "Lecturers' Room"
@@ -630,58 +630,926 @@
       "block": "A",
       "label": "Stairs 2 – Block A"
     },
+    "L3A_Research_Unit_1": {
+      "x": 1456,
+      "y": 1436,
+      "floor": 3,
+      "block": "A",
+      "label": "Research Unit 1"
+    },
+    "L3A_INHART_Admin_Office": {
+      "x": 1524,
+      "y": 1241,
+      "floor": 3,
+      "block": "A",
+      "label": "INHART Admin Office"
+    },
+    "L3B_Research_Unit_3": {
+      "x": 1396,
+      "y": 810,
+      "floor": 3,
+      "block": "B",
+      "label": "Research Unit 3"
+    },
+    "L3B_Research_Unit_4": {
+      "x": 1347,
+      "y": 745,
+      "floor": 3,
+      "block": "B",
+      "label": "Research Unit 4"
+    },
+    "L3B_Research_Unit_5": {
+      "x": 1273,
+      "y": 648,
+      "floor": 3,
+      "block": "B",
+      "label": "Research Unit 5"
+    },
+    "L3B_Resting_Area": {
+      "x": 1250,
+      "y": 763,
+      "floor": 3,
+      "block": "B",
+      "label": "Resting Area"
+    },
+    "L3B_INHART_Dean_s_Office": {
+      "x": 1431,
+      "y": 783,
+      "floor": 3,
+      "block": "B",
+      "label": "INHART Dean's Office"
+    },
+    "L3B_OSHBE": {
+      "x": 1357,
+      "y": 686,
+      "floor": 3,
+      "block": "B",
+      "label": "OSHBE"
+    },
+    "L3B_Cyber_Security_Centre_of_Excellence": {
+      "x": 1283,
+      "y": 589,
+      "floor": 3,
+      "block": "B",
+      "label": "Cyber Security Centre of Excellence"
+    },
+    "L3C_Lecturers_Room": {
+      "x": 814,
+      "y": 417,
+      "floor": 3,
+      "block": "C",
+      "label": "Lecturers' Room"
+    },
+    "L3C_ICT_TL_3": {
+      "x": 934,
+      "y": 347,
+      "floor": 3,
+      "block": "C",
+      "label": "ICT TL 3"
+    },
+    "L3C_ICT_TL_4": {
+      "x": 854,
+      "y": 347,
+      "floor": 3,
+      "block": "C",
+      "label": "ICT TL 4"
+    },
+    "L3C_ICT_TL_5": {
+      "x": 774,
+      "y": 347,
+      "floor": 3,
+      "block": "C",
+      "label": "ICT TL 5"
+    },
+    "L3C_ICT_TL_6": {
+      "x": 707,
+      "y": 347,
+      "floor": 3,
+      "block": "C",
+      "label": "ICT TL 6"
+    },
+    "L3D_Server_Area": {
+      "x": 96,
+      "y": 814,
+      "floor": 3,
+      "block": "D",
+      "label": "Server Room"
+    },
+    "L3D_Multipurpose_Room": {
+      "x": 81,
+      "y": 935,
+      "floor": 3,
+      "block": "D",
+      "label": "IIUM Academy Multipurpose Room"
+    },
+    "L3D_Seminar_Room_1": {
+      "x": 124,
+      "y": 941,
+      "floor": 3,
+      "block": "D",
+      "label": "IIUM Academy Seminar Room 1"
+    },
+    "L3D_Seminar_Room_2": {
+      "x": 109,
+      "y": 1063,
+      "floor": 3,
+      "block": "D",
+      "label": "IIUM Academy Seminar Room 2"
+    },
+    "L3D_Seminar_Room_3": {
+      "x": 66,
+      "y": 1057,
+      "floor": 3,
+      "block": "D",
+      "label": "IIUM Academy Seminar Room 3"
+    },
+    "L3E_INHART_Laboratory": {
+      "x": 340,
+      "y": 518,
+      "floor": 3,
+      "block": "E",
+      "label": "INHART Laboratory"
+    },
+    "L3E_INHART_PG_Lounge": {
+      "x": 271,
+      "y": 622,
+      "floor": 3,
+      "block": "E",
+      "label": "INHART PG Lounge"
+    },
+    "L3E_IT_Unit": {
+      "x": 366,
+      "y": 554,
+      "floor": 3,
+      "block": "E",
+      "label": "IT Unit"
+    },
+    "L3E_Workshop_Area": {
+      "x": 492,
+      "y": 463,
+      "floor": 3,
+      "block": "E",
+      "label": "Workshop Area"
+    },
+    "L3E_Stairs": {
+      "x": 122,
+      "y": 1183,
+      "floor": 3,
+      "block": "E",
+      "label": "Stairs – Block E"
+    },
+    "L3D_Stairs_1": {
+      "x": 120,
+      "y": 644,
+      "floor": 3,
+      "block": "D",
+      "label": "Stairs – Block D"
+    },
+    "L3C_Stairs_1": {
+      "x": 533,
+      "y": 347,
+      "floor": 3,
+      "block": "C",
+      "label": "Stairs 1 – Block C"
+    },
+    "L3C_Stairs_2": {
+      "x": 1008,
+      "y": 503,
+      "floor": 3,
+      "block": "C",
+      "label": "Stairs 2 – Block C"
+    },
+    "L3B_Stairs_1": {
+      "x": 1448,
+      "y": 1058,
+      "floor": 3,
+      "block": "B",
+      "label": "Stairs 2 – Block B"
+    },
+    "L3A_Stairs": {
+      "x": 1514,
+      "y": 1517,
+      "floor": 3,
+      "block": "A",
+      "label": "Stairs 2 – Block A"
+    },
+    "L3E_Elevator": {
+      "x": 178,
+      "y": 732,
+      "floor": 3,
+      "block": "D",
+      "label": "Elevator – Block D"
+    },
+    "L3B_Elevator": {
+      "x": 1578,
+      "y": 1114,
+      "floor": 3,
+      "block": "B",
+      "label": "Elevator – Block B"
+    },
+    "L3A_Research_Unit_2": {
+      "x": 1481,
+      "y": 1235,
+      "floor": 3,
+      "block": "A",
+      "label": "Research Unit 2"
+    },
+    "L5C_LecturersRooms_East": {
+      "x": 1058,
+      "y": 430,
+      "floor": 5,
+      "block": "C",
+      "label": "Lecturers' Rooms (East)"
+    },
+    "L5C_LecturersRooms_South": {
+      "x": 975,
+      "y": 457,
+      "floor": 5,
+      "block": "C",
+      "label": "Lecturers' Rooms (South)"
+    },
+    "L3D_Corridor_1": {
+      "x": 72,
+      "y": 1181,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_2": {
+      "x": 77,
+      "y": 1141,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_3": {
+      "x": 82,
+      "y": 1100,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_4": {
+      "x": 87,
+      "y": 1060,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_5": {
+      "x": 92,
+      "y": 1019,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_6": {
+      "x": 97,
+      "y": 979,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_7": {
+      "x": 102,
+      "y": 938,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_8": {
+      "x": 107,
+      "y": 898,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_9": {
+      "x": 112,
+      "y": 857,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_10": {
+      "x": 117,
+      "y": 817,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_11": {
+      "x": 122,
+      "y": 776,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_12": {
+      "x": 127,
+      "y": 736,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3D_Corridor_13": {
+      "x": 132,
+      "y": 695,
+      "floor": 3,
+      "block": "D",
+      "label": "Corridor (L3 Block D)"
+    },
+    "L3E_Corridor_1": {
+      "x": 164,
+      "y": 672,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_2": {
+      "x": 195,
+      "y": 650,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_3": {
+      "x": 227,
+      "y": 627,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_4": {
+      "x": 258,
+      "y": 604,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_5": {
+      "x": 290,
+      "y": 581,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_6": {
+      "x": 321,
+      "y": 559,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_7": {
+      "x": 353,
+      "y": 536,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_8": {
+      "x": 385,
+      "y": 513,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_9": {
+      "x": 416,
+      "y": 491,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_10": {
+      "x": 448,
+      "y": 468,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_11": {
+      "x": 479,
+      "y": 445,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_12": {
+      "x": 511,
+      "y": 422,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_13": {
+      "x": 542,
+      "y": 400,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3E_Corridor_14": {
+      "x": 574,
+      "y": 377,
+      "floor": 3,
+      "block": "E",
+      "label": "Corridor (L3 Block E)"
+    },
+    "L3C_Corridor_1": {
+      "x": 614,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_2": {
+      "x": 654,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_3": {
+      "x": 694,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_4": {
+      "x": 734,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_5": {
+      "x": 774,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_6": {
+      "x": 814,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_7": {
+      "x": 854,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_8": {
+      "x": 894,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_9": {
+      "x": 934,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_10": {
+      "x": 974,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_11": {
+      "x": 1014,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_12": {
+      "x": 1054,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_13": {
+      "x": 1054,
+      "y": 420,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_14": {
+      "x": 1054,
+      "y": 462,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_15": {
+      "x": 1054,
+      "y": 505,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_16": {
+      "x": 1100,
+      "y": 505,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_17": {
+      "x": 1146,
+      "y": 505,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_18": {
+      "x": 1192,
+      "y": 505,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3B_Corridor_1": {
+      "x": 1217,
+      "y": 537,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_2": {
+      "x": 1241,
+      "y": 570,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_3": {
+      "x": 1266,
+      "y": 602,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_4": {
+      "x": 1291,
+      "y": 634,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_5": {
+      "x": 1315,
+      "y": 667,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_6": {
+      "x": 1340,
+      "y": 699,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_7": {
+      "x": 1365,
+      "y": 732,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_8": {
+      "x": 1389,
+      "y": 764,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_9": {
+      "x": 1414,
+      "y": 796,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_10": {
+      "x": 1438,
+      "y": 829,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_11": {
+      "x": 1463,
+      "y": 861,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_12": {
+      "x": 1488,
+      "y": 893,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_13": {
+      "x": 1512,
+      "y": 926,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_14": {
+      "x": 1537,
+      "y": 958,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3A_Corridor_1": {
+      "x": 1532,
+      "y": 998,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_2": {
+      "x": 1527,
+      "y": 1038,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_3": {
+      "x": 1522,
+      "y": 1078,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_4": {
+      "x": 1517,
+      "y": 1118,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_5": {
+      "x": 1512,
+      "y": 1158,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_6": {
+      "x": 1507,
+      "y": 1198,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_7": {
+      "x": 1502,
+      "y": 1238,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_8": {
+      "x": 1498,
+      "y": 1279,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_9": {
+      "x": 1493,
+      "y": 1319,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_10": {
+      "x": 1488,
+      "y": 1359,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_11": {
+      "x": 1483,
+      "y": 1399,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_12": {
+      "x": 1478,
+      "y": 1439,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_13": {
+      "x": 1473,
+      "y": 1479,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_14": {
+      "x": 1468,
+      "y": 1519,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3A_Corridor_15": {
+      "x": 1463,
+      "y": 1559,
+      "floor": 3,
+      "block": "A",
+      "label": "Corridor (L3 Block A)"
+    },
+    "L3B_Corridor_15": {
+      "x": 1216,
+      "y": 537,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_16": {
+      "x": 1181,
+      "y": 564,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_17": {
+      "x": 1145,
+      "y": 591,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_18": {
+      "x": 1110,
+      "y": 618,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_19": {
+      "x": 1136,
+      "y": 649,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_20": {
+      "x": 1162,
+      "y": 679,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_21": {
+      "x": 1187,
+      "y": 710,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_22": {
+      "x": 1213,
+      "y": 740,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_23": {
+      "x": 1239,
+      "y": 771,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_24": {
+      "x": 1523,
+      "y": 1067,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3B_Corridor_25": {
+      "x": 1479,
+      "y": 1061,
+      "floor": 3,
+      "block": "B",
+      "label": "Corridor (L3 Block B)"
+    },
+    "L3C_Corridor_19": {
+      "x": 1054,
+      "y": 463,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_20": {
+      "x": 1018,
+      "y": 463,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_21": {
+      "x": 982,
+      "y": 463,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_22": {
+      "x": 707,
+      "y": 377,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
+    "L3C_Corridor_23": {
+      "x": 707,
+      "y": 417,
+      "floor": 3,
+      "block": "C",
+      "label": "Corridor (L3 Block C)"
+    },
     "L1A_VVIP_Lounge": {
-      "x": 1422,
-      "y": 969,
+      "x": 1425,
+      "y": 1031,
       "floor": 1,
       "block": "A",
       "label": "VVIP Lounge"
     },
     "L1A_Stairs_1": {
-      "x": 1645,
-      "y": 1031,
+      "x": 1637,
+      "y": 1122,
       "floor": 1,
       "block": "A",
       "label": "Stairs 1 – Block A"
     },
     "L1A_Stairs_2": {
-      "x": 1363,
-      "y": 1175,
+      "x": 1337,
+      "y": 1225,
       "floor": 1,
       "block": "A",
       "label": "Stairs 2 – Block A"
     },
     "L1B_Resource_Centre": {
       "x": 1388,
-      "y": 635,
+      "y": 693,
       "floor": 1,
       "block": "B",
       "label": "Hamzah Fansuri KICT Resource Centre"
     },
     "L1B_Lift": {
       "x": 1231,
-      "y": 575,
+      "y": 633,
       "floor": 1,
       "block": "B",
       "label": "Elevator – Block B"
     },
     "L1B_Stairs_Resource": {
       "x": 1447,
-      "y": 674,
+      "y": 732,
       "floor": 1,
       "block": "B",
       "label": "Stairs 2 – Block B (Resource Centre)"
     },
     "L1B_Spiral_Stairs": {
       "x": 1206,
-      "y": 651,
+      "y": 709,
       "floor": 1,
       "block": "B",
       "label": "Stairs 1 – Block B (Spiral)"
     },
     "L1B_Computer_Lab_B": {
       "x": 1066,
-      "y": 304,
+      "y": 362,
       "floor": 1,
       "block": "B",
       "label": "Comp Lab (B)"
@@ -695,1347 +1563,759 @@
     },
     "L1C_Stairs_West": {
       "x": 1001,
-      "y": 437,
+      "y": 495,
       "floor": 1,
       "block": "C",
       "label": "Stairs 2 – Block C"
     },
     "L1C_Stairs_East": {
-      "x": 526,
-      "y": 251,
+      "x": 548,
+      "y": 296,
       "floor": 1,
       "block": "C",
       "label": "Stairs 1 – Block C"
     },
     "L1D_Gamesmy": {
-      "x": 334,
-      "y": 446,
+      "x": 368,
+      "y": 495,
       "floor": 1,
       "block": "D",
       "label": "Gamesmy Studio"
     },
     "L1D_Lift": {
-      "x": 157,
-      "y": 486,
+      "x": 188,
+      "y": 545,
       "floor": 1,
       "block": "D",
       "label": "Elevator – Block D"
     },
     "L1E_IIUM_Academy": {
-      "x": 104,
-      "y": 838,
+      "x": 99,
+      "y": 893,
       "floor": 1,
       "block": "E",
       "label": "IIUM Academy of Graduate and Professional Studies"
     },
     "L1E_Stairs_North": {
-      "x": 167,
-      "y": 1032,
+      "x": 134,
+      "y": 1094,
       "floor": 1,
       "block": "E",
       "label": "Stairs – Block E"
     },
     "L1E_Stairs_South": {
-      "x": 188,
-      "y": 468,
+      "x": 219,
+      "y": 526,
       "floor": 1,
       "block": "D",
       "label": "Stairs – Block D"
     },
-    "L3A_Research_Unit_1": {
-      "x": 1452,
-      "y": 1412,
-      "floor": 3,
-      "block": "A",
-      "label": "Research Unit 1"
-    },
-    "L3A_INHART_Admin_Office": {
-      "x": 1514,
-      "y": 1215,
-      "floor": 3,
-      "block": "A",
-      "label": "INHART Admin Office"
-    },
-    "L3B_Research_Unit_3": {
-      "x": 1400,
-      "y": 814,
-      "floor": 3,
-      "block": "B",
-      "label": "Research Unit 3"
-    },
-    "L3B_Research_Unit_4": {
-      "x": 1350,
-      "y": 749,
-      "floor": 3,
-      "block": "B",
-      "label": "Research Unit 4"
-    },
-    "L3B_Research_Unit_5": {
-      "x": 1275,
-      "y": 651,
-      "floor": 3,
-      "block": "B",
-      "label": "Research Unit 5"
-    },
-    "L3B_Resting_Area": {
-      "x": 1251,
-      "y": 765,
-      "floor": 3,
-      "block": "B",
-      "label": "Resting Area"
-    },
-    "L3B_INHART_Dean_s_Office": {
-      "x": 1434,
-      "y": 788,
-      "floor": 3,
-      "block": "B",
-      "label": "INHART Dean's Office"
-    },
-    "L3B_OSHBE": {
-      "x": 1359,
-      "y": 690,
-      "floor": 3,
-      "block": "B",
-      "label": "OSHBE"
-    },
-    "L3B_Cyber_Security_Centre_of_Excellence": {
-      "x": 1285,
-      "y": 592,
-      "floor": 3,
-      "block": "B",
-      "label": "Cyber Security Centre of Excellence"
-    },
-    "L3C_Lecturers_Room": {
-      "x": 814,
-      "y": 419,
-      "floor": 3,
-      "block": "C",
-      "label": "Lecturers' Room"
-    },
-    "L3C_ICT_TL_3": {
-      "x": 934,
-      "y": 350,
-      "floor": 3,
-      "block": "C",
-      "label": "ICT TL 3"
-    },
-    "L3C_ICT_TL_4": {
-      "x": 854,
-      "y": 350,
-      "floor": 3,
-      "block": "C",
-      "label": "ICT TL 4"
-    },
-    "L3C_ICT_TL_5": {
-      "x": 774,
-      "y": 350,
-      "floor": 3,
-      "block": "C",
-      "label": "ICT TL 5"
-    },
-    "L3C_ICT_TL_6": {
-      "x": 707,
-      "y": 350,
-      "floor": 3,
-      "block": "C",
-      "label": "ICT TL 6"
-    },
-    "L3D_Server_Area": {
-      "x": 111,
-      "y": 840,
-      "floor": 3,
-      "block": "D",
-      "label": "Server Room"
-    },
-    "L3D_Multipurpose_Room": {
-      "x": 100,
-      "y": 963,
-      "floor": 3,
-      "block": "D",
-      "label": "IIUM Academy Multipurpose Room"
-    },
-    "L3D_Seminar_Room_1": {
-      "x": 144,
-      "y": 967,
-      "floor": 3,
-      "block": "D",
-      "label": "IIUM Academy Seminar Room 1"
-    },
-    "L3D_Seminar_Room_2": {
-      "x": 133,
-      "y": 1089,
-      "floor": 3,
-      "block": "D",
-      "label": "IIUM Academy Seminar Room 2"
-    },
-    "L3D_Seminar_Room_3": {
-      "x": 90,
-      "y": 1085,
-      "floor": 3,
-      "block": "D",
-      "label": "IIUM Academy Seminar Room 3"
-    },
-    "L3E_INHART_Laboratory": {
-      "x": 346,
-      "y": 533,
-      "floor": 3,
-      "block": "E",
-      "label": "INHART Laboratory"
-    },
-    "L3E_INHART_PG_Lounge": {
-      "x": 280,
-      "y": 640,
-      "floor": 3,
-      "block": "E",
-      "label": "INHART PG Lounge"
-    },
-    "L3E_IT_Unit": {
-      "x": 373,
-      "y": 567,
-      "floor": 3,
-      "block": "E",
-      "label": "IT Unit"
-    },
-    "L3E_Workshop_Area": {
-      "x": 495,
-      "y": 470,
-      "floor": 3,
-      "block": "E",
-      "label": "Workshop Area"
-    },
-    "L3E_Stairs": {
-      "x": 151,
-      "y": 1209,
-      "floor": 3,
-      "block": "E",
-      "label": "Stairs – Block E"
-    },
-    "L3D_Stairs_1": {
-      "x": 130,
-      "y": 670,
-      "floor": 3,
-      "block": "D",
-      "label": "Stairs – Block D"
-    },
-    "L3C_Stairs_1": {
-      "x": 528,
-      "y": 355,
-      "floor": 3,
-      "block": "C",
-      "label": "Stairs 1 – Block C"
-    },
-    "L3C_Stairs_2": {
-      "x": 1008,
-      "y": 506,
-      "floor": 3,
-      "block": "C",
-      "label": "Stairs 2 – Block C"
-    },
-    "L3B_Stairs_1": {
-      "x": 1431,
-      "y": 1034,
-      "floor": 3,
-      "block": "B",
-      "label": "Stairs 2 – Block B"
-    },
-    "L3A_Stairs": {
-      "x": 1514,
-      "y": 1491,
-      "floor": 3,
-      "block": "A",
-      "label": "Stairs 2 – Block A"
-    },
-    "L3E_Elevator": {
-      "x": 191,
-      "y": 757,
-      "floor": 3,
-      "block": "D",
-      "label": "Elevator – Block D"
-    },
-    "L3B_Elevator": {
-      "x": 1563,
-      "y": 1086,
-      "floor": 3,
-      "block": "B",
-      "label": "Elevator – Block B"
-    },
-    "L3A_Research_Unit_2": {
-      "x": 1470,
-      "y": 1211,
-      "floor": 3,
-      "block": "A",
-      "label": "Research Unit 2"
-    },
-    "L4E_Corridor_1": {
-      "x": 242,
-      "y": 1241,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_2": {
-      "x": 242,
-      "y": 1201,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_3": {
-      "x": 242,
-      "y": 1160,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_4": {
-      "x": 242,
-      "y": 1120,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_5": {
-      "x": 242,
-      "y": 1080,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_6": {
-      "x": 242,
-      "y": 1040,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_7": {
-      "x": 242,
-      "y": 999,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_8": {
-      "x": 242,
-      "y": 959,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_9": {
-      "x": 242,
-      "y": 919,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4E_Corridor_10": {
-      "x": 242,
-      "y": 879,
-      "floor": 4,
-      "block": "E",
-      "label": "Corridor (L4 Block E)"
-    },
-    "L4D_Corridor_1": {
-      "x": 242,
-      "y": 838,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_2": {
-      "x": 242,
-      "y": 798,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_3": {
-      "x": 257,
-      "y": 764,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_4": {
-      "x": 285,
-      "y": 736,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_5": {
-      "x": 314,
-      "y": 707,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_6": {
-      "x": 342,
-      "y": 679,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_7": {
-      "x": 371,
-      "y": 650,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_8": {
-      "x": 399,
-      "y": 622,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_9": {
-      "x": 428,
-      "y": 593,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_10": {
-      "x": 456,
-      "y": 565,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_11": {
-      "x": 485,
-      "y": 536,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_12": {
-      "x": 513,
-      "y": 508,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_13": {
-      "x": 542,
-      "y": 479,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4D_Corridor_14": {
-      "x": 570,
-      "y": 451,
-      "floor": 4,
-      "block": "D",
-      "label": "Corridor (L4 Block D)"
-    },
-    "L4C_Corridor_1": {
-      "x": 607,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_2": {
-      "x": 648,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_3": {
-      "x": 688,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_4": {
-      "x": 728,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_5": {
-      "x": 768,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_6": {
-      "x": 809,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_7": {
-      "x": 849,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_8": {
-      "x": 889,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_9": {
-      "x": 929,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_10": {
-      "x": 970,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_11": {
-      "x": 1010,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_12": {
-      "x": 1050,
-      "y": 444,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_13": {
-      "x": 1079,
-      "y": 472,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_14": {
-      "x": 1107,
-      "y": 500,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4C_Corridor_15": {
-      "x": 1136,
-      "y": 529,
-      "floor": 4,
-      "block": "C",
-      "label": "Corridor (L4 Block C)"
-    },
-    "L4B_Corridor_1": {
-      "x": 1164,
-      "y": 557,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_2": {
-      "x": 1193,
-      "y": 586,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_3": {
-      "x": 1221,
-      "y": 614,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_4": {
-      "x": 1250,
-      "y": 643,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_5": {
-      "x": 1278,
-      "y": 671,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_6": {
-      "x": 1307,
-      "y": 700,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_7": {
-      "x": 1335,
-      "y": 728,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_8": {
-      "x": 1364,
-      "y": 757,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_9": {
-      "x": 1386,
-      "y": 788,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_10": {
-      "x": 1386,
-      "y": 828,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_11": {
-      "x": 1386,
-      "y": 868,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_12": {
-      "x": 1386,
-      "y": 908,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_13": {
-      "x": 1386,
-      "y": 949,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_14": {
-      "x": 1386,
-      "y": 989,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_15": {
-      "x": 1386,
-      "y": 1029,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_16": {
-      "x": 1386,
-      "y": 1069,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_17": {
-      "x": 1386,
-      "y": 1110,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_18": {
-      "x": 1386,
-      "y": 1150,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_19": {
-      "x": 1386,
-      "y": 1190,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4B_Corridor_20": {
-      "x": 1386,
-      "y": 1230,
-      "floor": 4,
-      "block": "B",
-      "label": "Corridor (L4 Block B)"
-    },
-    "L4A_Corridor_1": {
-      "x": 1373,
-      "y": 1265,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_2": {
-      "x": 1345,
-      "y": 1294,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_3": {
-      "x": 1317,
-      "y": 1322,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_4": {
-      "x": 1288,
-      "y": 1351,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_5": {
-      "x": 1260,
-      "y": 1379,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_6": {
-      "x": 1231,
-      "y": 1408,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_7": {
-      "x": 1203,
-      "y": 1436,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_8": {
-      "x": 1174,
-      "y": 1465,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_9": {
-      "x": 1146,
-      "y": 1493,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L4A_Corridor_10": {
-      "x": 1117,
-      "y": 1522,
-      "floor": 4,
-      "block": "A",
-      "label": "Corridor (L4 Block A)"
-    },
-    "L5E_Corridor_1": {
-      "x": 242,
-      "y": 1241,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_2": {
-      "x": 242,
-      "y": 1201,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_3": {
-      "x": 242,
-      "y": 1162,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_4": {
-      "x": 242,
-      "y": 1122,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_5": {
-      "x": 242,
-      "y": 1082,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_6": {
-      "x": 242,
-      "y": 1042,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_7": {
-      "x": 242,
-      "y": 1003,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_8": {
-      "x": 242,
-      "y": 963,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_9": {
-      "x": 242,
-      "y": 923,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5E_Corridor_10": {
-      "x": 242,
-      "y": 883,
-      "floor": 5,
-      "block": "E",
-      "label": "Corridor (L5 Block E)"
-    },
-    "L5D_Corridor_1": {
-      "x": 242,
-      "y": 844,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_2": {
-      "x": 242,
-      "y": 804,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_3": {
-      "x": 252,
-      "y": 769,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_4": {
-      "x": 281,
-      "y": 741,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_5": {
-      "x": 309,
-      "y": 712,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_6": {
-      "x": 337,
-      "y": 684,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_7": {
-      "x": 365,
-      "y": 656,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_8": {
-      "x": 393,
-      "y": 628,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_9": {
-      "x": 421,
-      "y": 600,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_10": {
-      "x": 449,
-      "y": 572,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_11": {
-      "x": 477,
-      "y": 544,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_12": {
-      "x": 505,
-      "y": 516,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_13": {
-      "x": 533,
-      "y": 488,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5D_Corridor_14": {
-      "x": 561,
-      "y": 460,
-      "floor": 5,
-      "block": "D",
-      "label": "Corridor (L5 Block D)"
-    },
-    "L5C_Corridor_1": {
-      "x": 595,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_2": {
-      "x": 634,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_3": {
-      "x": 674,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_4": {
-      "x": 714,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_5": {
-      "x": 754,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_6": {
-      "x": 793,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_7": {
-      "x": 833,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_8": {
-      "x": 873,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_9": {
-      "x": 912,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_10": {
-      "x": 952,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_11": {
-      "x": 992,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_12": {
-      "x": 1032,
-      "y": 444,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_13": {
-      "x": 1065,
-      "y": 458,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_14": {
-      "x": 1093,
-      "y": 486,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5C_Corridor_15": {
-      "x": 1121,
-      "y": 515,
-      "floor": 5,
-      "block": "C",
-      "label": "Corridor (L5 Block C)"
-    },
-    "L5B_Corridor_1": {
-      "x": 1150,
-      "y": 543,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_2": {
-      "x": 1178,
-      "y": 571,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_3": {
-      "x": 1206,
-      "y": 599,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_4": {
-      "x": 1234,
-      "y": 627,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_5": {
-      "x": 1262,
-      "y": 655,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_6": {
-      "x": 1290,
-      "y": 683,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_7": {
-      "x": 1318,
-      "y": 711,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_8": {
-      "x": 1346,
-      "y": 739,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_9": {
-      "x": 1374,
-      "y": 767,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_10": {
-      "x": 1386,
-      "y": 802,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_11": {
-      "x": 1386,
-      "y": 842,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_12": {
-      "x": 1386,
-      "y": 882,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_13": {
-      "x": 1386,
-      "y": 921,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_14": {
-      "x": 1386,
-      "y": 961,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_15": {
-      "x": 1386,
-      "y": 1001,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_16": {
-      "x": 1386,
-      "y": 1041,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_17": {
-      "x": 1386,
-      "y": 1080,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_18": {
-      "x": 1386,
-      "y": 1120,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_19": {
-      "x": 1386,
-      "y": 1160,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
-    "L5B_Corridor_20": {
-      "x": 1386,
-      "y": 1199,
-      "floor": 5,
-      "block": "B",
-      "label": "Corridor (L5 Block B)"
-    },
     "L1C_Student_Lounge_F": {
       "x": 626,
-      "y": 233,
+      "y": 291,
       "floor": 1,
       "block": "C",
       "label": "Student Lounge (Female)"
     },
     "L1C_Student_Lounge_M": {
       "x": 709,
-      "y": 233,
+      "y": 291,
       "floor": 1,
       "block": "C",
       "label": "Student Lounge (Male)"
     },
     "L1C_TL_C1_04": {
       "x": 791,
-      "y": 233,
+      "y": 291,
       "floor": 1,
       "block": "C",
       "label": "TL-C1-04"
     },
     "L1C_TL_C1_03": {
       "x": 833,
-      "y": 233,
+      "y": 291,
       "floor": 1,
       "block": "C",
       "label": "TL-C1-03"
     },
     "L1C_TL_C1_02": {
       "x": 915,
-      "y": 233,
+      "y": 291,
       "floor": 1,
       "block": "C",
       "label": "TL-C1-02"
     },
     "L1C_TL_C1_01": {
       "x": 998,
-      "y": 233,
+      "y": 291,
       "floor": 1,
       "block": "C",
       "label": "TL-C1-01"
     },
     "L1C_ICTSS_OR": {
       "x": 663,
-      "y": 341,
+      "y": 399,
       "floor": 1,
       "block": "C",
       "label": "ICTSS OR"
     },
     "L1C_Hangout_Spot": {
       "x": 833,
-      "y": 293,
+      "y": 351,
       "floor": 1,
       "block": "C",
       "label": "Hangout Spot"
     },
     "L1C_ICT_LR_1": {
       "x": 915,
-      "y": 293,
+      "y": 351,
       "floor": 1,
       "block": "C",
       "label": "ICT LR 1"
     },
     "L1C_ICT_LR_5": {
       "x": 998,
-      "y": 293,
+      "y": 351,
       "floor": 1,
       "block": "C",
       "label": "ICT LR 5"
     },
     "L1C_ICT_LR_4": {
       "x": 663,
-      "y": 402,
+      "y": 460,
       "floor": 1,
       "block": "C",
       "label": "ICT LR 4"
     },
     "L1C_ICT_LR_3": {
       "x": 746,
-      "y": 402,
+      "y": 460,
       "floor": 1,
       "block": "C",
       "label": "ICT LR 3"
     },
     "L1C_NOL_Neuro_Room": {
       "x": 872,
-      "y": 402,
+      "y": 460,
       "floor": 1,
       "block": "C",
       "label": "NOL Neuro Room"
     },
     "L1C_NOL_Living_Room": {
       "x": 955,
-      "y": 402,
+      "y": 460,
       "floor": 1,
       "block": "C",
       "label": "NOL Living Room"
     },
     "L1B_CITA_1": {
       "x": 1066,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "B",
       "label": "CITA 1"
     },
     "L1B_CITA_2": {
       "x": 1165,
-      "y": 455,
+      "y": 513,
       "floor": 1,
       "block": "B",
       "label": "CITA 2"
     },
     "L1B_CITA_3": {
       "x": 1239,
-      "y": 500,
+      "y": 558,
       "floor": 1,
       "block": "B",
       "label": "CITA 3"
     },
     "L1B_CITA_4": {
       "x": 1123,
-      "y": 528,
+      "y": 586,
       "floor": 1,
       "block": "B",
       "label": "CITA 4"
     },
     "L1D_ICT_LR_6": {
-      "x": 278,
-      "y": 430,
+      "x": 311,
+      "y": 482,
       "floor": 1,
       "block": "D",
       "label": "ICT LR 6"
     },
     "L1D_MOTION_U": {
-      "x": 377,
-      "y": 368,
+      "x": 404,
+      "y": 418,
       "floor": 1,
       "block": "D",
       "label": "MOTION-U"
     },
     "L1D_ICT_LR_2": {
-      "x": 442,
-      "y": 327,
+      "x": 475,
+      "y": 369,
       "floor": 1,
       "block": "D",
       "label": "ICT LR 2"
     },
     "L1D_MOTION_U_Sentral": {
-      "x": 465,
-      "y": 363,
+      "x": 499,
+      "y": 405,
       "floor": 1,
       "block": "D",
       "label": "MOTION-U Sentral"
     },
     "L1A_ZEM_IT_Solutions": {
       "x": 1532,
-      "y": 975,
+      "y": 1051,
       "floor": 1,
       "block": "A",
       "label": "ZEM IT Solutions"
     },
     "L1A_MART": {
-      "x": 1575,
-      "y": 1000,
+      "x": 1571,
+      "y": 1082,
       "floor": 1,
       "block": "A",
       "label": "MART"
     },
     "L1A_Cafeteria": {
-      "x": 1422,
-      "y": 1126,
+      "x": 1402,
+      "y": 1186,
       "floor": 1,
       "block": "A",
       "label": "Cafeteria"
+    },
+    "L5E_Corridor_1": {
+      "x": 114,
+      "y": 996,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_2": {
+      "x": 119,
+      "y": 956,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_3": {
+      "x": 124,
+      "y": 916,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_4": {
+      "x": 129,
+      "y": 876,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_5": {
+      "x": 134,
+      "y": 836,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_6": {
+      "x": 139,
+      "y": 796,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_7": {
+      "x": 143,
+      "y": 757,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_8": {
+      "x": 148,
+      "y": 717,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_9": {
+      "x": 153,
+      "y": 677,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_10": {
+      "x": 158,
+      "y": 637,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_11": {
+      "x": 163,
+      "y": 597,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5E_Corridor_12": {
+      "x": 168,
+      "y": 557,
+      "floor": 5,
+      "block": "E",
+      "label": "Corridor (L5 Block E)"
+    },
+    "L5D_Corridor_1": {
+      "x": 201,
+      "y": 537,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_2": {
+      "x": 233,
+      "y": 517,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_3": {
+      "x": 266,
+      "y": 496,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_4": {
+      "x": 299,
+      "y": 476,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_5": {
+      "x": 332,
+      "y": 456,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_6": {
+      "x": 364,
+      "y": 436,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_7": {
+      "x": 397,
+      "y": 416,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_8": {
+      "x": 430,
+      "y": 396,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_9": {
+      "x": 463,
+      "y": 375,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_10": {
+      "x": 495,
+      "y": 355,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5D_Corridor_11": {
+      "x": 528,
+      "y": 335,
+      "floor": 5,
+      "block": "D",
+      "label": "Corridor (L5 Block D)"
+    },
+    "L5C_Corridor_1": {
+      "x": 569,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_2": {
+      "x": 610,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_3": {
+      "x": 651,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_4": {
+      "x": 691,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_5": {
+      "x": 732,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_6": {
+      "x": 773,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_7": {
+      "x": 814,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_8": {
+      "x": 855,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_9": {
+      "x": 896,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_10": {
+      "x": 937,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_11": {
+      "x": 977,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_12": {
+      "x": 1018,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_13": {
+      "x": 1059,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_14": {
+      "x": 1100,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_15": {
+      "x": 1100,
+      "y": 374,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_16": {
+      "x": 1100,
+      "y": 413,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_17": {
+      "x": 1100,
+      "y": 452,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_18": {
+      "x": 1100,
+      "y": 491,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_19": {
+      "x": 1141,
+      "y": 491,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_20": {
+      "x": 1181,
+      "y": 491,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_21": {
+      "x": 1222,
+      "y": 491,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5B_Corridor_1": {
+      "x": 1253,
+      "y": 518,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_2": {
+      "x": 1285,
+      "y": 546,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_3": {
+      "x": 1316,
+      "y": 573,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_4": {
+      "x": 1347,
+      "y": 600,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_5": {
+      "x": 1397,
+      "y": 577,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_6": {
+      "x": 1410,
+      "y": 615,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_7": {
+      "x": 1422,
+      "y": 653,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_8": {
+      "x": 1435,
+      "y": 691,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_9": {
+      "x": 1447,
+      "y": 729,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_10": {
+      "x": 1460,
+      "y": 767,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_11": {
+      "x": 1472,
+      "y": 805,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_12": {
+      "x": 1485,
+      "y": 843,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_13": {
+      "x": 1442,
+      "y": 851,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_14": {
+      "x": 1399,
+      "y": 859,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5B_Corridor_15": {
+      "x": 1356,
+      "y": 867,
+      "floor": 5,
+      "block": "B",
+      "label": "Corridor (L5 Block B)"
+    },
+    "L5C_Corridor_22": {
+      "x": 647,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_23": {
+      "x": 647,
+      "y": 371,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_24": {
+      "x": 647,
+      "y": 406,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_25": {
+      "x": 647,
+      "y": 442,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_26": {
+      "x": 685,
+      "y": 442,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_27": {
+      "x": 723,
+      "y": 442,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_28": {
+      "x": 975,
+      "y": 335,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_29": {
+      "x": 975,
+      "y": 376,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_30": {
+      "x": 975,
+      "y": 416,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_31": {
+      "x": 975,
+      "y": 457,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_32": {
+      "x": 1100,
+      "y": 445,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_33": {
+      "x": 1058,
+      "y": 445,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_34": {
+      "x": 1015,
+      "y": 445,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_35": {
+      "x": 1206,
+      "y": 491,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_36": {
+      "x": 1206,
+      "y": 457,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_37": {
+      "x": 1206,
+      "y": 422,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
+    },
+    "L5C_Corridor_38": {
+      "x": 1206,
+      "y": 388,
+      "floor": 5,
+      "block": "C",
+      "label": "Corridor (L5 Block C)"
     },
     "L2E_Corridor_1": {
       "x": 118,
@@ -2668,1402 +2948,1290 @@
       "label": "Corridor (L2 Block B)"
     },
     "L1E_Corridor_1": {
-      "x": 126,
-      "y": 1043,
+      "x": 92,
+      "y": 1099,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_2": {
-      "x": 126,
-      "y": 1002,
+      "x": 98,
+      "y": 1058,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_3": {
-      "x": 126,
-      "y": 961,
+      "x": 103,
+      "y": 1018,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_4": {
-      "x": 126,
-      "y": 920,
+      "x": 109,
+      "y": 977,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_5": {
-      "x": 126,
-      "y": 879,
+      "x": 115,
+      "y": 937,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_6": {
-      "x": 126,
-      "y": 838,
+      "x": 120,
+      "y": 896,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_7": {
       "x": 126,
-      "y": 798,
+      "y": 856,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_8": {
-      "x": 126,
-      "y": 757,
+      "x": 132,
+      "y": 815,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_9": {
-      "x": 126,
-      "y": 716,
+      "x": 137,
+      "y": 774,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_10": {
-      "x": 126,
-      "y": 675,
+      "x": 143,
+      "y": 734,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_11": {
-      "x": 126,
-      "y": 634,
+      "x": 149,
+      "y": 693,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_12": {
-      "x": 126,
-      "y": 593,
+      "x": 154,
+      "y": 653,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1E_Corridor_13": {
-      "x": 126,
-      "y": 552,
+      "x": 160,
+      "y": 612,
       "floor": 1,
       "block": "E",
       "label": "Corridor (L1 Block E)"
     },
     "L1D_Corridor_1": {
-      "x": 159,
-      "y": 531,
+      "x": 193,
+      "y": 590,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_2": {
-      "x": 192,
-      "y": 511,
+      "x": 225,
+      "y": 567,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_3": {
-      "x": 224,
-      "y": 490,
+      "x": 258,
+      "y": 545,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_4": {
-      "x": 257,
-      "y": 469,
+      "x": 291,
+      "y": 522,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_5": {
-      "x": 290,
-      "y": 448,
+      "x": 323,
+      "y": 500,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_6": {
-      "x": 323,
-      "y": 428,
+      "x": 356,
+      "y": 477,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_7": {
-      "x": 356,
-      "y": 407,
+      "x": 389,
+      "y": 455,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_8": {
-      "x": 388,
-      "y": 386,
+      "x": 422,
+      "y": 432,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_9": {
-      "x": 421,
-      "y": 366,
+      "x": 454,
+      "y": 410,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_10": {
-      "x": 454,
-      "y": 345,
+      "x": 487,
+      "y": 387,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_11": {
-      "x": 487,
-      "y": 324,
+      "x": 520,
+      "y": 365,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_12": {
-      "x": 519,
-      "y": 303,
+      "x": 552,
+      "y": 342,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_13": {
-      "x": 552,
-      "y": 283,
-      "floor": 1,
-      "block": "D",
-      "label": "Corridor (L1 Block D)"
-    },
-    "L1D_Corridor_14": {
       "x": 585,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1C_Corridor_1": {
       "x": 626,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_2": {
       "x": 668,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_3": {
       "x": 709,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_4": {
       "x": 750,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_5": {
       "x": 791,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_6": {
       "x": 833,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_7": {
       "x": 874,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_8": {
       "x": 915,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_9": {
       "x": 956,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_10": {
       "x": 998,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_11": {
       "x": 1039,
-      "y": 262,
+      "y": 320,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_12": {
       "x": 1039,
-      "y": 304,
+      "y": 362,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_13": {
       "x": 1040,
-      "y": 346,
+      "y": 404,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_14": {
       "x": 1040,
-      "y": 387,
+      "y": 445,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_15": {
       "x": 1040,
-      "y": 429,
+      "y": 487,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1B_Corridor_1": {
       "x": 1078,
-      "y": 445,
+      "y": 503,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_2": {
       "x": 1115,
-      "y": 461,
+      "y": 519,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_3": {
       "x": 1153,
-      "y": 478,
+      "y": 536,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_4": {
       "x": 1190,
-      "y": 494,
+      "y": 552,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_5": {
       "x": 1228,
-      "y": 510,
+      "y": 568,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_6": {
       "x": 1258,
-      "y": 537,
+      "y": 595,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_7": {
       "x": 1287,
-      "y": 564,
+      "y": 622,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_8": {
       "x": 1315,
-      "y": 593,
+      "y": 651,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_9": {
       "x": 1344,
-      "y": 621,
+      "y": 679,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_10": {
       "x": 1372,
-      "y": 650,
+      "y": 708,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_11": {
       "x": 1400,
-      "y": 678,
+      "y": 736,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_12": {
       "x": 1379,
-      "y": 704,
+      "y": 762,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_13": {
       "x": 1357,
-      "y": 730,
+      "y": 788,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_14": {
-      "x": 1380,
-      "y": 752,
+      "x": 1395,
+      "y": 811,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_15": {
-      "x": 1402,
-      "y": 773,
+      "x": 1432,
+      "y": 833,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1A_Corridor_1": {
-      "x": 1402,
-      "y": 812,
+      "x": 1427,
+      "y": 872,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_2": {
-      "x": 1402,
-      "y": 852,
+      "x": 1421,
+      "y": 911,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_3": {
-      "x": 1402,
-      "y": 891,
+      "x": 1416,
+      "y": 950,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_4": {
-      "x": 1402,
-      "y": 930,
+      "x": 1410,
+      "y": 989,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_5": {
-      "x": 1402,
-      "y": 969,
+      "x": 1405,
+      "y": 1028,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_6": {
-      "x": 1402,
-      "y": 1009,
+      "x": 1399,
+      "y": 1066,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_7": {
-      "x": 1402,
-      "y": 1048,
+      "x": 1394,
+      "y": 1105,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_8": {
-      "x": 1402,
-      "y": 1087,
+      "x": 1388,
+      "y": 1144,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_9": {
-      "x": 1402,
-      "y": 1126,
+      "x": 1383,
+      "y": 1183,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_10": {
-      "x": 1402,
-      "y": 1166,
+      "x": 1377,
+      "y": 1222,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_11": {
-      "x": 1402,
-      "y": 1205,
+      "x": 1372,
+      "y": 1261,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1B_Corridor_16": {
       "x": 1040,
-      "y": 429,
+      "y": 487,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_17": {
       "x": 1040,
-      "y": 462,
+      "y": 520,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_18": {
       "x": 1040,
-      "y": 494,
+      "y": 552,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_19": {
       "x": 1079,
-      "y": 516,
+      "y": 574,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_20": {
       "x": 1118,
-      "y": 538,
+      "y": 596,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_21": {
       "x": 1156,
-      "y": 559,
+      "y": 617,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_22": {
       "x": 1195,
-      "y": 581,
+      "y": 639,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_23": {
       "x": 1287,
-      "y": 564,
+      "y": 622,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_24": {
       "x": 1317,
-      "y": 535,
+      "y": 593,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_25": {
       "x": 1347,
-      "y": 505,
+      "y": 563,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_26": {
       "x": 1287,
-      "y": 564,
+      "y": 622,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_27": {
       "x": 1254,
-      "y": 598,
+      "y": 656,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1B_Corridor_28": {
       "x": 1221,
-      "y": 631,
+      "y": 689,
       "floor": 1,
       "block": "B",
       "label": "Corridor (L1 Block B)"
     },
     "L1C_Corridor_16": {
       "x": 1039,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_17": {
       "x": 997,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_18": {
       "x": 955,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_19": {
       "x": 914,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_20": {
       "x": 872,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_21": {
       "x": 830,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_22": {
       "x": 788,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_23": {
       "x": 746,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_24": {
       "x": 705,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_25": {
       "x": 663,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_26": {
       "x": 621,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_27": {
       "x": 805,
-      "y": 372,
+      "y": 430,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_28": {
       "x": 805,
-      "y": 412,
+      "y": 470,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1C_Corridor_29": {
       "x": 805,
-      "y": 451,
+      "y": 509,
       "floor": 1,
       "block": "C",
       "label": "Corridor (L1 Block C)"
     },
     "L1A_Corridor_12": {
-      "x": 1402,
-      "y": 1016,
+      "x": 1398,
+      "y": 1074,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_13": {
-      "x": 1445,
-      "y": 1016,
+      "x": 1441,
+      "y": 1080,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_14": {
-      "x": 1488,
-      "y": 1016,
+      "x": 1484,
+      "y": 1086,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_15": {
-      "x": 1532,
-      "y": 1016,
+      "x": 1526,
+      "y": 1092,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_16": {
-      "x": 1575,
-      "y": 1016,
+      "x": 1569,
+      "y": 1098,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_17": {
-      "x": 1618,
-      "y": 1016,
+      "x": 1612,
+      "y": 1104,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_18": {
-      "x": 1363,
-      "y": 1056,
+      "x": 1354,
+      "y": 1108,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_19": {
-      "x": 1363,
-      "y": 1101,
+      "x": 1348,
+      "y": 1153,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
     "L1A_Corridor_20": {
-      "x": 1363,
-      "y": 1146,
+      "x": 1341,
+      "y": 1197,
       "floor": 1,
       "block": "A",
       "label": "Corridor (L1 Block A)"
     },
+    "L1D_Corridor_14": {
+      "x": 416,
+      "y": 436,
+      "floor": 1,
+      "block": "D",
+      "label": "Corridor (L1 Block D)"
+    },
     "L1D_Corridor_15": {
-      "x": 388,
-      "y": 386,
+      "x": 435,
+      "y": 464,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_16": {
-      "x": 406,
-      "y": 414,
+      "x": 454,
+      "y": 491,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_17": {
-      "x": 424,
-      "y": 442,
+      "x": 240,
+      "y": 557,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_18": {
-      "x": 208,
-      "y": 500,
+      "x": 259,
+      "y": 584,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
     "L1D_Corridor_19": {
-      "x": 226,
-      "y": 528,
+      "x": 277,
+      "y": 611,
       "floor": 1,
       "block": "D",
       "label": "Corridor (L1 Block D)"
     },
-    "L1D_Corridor_20": {
-      "x": 243,
-      "y": 555,
-      "floor": 1,
-      "block": "D",
-      "label": "Corridor (L1 Block D)"
-    },
-    "L3D_Corridor_1": {
-      "x": 101,
-      "y": 1209,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_2": {
-      "x": 105,
-      "y": 1168,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_3": {
-      "x": 108,
-      "y": 1128,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_4": {
-      "x": 112,
-      "y": 1087,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_5": {
-      "x": 115,
-      "y": 1046,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_6": {
-      "x": 119,
-      "y": 1005,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_7": {
-      "x": 123,
-      "y": 965,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_8": {
-      "x": 126,
-      "y": 924,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_9": {
-      "x": 130,
-      "y": 883,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_10": {
-      "x": 133,
-      "y": 842,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_11": {
-      "x": 137,
-      "y": 802,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_12": {
-      "x": 140,
-      "y": 761,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3D_Corridor_13": {
-      "x": 144,
-      "y": 720,
-      "floor": 3,
-      "block": "D",
-      "label": "Corridor (L3 Block D)"
-    },
-    "L3E_Corridor_1": {
-      "x": 175,
-      "y": 696,
-      "floor": 3,
+    "L4E_Corridor_1": {
+      "x": 206,
+      "y": 1070,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_2": {
-      "x": 205,
-      "y": 671,
-      "floor": 3,
+    "L4E_Corridor_2": {
+      "x": 211,
+      "y": 1031,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_3": {
-      "x": 236,
-      "y": 647,
-      "floor": 3,
+    "L4E_Corridor_3": {
+      "x": 217,
+      "y": 992,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_4": {
-      "x": 267,
-      "y": 623,
-      "floor": 3,
+    "L4E_Corridor_4": {
+      "x": 222,
+      "y": 954,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_5": {
-      "x": 298,
-      "y": 599,
-      "floor": 3,
+    "L4E_Corridor_5": {
+      "x": 228,
+      "y": 915,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_6": {
-      "x": 328,
-      "y": 574,
-      "floor": 3,
+    "L4E_Corridor_6": {
+      "x": 233,
+      "y": 876,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_7": {
-      "x": 359,
-      "y": 550,
-      "floor": 3,
+    "L4E_Corridor_7": {
+      "x": 239,
+      "y": 837,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_8": {
-      "x": 390,
-      "y": 526,
-      "floor": 3,
+    "L4E_Corridor_8": {
+      "x": 244,
+      "y": 798,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_9": {
-      "x": 420,
-      "y": 501,
-      "floor": 3,
+    "L4E_Corridor_9": {
+      "x": 250,
+      "y": 759,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_10": {
-      "x": 451,
-      "y": 477,
-      "floor": 3,
+    "L4E_Corridor_10": {
+      "x": 255,
+      "y": 721,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_11": {
-      "x": 482,
-      "y": 453,
-      "floor": 3,
+    "L4E_Corridor_11": {
+      "x": 261,
+      "y": 682,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_12": {
-      "x": 513,
-      "y": 429,
-      "floor": 3,
+    "L4E_Corridor_12": {
+      "x": 266,
+      "y": 643,
+      "floor": 4,
       "block": "E",
-      "label": "Corridor (L3 Block E)"
+      "label": "Corridor (L4 Block E)"
     },
-    "L3E_Corridor_13": {
-      "x": 543,
-      "y": 404,
-      "floor": 3,
-      "block": "E",
-      "label": "Corridor (L3 Block E)"
+    "L4D_Corridor_1": {
+      "x": 296,
+      "y": 619,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
     },
-    "L3E_Corridor_14": {
-      "x": 574,
-      "y": 380,
-      "floor": 3,
-      "block": "E",
-      "label": "Corridor (L3 Block E)"
+    "L4D_Corridor_2": {
+      "x": 327,
+      "y": 594,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
     },
-    "L3C_Corridor_1": {
-      "x": 614,
-      "y": 380,
-      "floor": 3,
+    "L4D_Corridor_3": {
+      "x": 357,
+      "y": 570,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_4": {
+      "x": 387,
+      "y": 546,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_5": {
+      "x": 417,
+      "y": 522,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_6": {
+      "x": 448,
+      "y": 497,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_7": {
+      "x": 478,
+      "y": 473,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_8": {
+      "x": 508,
+      "y": 449,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_9": {
+      "x": 538,
+      "y": 425,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_10": {
+      "x": 569,
+      "y": 400,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_11": {
+      "x": 599,
+      "y": 376,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4C_Corridor_1": {
+      "x": 638,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_2": {
-      "x": 654,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_2": {
+      "x": 677,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_3": {
-      "x": 694,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_3": {
+      "x": 716,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_4": {
-      "x": 734,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_4": {
+      "x": 755,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_5": {
-      "x": 774,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_5": {
+      "x": 794,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_6": {
-      "x": 814,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_6": {
+      "x": 834,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_7": {
-      "x": 854,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_7": {
+      "x": 873,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_8": {
-      "x": 894,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_8": {
+      "x": 912,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_9": {
-      "x": 934,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_9": {
+      "x": 951,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_10": {
-      "x": 974,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_10": {
+      "x": 990,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_11": {
-      "x": 1014,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_11": {
+      "x": 1029,
+      "y": 376,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_12": {
-      "x": 1054,
-      "y": 380,
-      "floor": 3,
+    "L4C_Corridor_12": {
+      "x": 1029,
+      "y": 418,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_13": {
-      "x": 1054,
-      "y": 423,
-      "floor": 3,
+    "L4C_Corridor_13": {
+      "x": 1029,
+      "y": 460,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_14": {
-      "x": 1054,
-      "y": 465,
-      "floor": 3,
+    "L4C_Corridor_14": {
+      "x": 1029,
+      "y": 502,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_15": {
-      "x": 1054,
-      "y": 508,
-      "floor": 3,
+    "L4C_Corridor_15": {
+      "x": 1061,
+      "y": 502,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_16": {
-      "x": 1100,
-      "y": 508,
-      "floor": 3,
+    "L4C_Corridor_16": {
+      "x": 1092,
+      "y": 502,
+      "floor": 4,
       "block": "C",
-      "label": "Corridor (L3 Block C)"
+      "label": "Corridor (L4 Block C)"
     },
-    "L3C_Corridor_17": {
-      "x": 1146,
-      "y": 508,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
-    },
-    "L3C_Corridor_18": {
-      "x": 1192,
-      "y": 508,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
-    },
-    "L3B_Corridor_1": {
-      "x": 1217,
-      "y": 541,
-      "floor": 3,
+    "L4B_Corridor_1": {
+      "x": 1125,
+      "y": 524,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_2": {
-      "x": 1242,
-      "y": 573,
-      "floor": 3,
+    "L4B_Corridor_2": {
+      "x": 1158,
+      "y": 547,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_3": {
-      "x": 1267,
-      "y": 606,
-      "floor": 3,
+    "L4B_Corridor_3": {
+      "x": 1191,
+      "y": 569,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_4": {
-      "x": 1292,
-      "y": 638,
-      "floor": 3,
+    "L4B_Corridor_4": {
+      "x": 1223,
+      "y": 592,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_5": {
-      "x": 1317,
-      "y": 671,
-      "floor": 3,
+    "L4B_Corridor_5": {
+      "x": 1256,
+      "y": 614,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_6": {
-      "x": 1342,
-      "y": 703,
-      "floor": 3,
+    "L4B_Corridor_6": {
+      "x": 1289,
+      "y": 637,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_7": {
-      "x": 1367,
-      "y": 736,
-      "floor": 3,
+    "L4B_Corridor_7": {
+      "x": 1322,
+      "y": 659,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_8": {
-      "x": 1392,
-      "y": 768,
-      "floor": 3,
+    "L4B_Corridor_8": {
+      "x": 1348,
+      "y": 687,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_9": {
-      "x": 1417,
-      "y": 801,
-      "floor": 3,
+    "L4B_Corridor_9": {
+      "x": 1374,
+      "y": 716,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_10": {
-      "x": 1442,
-      "y": 833,
-      "floor": 3,
+    "L4B_Corridor_10": {
+      "x": 1399,
+      "y": 744,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_11": {
-      "x": 1467,
-      "y": 866,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_12": {
-      "x": 1492,
-      "y": 898,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_13": {
-      "x": 1517,
-      "y": 931,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3A_Corridor_1": {
-      "x": 1513,
-      "y": 971,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_2": {
-      "x": 1510,
-      "y": 1012,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_3": {
-      "x": 1506,
-      "y": 1052,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_4": {
-      "x": 1503,
-      "y": 1092,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_5": {
-      "x": 1499,
-      "y": 1132,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_6": {
-      "x": 1496,
-      "y": 1173,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_7": {
-      "x": 1492,
-      "y": 1213,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_8": {
-      "x": 1489,
-      "y": 1253,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_9": {
-      "x": 1485,
-      "y": 1293,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_10": {
-      "x": 1482,
-      "y": 1334,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_11": {
-      "x": 1478,
-      "y": 1374,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_12": {
-      "x": 1475,
-      "y": 1414,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_13": {
-      "x": 1471,
-      "y": 1454,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_14": {
-      "x": 1468,
-      "y": 1495,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3A_Corridor_15": {
-      "x": 1464,
-      "y": 1535,
-      "floor": 3,
-      "block": "A",
-      "label": "Corridor (L3 Block A)"
-    },
-    "L3B_Corridor_14": {
-      "x": 1216,
-      "y": 539,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_15": {
-      "x": 1181,
-      "y": 566,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_16": {
-      "x": 1146,
-      "y": 593,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_17": {
-      "x": 1111,
-      "y": 620,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_18": {
-      "x": 1137,
-      "y": 651,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_19": {
-      "x": 1163,
-      "y": 681,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_20": {
-      "x": 1188,
-      "y": 712,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_21": {
-      "x": 1214,
-      "y": 742,
-      "floor": 3,
-      "block": "B",
-      "label": "Corridor (L3 Block B)"
-    },
-    "L3B_Corridor_22": {
-      "x": 1240,
+    "L4B_Corridor_11": {
+      "x": 1425,
       "y": 773,
-      "floor": 3,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_23": {
-      "x": 1507,
-      "y": 1040,
-      "floor": 3,
+    "L4B_Corridor_12": {
+      "x": 1451,
+      "y": 801,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3B_Corridor_24": {
-      "x": 1463,
-      "y": 1037,
-      "floor": 3,
+    "L4A_Corridor_1": {
+      "x": 1446,
+      "y": 840,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_2": {
+      "x": 1440,
+      "y": 878,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_3": {
+      "x": 1435,
+      "y": 917,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_4": {
+      "x": 1429,
+      "y": 955,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_5": {
+      "x": 1424,
+      "y": 994,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_6": {
+      "x": 1418,
+      "y": 1033,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_7": {
+      "x": 1413,
+      "y": 1071,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_8": {
+      "x": 1407,
+      "y": 1110,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_9": {
+      "x": 1402,
+      "y": 1148,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_10": {
+      "x": 1396,
+      "y": 1187,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_11": {
+      "x": 1391,
+      "y": 1225,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4A_Corridor_12": {
+      "x": 1385,
+      "y": 1264,
+      "floor": 4,
+      "block": "A",
+      "label": "Corridor (L4 Block A)"
+    },
+    "L4C_Corridor_17": {
+      "x": 665,
+      "y": 376,
+      "floor": 4,
+      "block": "C",
+      "label": "Corridor (L4 Block C)"
+    },
+    "L4C_Corridor_18": {
+      "x": 665,
+      "y": 409,
+      "floor": 4,
+      "block": "C",
+      "label": "Corridor (L4 Block C)"
+    },
+    "L4C_Corridor_19": {
+      "x": 1029,
+      "y": 462,
+      "floor": 4,
+      "block": "C",
+      "label": "Corridor (L4 Block C)"
+    },
+    "L4C_Corridor_20": {
+      "x": 997,
+      "y": 462,
+      "floor": 4,
+      "block": "C",
+      "label": "Corridor (L4 Block C)"
+    },
+    "L4C_Corridor_21": {
+      "x": 964,
+      "y": 462,
+      "floor": 4,
+      "block": "C",
+      "label": "Corridor (L4 Block C)"
+    },
+    "L4D_Corridor_12": {
+      "x": 439,
+      "y": 504,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4D_Corridor_13": {
+      "x": 476,
+      "y": 551,
+      "floor": 4,
+      "block": "D",
+      "label": "Corridor (L4 Block D)"
+    },
+    "L4B_Corridor_13": {
+      "x": 1421,
+      "y": 768,
+      "floor": 4,
       "block": "B",
-      "label": "Corridor (L3 Block B)"
+      "label": "Corridor (L4 Block B)"
     },
-    "L3C_Corridor_19": {
-      "x": 1054,
-      "y": 466,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
+    "L4B_Corridor_14": {
+      "x": 1396,
+      "y": 791,
+      "floor": 4,
+      "block": "B",
+      "label": "Corridor (L4 Block B)"
     },
-    "L3C_Corridor_20": {
-      "x": 1018,
-      "y": 466,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
+    "L4B_Corridor_15": {
+      "x": 1371,
+      "y": 813,
+      "floor": 4,
+      "block": "B",
+      "label": "Corridor (L4 Block B)"
     },
-    "L3C_Corridor_21": {
-      "x": 982,
-      "y": 466,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
-    },
-    "L3C_Corridor_22": {
-      "x": 707,
-      "y": 380,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
-    },
-    "L3C_Corridor_23": {
-      "x": 707,
-      "y": 419,
-      "floor": 3,
-      "block": "C",
-      "label": "Corridor (L3 Block C)"
+    "L4B_Corridor_16": {
+      "x": 1346,
+      "y": 836,
+      "floor": 4,
+      "block": "B",
+      "label": "Corridor (L4 Block B)"
     }
   },
   "edges": {
     "L4E_TL02": {
-      "L4E_Corridor_9": 1
+      "L4E_Corridor_8": 1
     },
     "L4E_TL01": {
       "L4E_Corridor_5": 1
@@ -4072,159 +4240,159 @@
       "L4E_Corridor_8": 1
     },
     "L4E_CyberRange": {
-      "L4E_Corridor_4": 1
+      "L4E_Corridor_5": 1
     },
     "L4D_TL_D404": {
-      "L4D_Corridor_5": 1
+      "L4D_Corridor_3": 1
     },
     "L4D_TL9": {
-      "L4D_Corridor_7": 1
-    },
-    "L4D_TL8": {
-      "L4D_Corridor_10": 1
-    },
-    "L4D_TL7": {
-      "L4D_Corridor_13": 1
-    },
-    "L4D_LT2": {
       "L4D_Corridor_5": 1
     },
+    "L4D_TL8": {
+      "L4D_Corridor_7": 1
+    },
+    "L4D_TL7": {
+      "L4D_Corridor_8": 1
+    },
+    "L4D_LT2": {
+      "L4D_Corridor_3": 1
+    },
     "L4D_LT1": {
-      "L4D_Corridor_12": 1
+      "L4D_Corridor_8": 1
     },
     "L4C_ICT_LR19": {
-      "L4C_Corridor_4": 1
+      "L4C_Corridor_2": 1
     },
     "L4C_HCILab": {
-      "L4C_Corridor_6": 1
+      "L4C_Corridor_4": 1
     },
     "L4C_ACMLab": {
-      "L4C_Corridor_8": 1
+      "L4C_Corridor_6": 1
     },
     "L4C_CiscoLab": {
-      "L4C_Corridor_10": 1
+      "L4C_Corridor_8": 1
     },
     "L4C_OfficeArea": {
-      "L4C_Corridor_13": 1
+      "L4C_Corridor_10": 1
     },
     "L4C_LecturersRoom": {
-      "L4C_Corridor_7": 1
+      "L4C_Corridor_5": 1
     },
     "L4B_Dept_CS": {
-      "L4B_Corridor_5": 1
+      "L4B_Corridor_3": 1
     },
     "L4B_Dept_LIS": {
-      "L4B_Corridor_11": 1
+      "L4B_Corridor_5": 1
     },
     "L4B_Dept_IS": {
-      "L4B_Corridor_14": 1
+      "L4B_Corridor_9": 1
     },
     "L4B_RU10": {
-      "L4B_Corridor_4": 1
+      "L4B_Corridor_2": 1
     },
     "L4B_RU9": {
-      "L4B_Corridor_7": 1
+      "L4B_Corridor_5": 1
     },
     "L4B_RU8": {
-      "L4B_Corridor_14": 1
+      "L4B_Corridor_8": 1
     },
     "L4A_IIIT": {
-      "L4A_Corridor_1": 1
+      "L4A_Corridor_4": 1
     },
     "L4A_RU7": {
-      "L4A_Corridor_5": 1
+      "L4A_Corridor_7": 1
     },
     "L4A_RU6": {
-      "L4A_Corridor_8": 1
+      "L4A_Corridor_9": 1
     },
     "L4E_Stairs": {
       "L3E_Stairs": 10,
       "L5E_Stairs": 10,
-      "L4E_Corridor_2": 1
+      "L4E_Corridor_1": 1
     },
     "L4D_Stairs_L": {
       "L3D_Stairs_1": 10,
       "L5D_Stairs_L": 10,
-      "L4D_Corridor_1": 1
+      "L4E_Corridor_12": 1
     },
     "L4D_Elevator": {
       "L3E_Elevator": 4,
       "L5D_Elevator": 4,
-      "L4D_Corridor_3": 8
+      "L4E_Corridor_11": 8
     },
     "L4C_Stairs_L": {
       "L3C_Stairs_1": 10,
       "L5D_Stairs_R": 10,
-      "L4C_Corridor_2": 1
+      "L4D_Corridor_11": 1
     },
     "L4C_Stairs_R": {
       "L3C_Stairs_2": 10,
       "L5C_Stairs": 10,
-      "L4C_Corridor_14": 1
+      "L4C_Corridor_20": 1
     },
     "L4B_Stairs": {
       "L3B_Stairs_1": 10,
       "L5B_Stairs": 10,
-      "L4B_Corridor_19": 1
+      "L4B_Corridor_16": 1
     },
     "L4B_Elevator": {
       "L3B_Elevator": 4,
       "L5B_Elevator": 4,
-      "L4B_Corridor_17": 8
+      "L4A_Corridor_3": 8
     },
     "L4A_Stairs": {
       "L3A_Stairs": 10,
-      "L4A_Corridor_8": 1
+      "L4A_Corridor_10": 1
     },
     "L5E_TL01": {
       "L5E_Corridor_8": 1
     },
     "L5E_TL02": {
-      "L5E_Corridor_4": 1
+      "L5E_Corridor_5": 1
     },
     "L5E_TL04": {
       "L5E_Corridor_8": 1
     },
     "L5E_TL03": {
-      "L5E_Corridor_4": 1
+      "L5E_Corridor_5": 1
     },
     "L5D_TR04": {
-      "L5D_Corridor_4": 1
+      "L5D_Corridor_3": 1
     },
     "L5D_TR03": {
-      "L5D_Corridor_7": 1
+      "L5D_Corridor_5": 1
     },
     "L5D_TR02": {
-      "L5D_Corridor_11": 1
+      "L5D_Corridor_7": 1
     },
     "L5D_TR01": {
-      "L5D_Corridor_13": 1
+      "L5D_Corridor_9": 1
     },
     "L5C_LecturersRooms": {
-      "L5C_Corridor_10": 1
+      "L5C_Corridor_9": 1
     },
     "L5C_LecturersRooms_Centre": {
-      "L5C_Corridor_8": 1
+      "L5C_Corridor_7": 1
     },
     "L5C_LecturersRooms_West": {
-      "L5C_Corridor_4": 1
+      "L5C_Corridor_25": 1
     },
     "L5B_ConfRoom": {
-      "L5B_Corridor_6": 1
+      "L5B_Corridor_2": 1
     },
     "L5B_VIP_Lounge": {
-      "L5B_Corridor_10": 1
+      "L5B_Corridor_6": 1
     },
     "L5B_GeneralOffice": {
-      "L5B_Corridor_14": 1
+      "L5B_Corridor_9": 1
     },
     "L5E_Stairs": {
       "L4E_Stairs": 10,
-      "L5E_Corridor_2": 1
+      "L5E_Corridor_1": 1
     },
     "L5D_Stairs_L": {
       "L4D_Stairs_L": 10,
-      "L5D_Corridor_1": 1
+      "L5E_Corridor_11": 1
     },
     "L5D_Elevator": {
       "L4D_Elevator": 4,
@@ -4232,19 +4400,19 @@
     },
     "L5D_Stairs_R": {
       "L4C_Stairs_L": 10,
-      "L5C_Corridor_2": 1
+      "L5D_Corridor_11": 1
     },
     "L5C_Stairs": {
       "L4C_Stairs_R": 10,
-      "L5C_Corridor_14": 1
+      "L5C_Corridor_33": 1
     },
     "L5B_Stairs": {
       "L4B_Stairs": 10,
-      "L5B_Corridor_19": 1
+      "L5B_Corridor_15": 1
     },
     "L5B_Elevator": {
       "L4B_Elevator": 4,
-      "L5B_Corridor_18": 8
+      "L5B_Corridor_8": 8
     },
     "L2E_Conference": {
       "L2E_Corridor_6": 1
@@ -4256,8 +4424,8 @@
       "L2E_Corridor_8": 1
     },
     "L2E_Stairs": {
-      "L1E_Stairs_North": 10,
       "L3E_Stairs": 10,
+      "L1E_Stairs_North": 10,
       "L2E_Corridor_1": 1
     },
     "L2D_ICT_LR13": {
@@ -4273,18 +4441,18 @@
       "L2D_Corridor_4": 1
     },
     "L2D_Elevator": {
-      "L1D_Lift": 4,
       "L3E_Elevator": 4,
+      "L1D_Lift": 4,
       "L2E_Corridor_11": 8
     },
     "L2D_Stairs_L": {
-      "L1E_Stairs_South": 10,
       "L3D_Stairs_1": 10,
+      "L1E_Stairs_South": 10,
       "L2D_Corridor_1": 1
     },
     "L2D_Stairs_R": {
-      "L1C_Stairs_East": 10,
       "L3C_Stairs_1": 10,
+      "L1C_Stairs_East": 10,
       "L2D_Corridor_11": 1
     },
     "L2C_Comp_Intel": {
@@ -4327,8 +4495,8 @@
       "L2C_Corridor_1": 1
     },
     "L2C_Stairs": {
-      "L1C_Stairs_West": 10,
       "L3C_Stairs_2": 10,
+      "L1C_Stairs_West": 10,
       "L2C_Corridor_16": 1
     },
     "L2B_Staff_Common": {
@@ -4347,13 +4515,13 @@
       "L2B_Corridor_9": 1
     },
     "L2B_Elevator": {
-      "L1B_Lift": 4,
       "L3B_Elevator": 4,
+      "L1B_Lift": 4,
       "L2A_Corridor_3": 8
     },
     "L2B_Stairs": {
-      "L1B_Stairs_Resource": 10,
       "L3B_Stairs_1": 10,
+      "L1B_Stairs_Resource": 10,
       "L2B_Corridor_18": 1
     },
     "L2A_Deputy_Dean": {
@@ -4367,66 +4535,9 @@
       "L2A_Corridor_18": 1
     },
     "L2A_Stairs_S": {
-      "L1A_Stairs_2": 10,
       "L3A_Stairs": 10,
+      "L1A_Stairs_2": 10,
       "L2A_Corridor_22": 1
-    },
-    "L1A_VVIP_Lounge": {
-      "L1A_Corridor_5": 1
-    },
-    "L1A_Stairs_1": {
-      "L2A_Stairs_N": 10,
-      "L1A_Corridor_17": 1
-    },
-    "L1A_Stairs_2": {
-      "L2A_Stairs_S": 10,
-      "L1A_Corridor_20": 1
-    },
-    "L1B_Resource_Centre": {
-      "L1B_Corridor_10": 1
-    },
-    "L1B_Lift": {
-      "L2B_Elevator": 4,
-      "L1B_Corridor_27": 8
-    },
-    "L1B_Stairs_Resource": {
-      "L2B_Stairs": 10,
-      "L1B_Corridor_11": 1
-    },
-    "L1B_Spiral_Stairs": {
-      "L1B_Corridor_28": 1
-    },
-    "L1B_Computer_Lab_B": {
-      "L1C_Corridor_12": 1
-    },
-    "L1C_Courtyard": {
-      "L1A_Corridor_18": 1
-    },
-    "L1C_Stairs_West": {
-      "L2C_Stairs": 10,
-      "L1C_Corridor_15": 1
-    },
-    "L1C_Stairs_East": {
-      "L2D_Stairs_R": 10,
-      "L1D_Corridor_13": 1
-    },
-    "L1D_Gamesmy": {
-      "L1D_Corridor_6": 1
-    },
-    "L1D_Lift": {
-      "L2D_Elevator": 4,
-      "L1D_Corridor_2": 8
-    },
-    "L1E_IIUM_Academy": {
-      "L1E_Corridor_6": 1
-    },
-    "L1E_Stairs_North": {
-      "L2E_Stairs": 10,
-      "L1E_Corridor_1": 1
-    },
-    "L1E_Stairs_South": {
-      "L2D_Stairs_L": 10,
-      "L1D_Corridor_18": 1
     },
     "L3A_Research_Unit_1": {
       "L3A_Corridor_12": 1
@@ -4444,7 +4555,7 @@
       "L3B_Corridor_4": 1
     },
     "L3B_Resting_Area": {
-      "L3B_Corridor_22": 1
+      "L3B_Corridor_23": 1
     },
     "L3B_INHART_Dean_s_Office": {
       "L3B_Corridor_9": 1
@@ -4505,12 +4616,12 @@
     "L3D_Stairs_1": {
       "L2D_Stairs_L": 10,
       "L4D_Stairs_L": 10,
-      "L3D_Corridor_13": 1
+      "L3E_Corridor_1": 1
     },
     "L3C_Stairs_1": {
       "L2D_Stairs_R": 10,
       "L4C_Stairs_L": 10,
-      "L3E_Corridor_13": 1
+      "L3E_Corridor_14": 1
     },
     "L3C_Stairs_2": {
       "L2C_Stairs": 10,
@@ -4520,7 +4631,7 @@
     "L3B_Stairs_1": {
       "L2B_Stairs": 10,
       "L4B_Stairs": 10,
-      "L3B_Corridor_24": 1
+      "L3B_Corridor_25": 1
     },
     "L3A_Stairs": {
       "L2A_Stairs_S": 10,
@@ -4540,567 +4651,458 @@
     "L3A_Research_Unit_2": {
       "L3A_Corridor_7": 1
     },
-    "L4E_Corridor_1": {
-      "L4E_Corridor_2": 1
-    },
-    "L4E_Corridor_2": {
-      "L4E_Corridor_1": 1,
-      "L4E_Corridor_3": 1,
-      "L4E_Stairs": 1
-    },
-    "L4E_Corridor_3": {
-      "L4E_Corridor_2": 1,
-      "L4E_Corridor_4": 1
-    },
-    "L4E_Corridor_4": {
-      "L4E_Corridor_3": 1,
-      "L4E_Corridor_5": 1,
-      "L4E_CyberRange": 1
-    },
-    "L4E_Corridor_5": {
-      "L4E_Corridor_4": 1,
-      "L4E_Corridor_6": 1,
-      "L4E_TL01": 1
-    },
-    "L4E_Corridor_6": {
-      "L4E_Corridor_5": 1,
-      "L4E_Corridor_7": 1
-    },
-    "L4E_Corridor_7": {
-      "L4E_Corridor_6": 1,
-      "L4E_Corridor_8": 1
-    },
-    "L4E_Corridor_8": {
-      "L4E_Corridor_7": 1,
-      "L4E_Corridor_9": 1,
-      "L4E_LR20": 1
-    },
-    "L4E_Corridor_9": {
-      "L4E_Corridor_8": 1,
-      "L4E_Corridor_10": 1,
-      "L4E_TL02": 1
-    },
-    "L4E_Corridor_10": {
-      "L4E_Corridor_9": 1,
-      "L4D_Corridor_1": 1
-    },
-    "L4D_Corridor_1": {
-      "L4E_Corridor_10": 1,
-      "L4D_Corridor_2": 1,
-      "L4D_Stairs_L": 1
-    },
-    "L4D_Corridor_2": {
-      "L4D_Corridor_1": 1,
-      "L4D_Corridor_3": 1
-    },
-    "L4D_Corridor_3": {
-      "L4D_Corridor_2": 1,
-      "L4D_Corridor_4": 1,
-      "L4D_Elevator": 8
-    },
-    "L4D_Corridor_4": {
-      "L4D_Corridor_3": 1,
-      "L4D_Corridor_5": 1
-    },
-    "L4D_Corridor_5": {
-      "L4D_Corridor_4": 1,
-      "L4D_Corridor_6": 1,
-      "L4D_LT2": 1,
-      "L4D_TL_D404": 1
-    },
-    "L4D_Corridor_6": {
-      "L4D_Corridor_5": 1,
-      "L4D_Corridor_7": 1
-    },
-    "L4D_Corridor_7": {
-      "L4D_Corridor_6": 1,
-      "L4D_Corridor_8": 1,
-      "L4D_TL9": 1
-    },
-    "L4D_Corridor_8": {
-      "L4D_Corridor_7": 1,
-      "L4D_Corridor_9": 1
-    },
-    "L4D_Corridor_9": {
-      "L4D_Corridor_8": 1,
-      "L4D_Corridor_10": 1
-    },
-    "L4D_Corridor_10": {
-      "L4D_Corridor_9": 1,
-      "L4D_Corridor_11": 1,
-      "L4D_TL8": 1
-    },
-    "L4D_Corridor_11": {
-      "L4D_Corridor_10": 1,
-      "L4D_Corridor_12": 1
-    },
-    "L4D_Corridor_12": {
-      "L4D_Corridor_11": 1,
-      "L4D_Corridor_13": 1,
-      "L4D_LT1": 1
-    },
-    "L4D_Corridor_13": {
-      "L4D_Corridor_12": 1,
-      "L4D_Corridor_14": 1,
-      "L4D_TL7": 1
-    },
-    "L4D_Corridor_14": {
-      "L4D_Corridor_13": 1,
-      "L4C_Corridor_1": 1
-    },
-    "L4C_Corridor_1": {
-      "L4D_Corridor_14": 1,
-      "L4C_Corridor_2": 1
-    },
-    "L4C_Corridor_2": {
-      "L4C_Corridor_1": 1,
-      "L4C_Corridor_3": 1,
-      "L4C_Stairs_L": 1
-    },
-    "L4C_Corridor_3": {
-      "L4C_Corridor_2": 1,
-      "L4C_Corridor_4": 1
-    },
-    "L4C_Corridor_4": {
-      "L4C_Corridor_3": 1,
-      "L4C_Corridor_5": 1,
-      "L4C_ICT_LR19": 1
-    },
-    "L4C_Corridor_5": {
-      "L4C_Corridor_4": 1,
-      "L4C_Corridor_6": 1
-    },
-    "L4C_Corridor_6": {
-      "L4C_Corridor_5": 1,
-      "L4C_Corridor_7": 1,
-      "L4C_HCILab": 1
-    },
-    "L4C_Corridor_7": {
-      "L4C_Corridor_6": 1,
-      "L4C_Corridor_8": 1,
-      "L4C_LecturersRoom": 1
-    },
-    "L4C_Corridor_8": {
-      "L4C_Corridor_7": 1,
-      "L4C_Corridor_9": 1,
-      "L4C_ACMLab": 1
-    },
-    "L4C_Corridor_9": {
-      "L4C_Corridor_8": 1,
-      "L4C_Corridor_10": 1
-    },
-    "L4C_Corridor_10": {
-      "L4C_Corridor_9": 1,
-      "L4C_Corridor_11": 1,
-      "L4C_CiscoLab": 1
-    },
-    "L4C_Corridor_11": {
-      "L4C_Corridor_10": 1,
-      "L4C_Corridor_12": 1
-    },
-    "L4C_Corridor_12": {
-      "L4C_Corridor_11": 1,
-      "L4C_Corridor_13": 1
-    },
-    "L4C_Corridor_13": {
-      "L4C_Corridor_12": 1,
-      "L4C_Corridor_14": 1,
-      "L4C_OfficeArea": 1
-    },
-    "L4C_Corridor_14": {
-      "L4C_Corridor_13": 1,
-      "L4C_Corridor_15": 1,
-      "L4C_Stairs_R": 1
-    },
-    "L4C_Corridor_15": {
-      "L4C_Corridor_14": 1,
-      "L4B_Corridor_1": 1
-    },
-    "L4B_Corridor_1": {
-      "L4C_Corridor_15": 1,
-      "L4B_Corridor_2": 1
-    },
-    "L4B_Corridor_2": {
-      "L4B_Corridor_1": 1,
-      "L4B_Corridor_3": 1
-    },
-    "L4B_Corridor_3": {
-      "L4B_Corridor_2": 1,
-      "L4B_Corridor_4": 1
-    },
-    "L4B_Corridor_4": {
-      "L4B_Corridor_3": 1,
-      "L4B_Corridor_5": 1,
-      "L4B_RU10": 1
-    },
-    "L4B_Corridor_5": {
-      "L4B_Corridor_4": 1,
-      "L4B_Corridor_6": 1,
-      "L4B_Dept_CS": 1
-    },
-    "L4B_Corridor_6": {
-      "L4B_Corridor_5": 1,
-      "L4B_Corridor_7": 1
-    },
-    "L4B_Corridor_7": {
-      "L4B_Corridor_6": 1,
-      "L4B_Corridor_8": 1,
-      "L4B_RU9": 1
-    },
-    "L4B_Corridor_8": {
-      "L4B_Corridor_7": 1,
-      "L4B_Corridor_9": 1
-    },
-    "L4B_Corridor_9": {
-      "L4B_Corridor_8": 1,
-      "L4B_Corridor_10": 1
-    },
-    "L4B_Corridor_10": {
-      "L4B_Corridor_9": 1,
-      "L4B_Corridor_11": 1
-    },
-    "L4B_Corridor_11": {
-      "L4B_Corridor_10": 1,
-      "L4B_Corridor_12": 1,
-      "L4B_Dept_LIS": 1
-    },
-    "L4B_Corridor_12": {
-      "L4B_Corridor_11": 1,
-      "L4B_Corridor_13": 1
-    },
-    "L4B_Corridor_13": {
-      "L4B_Corridor_12": 1,
-      "L4B_Corridor_14": 1
-    },
-    "L4B_Corridor_14": {
-      "L4B_Corridor_13": 1,
-      "L4B_Corridor_15": 1,
-      "L4B_RU8": 1,
-      "L4B_Dept_IS": 1
-    },
-    "L4B_Corridor_15": {
-      "L4B_Corridor_14": 1,
-      "L4B_Corridor_16": 1
-    },
-    "L4B_Corridor_16": {
-      "L4B_Corridor_15": 1,
-      "L4B_Corridor_17": 1
-    },
-    "L4B_Corridor_17": {
-      "L4B_Corridor_16": 1,
-      "L4B_Corridor_18": 1,
-      "L4B_Elevator": 8
-    },
-    "L4B_Corridor_18": {
-      "L4B_Corridor_17": 1,
-      "L4B_Corridor_19": 1
-    },
-    "L4B_Corridor_19": {
-      "L4B_Corridor_18": 1,
-      "L4B_Corridor_20": 1,
-      "L4B_Stairs": 1
-    },
-    "L4B_Corridor_20": {
-      "L4B_Corridor_19": 1,
-      "L4A_Corridor_1": 1
-    },
-    "L4A_Corridor_1": {
-      "L4B_Corridor_20": 1,
-      "L4A_Corridor_2": 1,
-      "L4A_IIIT": 1
-    },
-    "L4A_Corridor_2": {
-      "L4A_Corridor_1": 1,
-      "L4A_Corridor_3": 1
-    },
-    "L4A_Corridor_3": {
-      "L4A_Corridor_2": 1,
-      "L4A_Corridor_4": 1
-    },
-    "L4A_Corridor_4": {
-      "L4A_Corridor_3": 1,
-      "L4A_Corridor_5": 1
-    },
-    "L4A_Corridor_5": {
-      "L4A_Corridor_4": 1,
-      "L4A_Corridor_6": 1,
-      "L4A_RU7": 1
-    },
-    "L4A_Corridor_6": {
-      "L4A_Corridor_5": 1,
-      "L4A_Corridor_7": 1
-    },
-    "L4A_Corridor_7": {
-      "L4A_Corridor_6": 1,
-      "L4A_Corridor_8": 1
-    },
-    "L4A_Corridor_8": {
-      "L4A_Corridor_7": 1,
-      "L4A_Corridor_9": 1,
-      "L4A_Stairs": 1,
-      "L4A_RU6": 1
-    },
-    "L4A_Corridor_9": {
-      "L4A_Corridor_8": 1,
-      "L4A_Corridor_10": 1
-    },
-    "L4A_Corridor_10": {
-      "L4A_Corridor_9": 1
-    },
-    "L5E_Corridor_1": {
-      "L5E_Corridor_2": 1
-    },
-    "L5E_Corridor_2": {
-      "L5E_Corridor_1": 1,
-      "L5E_Corridor_3": 1,
-      "L5E_Stairs": 1
-    },
-    "L5E_Corridor_3": {
-      "L5E_Corridor_2": 1,
-      "L5E_Corridor_4": 1
-    },
-    "L5E_Corridor_4": {
-      "L5E_Corridor_3": 1,
-      "L5E_Corridor_5": 1,
-      "L5E_TL03": 1,
-      "L5E_TL02": 1
-    },
-    "L5E_Corridor_5": {
-      "L5E_Corridor_4": 1,
-      "L5E_Corridor_6": 1
-    },
-    "L5E_Corridor_6": {
-      "L5E_Corridor_5": 1,
-      "L5E_Corridor_7": 1
-    },
-    "L5E_Corridor_7": {
-      "L5E_Corridor_6": 1,
-      "L5E_Corridor_8": 1
-    },
-    "L5E_Corridor_8": {
-      "L5E_Corridor_7": 1,
-      "L5E_Corridor_9": 1,
-      "L5E_TL04": 1,
-      "L5E_TL01": 1
-    },
-    "L5E_Corridor_9": {
-      "L5E_Corridor_8": 1,
-      "L5E_Corridor_10": 1
-    },
-    "L5E_Corridor_10": {
-      "L5E_Corridor_9": 1,
-      "L5D_Corridor_1": 1
-    },
-    "L5D_Corridor_1": {
-      "L5E_Corridor_10": 1,
-      "L5D_Corridor_2": 1,
-      "L5D_Stairs_L": 1
-    },
-    "L5D_Corridor_2": {
-      "L5D_Corridor_1": 1,
-      "L5D_Corridor_3": 1
-    },
-    "L5D_Corridor_3": {
-      "L5D_Corridor_2": 1,
-      "L5D_Corridor_4": 1,
-      "L5D_Elevator": 8
-    },
-    "L5D_Corridor_4": {
-      "L5D_Corridor_3": 1,
-      "L5D_Corridor_5": 1,
-      "L5D_TR04": 1
-    },
-    "L5D_Corridor_5": {
-      "L5D_Corridor_4": 1,
-      "L5D_Corridor_6": 1
-    },
-    "L5D_Corridor_6": {
-      "L5D_Corridor_5": 1,
-      "L5D_Corridor_7": 1
-    },
-    "L5D_Corridor_7": {
-      "L5D_Corridor_6": 1,
-      "L5D_Corridor_8": 1,
-      "L5D_TR03": 1
-    },
-    "L5D_Corridor_8": {
-      "L5D_Corridor_7": 1,
-      "L5D_Corridor_9": 1
-    },
-    "L5D_Corridor_9": {
-      "L5D_Corridor_8": 1,
-      "L5D_Corridor_10": 1
-    },
-    "L5D_Corridor_10": {
-      "L5D_Corridor_9": 1,
-      "L5D_Corridor_11": 1
-    },
-    "L5D_Corridor_11": {
-      "L5D_Corridor_10": 1,
-      "L5D_Corridor_12": 1,
-      "L5D_TR02": 1
-    },
-    "L5D_Corridor_12": {
-      "L5D_Corridor_11": 1,
-      "L5D_Corridor_13": 1
-    },
-    "L5D_Corridor_13": {
-      "L5D_Corridor_12": 1,
-      "L5D_Corridor_14": 1,
-      "L5D_TR01": 1
-    },
-    "L5D_Corridor_14": {
-      "L5D_Corridor_13": 1,
-      "L5C_Corridor_1": 1
-    },
-    "L5C_Corridor_1": {
-      "L5D_Corridor_14": 1,
-      "L5C_Corridor_2": 1
-    },
-    "L5C_Corridor_2": {
-      "L5C_Corridor_1": 1,
-      "L5C_Corridor_3": 1,
-      "L5D_Stairs_R": 1
-    },
-    "L5C_Corridor_3": {
-      "L5C_Corridor_2": 1,
-      "L5C_Corridor_4": 1
-    },
-    "L5C_Corridor_4": {
-      "L5C_Corridor_3": 1,
-      "L5C_Corridor_5": 1,
-      "L5C_LecturersRooms_West": 1
-    },
-    "L5C_Corridor_5": {
-      "L5C_Corridor_4": 1,
-      "L5C_Corridor_6": 1
-    },
-    "L5C_Corridor_6": {
-      "L5C_Corridor_5": 1,
-      "L5C_Corridor_7": 1
-    },
-    "L5C_Corridor_7": {
-      "L5C_Corridor_6": 1,
-      "L5C_Corridor_8": 1
-    },
-    "L5C_Corridor_8": {
-      "L5C_Corridor_7": 1,
-      "L5C_Corridor_9": 1,
-      "L5C_LecturersRooms_Centre": 1
-    },
-    "L5C_Corridor_9": {
-      "L5C_Corridor_8": 1,
-      "L5C_Corridor_10": 1
-    },
-    "L5C_Corridor_10": {
-      "L5C_Corridor_9": 1,
-      "L5C_Corridor_11": 1,
-      "L5C_LecturersRooms": 1
-    },
-    "L5C_Corridor_11": {
-      "L5C_Corridor_10": 1,
-      "L5C_Corridor_12": 1
-    },
-    "L5C_Corridor_12": {
-      "L5C_Corridor_11": 1,
-      "L5C_Corridor_13": 1
-    },
-    "L5C_Corridor_13": {
-      "L5C_Corridor_12": 1,
-      "L5C_Corridor_14": 1
-    },
-    "L5C_Corridor_14": {
-      "L5C_Corridor_13": 1,
-      "L5C_Corridor_15": 1,
-      "L5C_Stairs": 1
-    },
-    "L5C_Corridor_15": {
-      "L5C_Corridor_14": 1,
-      "L5B_Corridor_1": 1
-    },
-    "L5B_Corridor_1": {
-      "L5C_Corridor_15": 1,
-      "L5B_Corridor_2": 1
-    },
-    "L5B_Corridor_2": {
-      "L5B_Corridor_1": 1,
-      "L5B_Corridor_3": 1
-    },
-    "L5B_Corridor_3": {
-      "L5B_Corridor_2": 1,
-      "L5B_Corridor_4": 1
-    },
-    "L5B_Corridor_4": {
-      "L5B_Corridor_3": 1,
-      "L5B_Corridor_5": 1
-    },
-    "L5B_Corridor_5": {
-      "L5B_Corridor_4": 1,
-      "L5B_Corridor_6": 1
-    },
-    "L5B_Corridor_6": {
-      "L5B_Corridor_5": 1,
-      "L5B_Corridor_7": 1,
-      "L5B_ConfRoom": 1
-    },
-    "L5B_Corridor_7": {
-      "L5B_Corridor_6": 1,
-      "L5B_Corridor_8": 1
-    },
-    "L5B_Corridor_8": {
-      "L5B_Corridor_7": 1,
-      "L5B_Corridor_9": 1
-    },
-    "L5B_Corridor_9": {
-      "L5B_Corridor_8": 1,
-      "L5B_Corridor_10": 1
-    },
-    "L5B_Corridor_10": {
-      "L5B_Corridor_9": 1,
-      "L5B_Corridor_11": 1,
-      "L5B_VIP_Lounge": 1
-    },
-    "L5B_Corridor_11": {
-      "L5B_Corridor_10": 1,
-      "L5B_Corridor_12": 1
-    },
-    "L5B_Corridor_12": {
-      "L5B_Corridor_11": 1,
-      "L5B_Corridor_13": 1
-    },
-    "L5B_Corridor_13": {
-      "L5B_Corridor_12": 1,
-      "L5B_Corridor_14": 1
-    },
-    "L5B_Corridor_14": {
-      "L5B_Corridor_13": 1,
-      "L5B_Corridor_15": 1,
-      "L5B_GeneralOffice": 1
-    },
-    "L5B_Corridor_15": {
-      "L5B_Corridor_14": 1,
-      "L5B_Corridor_16": 1
-    },
-    "L5B_Corridor_16": {
-      "L5B_Corridor_15": 1,
-      "L5B_Corridor_17": 1
-    },
-    "L5B_Corridor_17": {
-      "L5B_Corridor_16": 1,
-      "L5B_Corridor_18": 1
-    },
-    "L5B_Corridor_18": {
-      "L5B_Corridor_17": 1,
-      "L5B_Corridor_19": 1,
-      "L5B_Elevator": 8
-    },
-    "L5B_Corridor_19": {
-      "L5B_Corridor_18": 1,
-      "L5B_Corridor_20": 1,
-      "L5B_Stairs": 1
-    },
-    "L5B_Corridor_20": {
-      "L5B_Corridor_19": 1
+    "L5C_LecturersRooms_East": {
+      "L5C_Corridor_33": 1
+    },
+    "L5C_LecturersRooms_South": {
+      "L5C_Corridor_31": 1
+    },
+    "L3D_Corridor_1": {
+      "L3D_Corridor_2": 1,
+      "L3E_Stairs": 1
+    },
+    "L3D_Corridor_2": {
+      "L3D_Corridor_1": 1,
+      "L3D_Corridor_3": 1
+    },
+    "L3D_Corridor_3": {
+      "L3D_Corridor_2": 1,
+      "L3D_Corridor_4": 1
+    },
+    "L3D_Corridor_4": {
+      "L3D_Corridor_3": 1,
+      "L3D_Corridor_5": 1,
+      "L3D_Seminar_Room_2": 1,
+      "L3D_Seminar_Room_3": 1
+    },
+    "L3D_Corridor_5": {
+      "L3D_Corridor_4": 1,
+      "L3D_Corridor_6": 1
+    },
+    "L3D_Corridor_6": {
+      "L3D_Corridor_5": 1,
+      "L3D_Corridor_7": 1
+    },
+    "L3D_Corridor_7": {
+      "L3D_Corridor_6": 1,
+      "L3D_Corridor_8": 1,
+      "L3D_Multipurpose_Room": 1,
+      "L3D_Seminar_Room_1": 1
+    },
+    "L3D_Corridor_8": {
+      "L3D_Corridor_7": 1,
+      "L3D_Corridor_9": 1
+    },
+    "L3D_Corridor_9": {
+      "L3D_Corridor_8": 1,
+      "L3D_Corridor_10": 1
+    },
+    "L3D_Corridor_10": {
+      "L3D_Corridor_9": 1,
+      "L3D_Corridor_11": 1,
+      "L3D_Server_Area": 1
+    },
+    "L3D_Corridor_11": {
+      "L3D_Corridor_10": 1,
+      "L3D_Corridor_12": 1
+    },
+    "L3D_Corridor_12": {
+      "L3D_Corridor_11": 1,
+      "L3D_Corridor_13": 1,
+      "L3E_Elevator": 8
+    },
+    "L3D_Corridor_13": {
+      "L3D_Corridor_12": 1,
+      "L3E_Corridor_1": 1
+    },
+    "L3E_Corridor_1": {
+      "L3D_Corridor_13": 1,
+      "L3E_Corridor_2": 1,
+      "L3D_Stairs_1": 1
+    },
+    "L3E_Corridor_2": {
+      "L3E_Corridor_1": 1,
+      "L3E_Corridor_3": 1
+    },
+    "L3E_Corridor_3": {
+      "L3E_Corridor_2": 1,
+      "L3E_Corridor_4": 1
+    },
+    "L3E_Corridor_4": {
+      "L3E_Corridor_3": 1,
+      "L3E_Corridor_5": 1,
+      "L3E_INHART_PG_Lounge": 1
+    },
+    "L3E_Corridor_5": {
+      "L3E_Corridor_4": 1,
+      "L3E_Corridor_6": 1
+    },
+    "L3E_Corridor_6": {
+      "L3E_Corridor_5": 1,
+      "L3E_Corridor_7": 1
+    },
+    "L3E_Corridor_7": {
+      "L3E_Corridor_6": 1,
+      "L3E_Corridor_8": 1,
+      "L3E_INHART_Laboratory": 1,
+      "L3E_IT_Unit": 1
+    },
+    "L3E_Corridor_8": {
+      "L3E_Corridor_7": 1,
+      "L3E_Corridor_9": 1
+    },
+    "L3E_Corridor_9": {
+      "L3E_Corridor_8": 1,
+      "L3E_Corridor_10": 1
+    },
+    "L3E_Corridor_10": {
+      "L3E_Corridor_9": 1,
+      "L3E_Corridor_11": 1
+    },
+    "L3E_Corridor_11": {
+      "L3E_Corridor_10": 1,
+      "L3E_Corridor_12": 1,
+      "L3E_Workshop_Area": 1
+    },
+    "L3E_Corridor_12": {
+      "L3E_Corridor_11": 1,
+      "L3E_Corridor_13": 1
+    },
+    "L3E_Corridor_13": {
+      "L3E_Corridor_12": 1,
+      "L3E_Corridor_14": 1
+    },
+    "L3E_Corridor_14": {
+      "L3E_Corridor_13": 1,
+      "L3C_Corridor_1": 1,
+      "L3C_Stairs_1": 1
+    },
+    "L3C_Corridor_1": {
+      "L3E_Corridor_14": 1,
+      "L3C_Corridor_2": 1
+    },
+    "L3C_Corridor_2": {
+      "L3C_Corridor_1": 1,
+      "L3C_Corridor_3": 1
+    },
+    "L3C_Corridor_3": {
+      "L3C_Corridor_2": 1,
+      "L3C_Corridor_4": 1,
+      "L3C_Corridor_22": 1
+    },
+    "L3C_Corridor_4": {
+      "L3C_Corridor_3": 1,
+      "L3C_Corridor_5": 1
+    },
+    "L3C_Corridor_5": {
+      "L3C_Corridor_4": 1,
+      "L3C_Corridor_6": 1,
+      "L3C_ICT_TL_5": 1
+    },
+    "L3C_Corridor_6": {
+      "L3C_Corridor_5": 1,
+      "L3C_Corridor_7": 1,
+      "L3C_Lecturers_Room": 1
+    },
+    "L3C_Corridor_7": {
+      "L3C_Corridor_6": 1,
+      "L3C_Corridor_8": 1,
+      "L3C_ICT_TL_4": 1
+    },
+    "L3C_Corridor_8": {
+      "L3C_Corridor_7": 1,
+      "L3C_Corridor_9": 1
+    },
+    "L3C_Corridor_9": {
+      "L3C_Corridor_8": 1,
+      "L3C_Corridor_10": 1,
+      "L3C_ICT_TL_3": 1
+    },
+    "L3C_Corridor_10": {
+      "L3C_Corridor_9": 1,
+      "L3C_Corridor_11": 1
+    },
+    "L3C_Corridor_11": {
+      "L3C_Corridor_10": 1,
+      "L3C_Corridor_12": 1
+    },
+    "L3C_Corridor_12": {
+      "L3C_Corridor_11": 1,
+      "L3C_Corridor_13": 1
+    },
+    "L3C_Corridor_13": {
+      "L3C_Corridor_12": 1,
+      "L3C_Corridor_14": 1
+    },
+    "L3C_Corridor_14": {
+      "L3C_Corridor_13": 1,
+      "L3C_Corridor_15": 1,
+      "L3C_Corridor_19": 1
+    },
+    "L3C_Corridor_15": {
+      "L3C_Corridor_14": 1,
+      "L3C_Corridor_16": 1
+    },
+    "L3C_Corridor_16": {
+      "L3C_Corridor_15": 1,
+      "L3C_Corridor_17": 1
+    },
+    "L3C_Corridor_17": {
+      "L3C_Corridor_16": 1,
+      "L3C_Corridor_18": 1
+    },
+    "L3C_Corridor_18": {
+      "L3C_Corridor_17": 1,
+      "L3B_Corridor_1": 1
+    },
+    "L3B_Corridor_1": {
+      "L3C_Corridor_18": 1,
+      "L3B_Corridor_2": 1,
+      "L3B_Corridor_15": 1
+    },
+    "L3B_Corridor_2": {
+      "L3B_Corridor_1": 1,
+      "L3B_Corridor_3": 1
+    },
+    "L3B_Corridor_3": {
+      "L3B_Corridor_2": 1,
+      "L3B_Corridor_4": 1,
+      "L3B_Cyber_Security_Centre_of_Excellence": 1
+    },
+    "L3B_Corridor_4": {
+      "L3B_Corridor_3": 1,
+      "L3B_Corridor_5": 1,
+      "L3B_Research_Unit_5": 1
+    },
+    "L3B_Corridor_5": {
+      "L3B_Corridor_4": 1,
+      "L3B_Corridor_6": 1
+    },
+    "L3B_Corridor_6": {
+      "L3B_Corridor_5": 1,
+      "L3B_Corridor_7": 1,
+      "L3B_OSHBE": 1
+    },
+    "L3B_Corridor_7": {
+      "L3B_Corridor_6": 1,
+      "L3B_Corridor_8": 1,
+      "L3B_Research_Unit_4": 1
+    },
+    "L3B_Corridor_8": {
+      "L3B_Corridor_7": 1,
+      "L3B_Corridor_9": 1
+    },
+    "L3B_Corridor_9": {
+      "L3B_Corridor_8": 1,
+      "L3B_Corridor_10": 1,
+      "L3B_Research_Unit_3": 1,
+      "L3B_INHART_Dean_s_Office": 1
+    },
+    "L3B_Corridor_10": {
+      "L3B_Corridor_9": 1,
+      "L3B_Corridor_11": 1
+    },
+    "L3B_Corridor_11": {
+      "L3B_Corridor_10": 1,
+      "L3B_Corridor_12": 1
+    },
+    "L3B_Corridor_12": {
+      "L3B_Corridor_11": 1,
+      "L3B_Corridor_13": 1
+    },
+    "L3B_Corridor_13": {
+      "L3B_Corridor_12": 1,
+      "L3B_Corridor_14": 1
+    },
+    "L3B_Corridor_14": {
+      "L3B_Corridor_13": 1,
+      "L3A_Corridor_1": 1
+    },
+    "L3A_Corridor_1": {
+      "L3B_Corridor_14": 1,
+      "L3A_Corridor_2": 1
+    },
+    "L3A_Corridor_2": {
+      "L3A_Corridor_1": 1,
+      "L3A_Corridor_3": 1
+    },
+    "L3A_Corridor_3": {
+      "L3A_Corridor_2": 1,
+      "L3A_Corridor_4": 1,
+      "L3B_Corridor_24": 1
+    },
+    "L3A_Corridor_4": {
+      "L3A_Corridor_3": 1,
+      "L3A_Corridor_5": 1,
+      "L3B_Elevator": 8
+    },
+    "L3A_Corridor_5": {
+      "L3A_Corridor_4": 1,
+      "L3A_Corridor_6": 1
+    },
+    "L3A_Corridor_6": {
+      "L3A_Corridor_5": 1,
+      "L3A_Corridor_7": 1
+    },
+    "L3A_Corridor_7": {
+      "L3A_Corridor_6": 1,
+      "L3A_Corridor_8": 1,
+      "L3A_INHART_Admin_Office": 1,
+      "L3A_Research_Unit_2": 1
+    },
+    "L3A_Corridor_8": {
+      "L3A_Corridor_7": 1,
+      "L3A_Corridor_9": 1
+    },
+    "L3A_Corridor_9": {
+      "L3A_Corridor_8": 1,
+      "L3A_Corridor_10": 1
+    },
+    "L3A_Corridor_10": {
+      "L3A_Corridor_9": 1,
+      "L3A_Corridor_11": 1
+    },
+    "L3A_Corridor_11": {
+      "L3A_Corridor_10": 1,
+      "L3A_Corridor_12": 1
+    },
+    "L3A_Corridor_12": {
+      "L3A_Corridor_11": 1,
+      "L3A_Corridor_13": 1,
+      "L3A_Research_Unit_1": 1
+    },
+    "L3A_Corridor_13": {
+      "L3A_Corridor_12": 1,
+      "L3A_Corridor_14": 1
+    },
+    "L3A_Corridor_14": {
+      "L3A_Corridor_13": 1,
+      "L3A_Corridor_15": 1,
+      "L3A_Stairs": 1
+    },
+    "L3A_Corridor_15": {
+      "L3A_Corridor_14": 1
+    },
+    "L3B_Corridor_15": {
+      "L3B_Corridor_16": 1,
+      "L3B_Corridor_1": 1
+    },
+    "L3B_Corridor_16": {
+      "L3B_Corridor_15": 1,
+      "L3B_Corridor_17": 1
+    },
+    "L3B_Corridor_17": {
+      "L3B_Corridor_16": 1,
+      "L3B_Corridor_18": 1
+    },
+    "L3B_Corridor_18": {
+      "L3B_Corridor_17": 1,
+      "L3B_Corridor_19": 1
+    },
+    "L3B_Corridor_19": {
+      "L3B_Corridor_18": 1,
+      "L3B_Corridor_20": 1
+    },
+    "L3B_Corridor_20": {
+      "L3B_Corridor_19": 1,
+      "L3B_Corridor_21": 1
+    },
+    "L3B_Corridor_21": {
+      "L3B_Corridor_20": 1,
+      "L3B_Corridor_22": 1
+    },
+    "L3B_Corridor_22": {
+      "L3B_Corridor_21": 1,
+      "L3B_Corridor_23": 1
+    },
+    "L3B_Corridor_23": {
+      "L3B_Corridor_22": 1,
+      "L3B_Resting_Area": 1
+    },
+    "L3B_Corridor_24": {
+      "L3B_Corridor_25": 1,
+      "L3A_Corridor_3": 1
+    },
+    "L3B_Corridor_25": {
+      "L3B_Corridor_24": 1,
+      "L3B_Stairs_1": 1
+    },
+    "L3C_Corridor_19": {
+      "L3C_Corridor_20": 1,
+      "L3C_Corridor_14": 1
+    },
+    "L3C_Corridor_20": {
+      "L3C_Corridor_19": 1,
+      "L3C_Corridor_21": 1,
+      "L3C_Stairs_2": 1
+    },
+    "L3C_Corridor_21": {
+      "L3C_Corridor_20": 1
+    },
+    "L3C_Corridor_22": {
+      "L3C_Corridor_23": 1,
+      "L3C_Corridor_3": 1,
+      "L3C_ICT_TL_6": 1
+    },
+    "L3C_Corridor_23": {
+      "L3C_Corridor_22": 1
+    },
+    "L1A_VVIP_Lounge": {
+      "L1A_Corridor_5": 1
+    },
+    "L1A_Stairs_1": {
+      "L2A_Stairs_N": 10,
+      "L1A_Corridor_17": 1
+    },
+    "L1A_Stairs_2": {
+      "L2A_Stairs_S": 10,
+      "L1A_Corridor_20": 1
+    },
+    "L1B_Resource_Centre": {
+      "L1B_Corridor_10": 1
+    },
+    "L1B_Lift": {
+      "L2B_Elevator": 4,
+      "L1B_Corridor_27": 8
+    },
+    "L1B_Stairs_Resource": {
+      "L2B_Stairs": 10,
+      "L1B_Corridor_11": 1
+    },
+    "L1B_Spiral_Stairs": {
+      "L1B_Corridor_28": 1
+    },
+    "L1B_Computer_Lab_B": {
+      "L1C_Corridor_12": 1
+    },
+    "L1C_Courtyard": {
+      "L1C_Corridor_29": 1
+    },
+    "L1C_Stairs_West": {
+      "L2C_Stairs": 10,
+      "L1C_Corridor_15": 1
+    },
+    "L1C_Stairs_East": {
+      "L2D_Stairs_R": 10,
+      "L1D_Corridor_13": 1
+    },
+    "L1D_Gamesmy": {
+      "L1D_Corridor_6": 1
+    },
+    "L1D_Lift": {
+      "L2D_Elevator": 4,
+      "L1D_Corridor_2": 8
+    },
+    "L1E_IIUM_Academy": {
+      "L1E_Corridor_6": 1
+    },
+    "L1E_Stairs_North": {
+      "L2E_Stairs": 10,
+      "L1E_Corridor_1": 1
+    },
+    "L1E_Stairs_South": {
+      "L2D_Stairs_L": 10,
+      "L1D_Corridor_17": 1
     },
     "L1C_Student_Lounge_F": {
       "L1C_Corridor_1": 1
@@ -5160,7 +5162,7 @@
       "L1D_Corridor_5": 1
     },
     "L1D_MOTION_U": {
-      "L1D_Corridor_8": 1
+      "L1D_Corridor_14": 1
     },
     "L1D_ICT_LR_2": {
       "L1D_Corridor_10": 1
@@ -5176,6 +5178,331 @@
     },
     "L1A_Cafeteria": {
       "L1A_Corridor_9": 1
+    },
+    "L5E_Corridor_1": {
+      "L5E_Corridor_2": 1,
+      "L5E_Stairs": 1
+    },
+    "L5E_Corridor_2": {
+      "L5E_Corridor_1": 1,
+      "L5E_Corridor_3": 1
+    },
+    "L5E_Corridor_3": {
+      "L5E_Corridor_2": 1,
+      "L5E_Corridor_4": 1
+    },
+    "L5E_Corridor_4": {
+      "L5E_Corridor_3": 1,
+      "L5E_Corridor_5": 1
+    },
+    "L5E_Corridor_5": {
+      "L5E_Corridor_4": 1,
+      "L5E_Corridor_6": 1,
+      "L5E_TL02": 1,
+      "L5E_TL03": 1
+    },
+    "L5E_Corridor_6": {
+      "L5E_Corridor_5": 1,
+      "L5E_Corridor_7": 1
+    },
+    "L5E_Corridor_7": {
+      "L5E_Corridor_6": 1,
+      "L5E_Corridor_8": 1
+    },
+    "L5E_Corridor_8": {
+      "L5E_Corridor_7": 1,
+      "L5E_Corridor_9": 1,
+      "L5E_TL01": 1,
+      "L5E_TL04": 1
+    },
+    "L5E_Corridor_9": {
+      "L5E_Corridor_8": 1,
+      "L5E_Corridor_10": 1
+    },
+    "L5E_Corridor_10": {
+      "L5E_Corridor_9": 1,
+      "L5E_Corridor_11": 1
+    },
+    "L5E_Corridor_11": {
+      "L5E_Corridor_10": 1,
+      "L5E_Corridor_12": 1,
+      "L5D_Stairs_L": 1
+    },
+    "L5E_Corridor_12": {
+      "L5E_Corridor_11": 1,
+      "L5D_Corridor_1": 1
+    },
+    "L5D_Corridor_1": {
+      "L5E_Corridor_12": 1,
+      "L5D_Corridor_2": 1
+    },
+    "L5D_Corridor_2": {
+      "L5D_Corridor_1": 1,
+      "L5D_Corridor_3": 1
+    },
+    "L5D_Corridor_3": {
+      "L5D_Corridor_2": 1,
+      "L5D_Corridor_4": 1,
+      "L5D_TR04": 1,
+      "L5D_Elevator": 8
+    },
+    "L5D_Corridor_4": {
+      "L5D_Corridor_3": 1,
+      "L5D_Corridor_5": 1
+    },
+    "L5D_Corridor_5": {
+      "L5D_Corridor_4": 1,
+      "L5D_Corridor_6": 1,
+      "L5D_TR03": 1
+    },
+    "L5D_Corridor_6": {
+      "L5D_Corridor_5": 1,
+      "L5D_Corridor_7": 1
+    },
+    "L5D_Corridor_7": {
+      "L5D_Corridor_6": 1,
+      "L5D_Corridor_8": 1,
+      "L5D_TR02": 1
+    },
+    "L5D_Corridor_8": {
+      "L5D_Corridor_7": 1,
+      "L5D_Corridor_9": 1
+    },
+    "L5D_Corridor_9": {
+      "L5D_Corridor_8": 1,
+      "L5D_Corridor_10": 1,
+      "L5D_TR01": 1
+    },
+    "L5D_Corridor_10": {
+      "L5D_Corridor_9": 1,
+      "L5D_Corridor_11": 1
+    },
+    "L5D_Corridor_11": {
+      "L5D_Corridor_10": 1,
+      "L5C_Corridor_1": 1,
+      "L5D_Stairs_R": 1
+    },
+    "L5C_Corridor_1": {
+      "L5D_Corridor_11": 1,
+      "L5C_Corridor_2": 1
+    },
+    "L5C_Corridor_2": {
+      "L5C_Corridor_1": 1,
+      "L5C_Corridor_3": 1
+    },
+    "L5C_Corridor_3": {
+      "L5C_Corridor_2": 1,
+      "L5C_Corridor_4": 1,
+      "L5C_Corridor_22": 1
+    },
+    "L5C_Corridor_4": {
+      "L5C_Corridor_3": 1,
+      "L5C_Corridor_5": 1
+    },
+    "L5C_Corridor_5": {
+      "L5C_Corridor_4": 1,
+      "L5C_Corridor_6": 1
+    },
+    "L5C_Corridor_6": {
+      "L5C_Corridor_5": 1,
+      "L5C_Corridor_7": 1
+    },
+    "L5C_Corridor_7": {
+      "L5C_Corridor_6": 1,
+      "L5C_Corridor_8": 1,
+      "L5C_LecturersRooms_Centre": 1
+    },
+    "L5C_Corridor_8": {
+      "L5C_Corridor_7": 1,
+      "L5C_Corridor_9": 1
+    },
+    "L5C_Corridor_9": {
+      "L5C_Corridor_8": 1,
+      "L5C_Corridor_10": 1,
+      "L5C_LecturersRooms": 1
+    },
+    "L5C_Corridor_10": {
+      "L5C_Corridor_9": 1,
+      "L5C_Corridor_11": 1
+    },
+    "L5C_Corridor_11": {
+      "L5C_Corridor_10": 1,
+      "L5C_Corridor_12": 1,
+      "L5C_Corridor_28": 1
+    },
+    "L5C_Corridor_12": {
+      "L5C_Corridor_11": 1,
+      "L5C_Corridor_13": 1
+    },
+    "L5C_Corridor_13": {
+      "L5C_Corridor_12": 1,
+      "L5C_Corridor_14": 1
+    },
+    "L5C_Corridor_14": {
+      "L5C_Corridor_13": 1,
+      "L5C_Corridor_15": 1
+    },
+    "L5C_Corridor_15": {
+      "L5C_Corridor_14": 1,
+      "L5C_Corridor_16": 1
+    },
+    "L5C_Corridor_16": {
+      "L5C_Corridor_15": 1,
+      "L5C_Corridor_17": 1
+    },
+    "L5C_Corridor_17": {
+      "L5C_Corridor_16": 1,
+      "L5C_Corridor_18": 1,
+      "L5C_Corridor_32": 1
+    },
+    "L5C_Corridor_18": {
+      "L5C_Corridor_17": 1,
+      "L5C_Corridor_19": 1
+    },
+    "L5C_Corridor_19": {
+      "L5C_Corridor_18": 1,
+      "L5C_Corridor_20": 1
+    },
+    "L5C_Corridor_20": {
+      "L5C_Corridor_19": 1,
+      "L5C_Corridor_21": 1
+    },
+    "L5C_Corridor_21": {
+      "L5C_Corridor_20": 1,
+      "L5B_Corridor_1": 1,
+      "L5C_Corridor_35": 1
+    },
+    "L5B_Corridor_1": {
+      "L5C_Corridor_21": 1,
+      "L5B_Corridor_2": 1
+    },
+    "L5B_Corridor_2": {
+      "L5B_Corridor_1": 1,
+      "L5B_Corridor_3": 1,
+      "L5B_ConfRoom": 1
+    },
+    "L5B_Corridor_3": {
+      "L5B_Corridor_2": 1,
+      "L5B_Corridor_4": 1
+    },
+    "L5B_Corridor_4": {
+      "L5B_Corridor_3": 1,
+      "L5B_Corridor_5": 1
+    },
+    "L5B_Corridor_5": {
+      "L5B_Corridor_4": 1,
+      "L5B_Corridor_6": 1
+    },
+    "L5B_Corridor_6": {
+      "L5B_Corridor_5": 1,
+      "L5B_Corridor_7": 1,
+      "L5B_VIP_Lounge": 1
+    },
+    "L5B_Corridor_7": {
+      "L5B_Corridor_6": 1,
+      "L5B_Corridor_8": 1
+    },
+    "L5B_Corridor_8": {
+      "L5B_Corridor_7": 1,
+      "L5B_Corridor_9": 1,
+      "L5B_Elevator": 8
+    },
+    "L5B_Corridor_9": {
+      "L5B_Corridor_8": 1,
+      "L5B_Corridor_10": 1,
+      "L5B_GeneralOffice": 1
+    },
+    "L5B_Corridor_10": {
+      "L5B_Corridor_9": 1,
+      "L5B_Corridor_11": 1
+    },
+    "L5B_Corridor_11": {
+      "L5B_Corridor_10": 1,
+      "L5B_Corridor_12": 1
+    },
+    "L5B_Corridor_12": {
+      "L5B_Corridor_11": 1,
+      "L5B_Corridor_13": 1
+    },
+    "L5B_Corridor_13": {
+      "L5B_Corridor_12": 1,
+      "L5B_Corridor_14": 1
+    },
+    "L5B_Corridor_14": {
+      "L5B_Corridor_13": 1,
+      "L5B_Corridor_15": 1
+    },
+    "L5B_Corridor_15": {
+      "L5B_Corridor_14": 1,
+      "L5B_Stairs": 1
+    },
+    "L5C_Corridor_22": {
+      "L5C_Corridor_23": 1,
+      "L5C_Corridor_3": 1
+    },
+    "L5C_Corridor_23": {
+      "L5C_Corridor_22": 1,
+      "L5C_Corridor_24": 1
+    },
+    "L5C_Corridor_24": {
+      "L5C_Corridor_23": 1,
+      "L5C_Corridor_25": 1
+    },
+    "L5C_Corridor_25": {
+      "L5C_Corridor_24": 1,
+      "L5C_Corridor_26": 1,
+      "L5C_LecturersRooms_West": 1
+    },
+    "L5C_Corridor_26": {
+      "L5C_Corridor_25": 1,
+      "L5C_Corridor_27": 1
+    },
+    "L5C_Corridor_27": {
+      "L5C_Corridor_26": 1
+    },
+    "L5C_Corridor_28": {
+      "L5C_Corridor_29": 1,
+      "L5C_Corridor_11": 1
+    },
+    "L5C_Corridor_29": {
+      "L5C_Corridor_28": 1,
+      "L5C_Corridor_30": 1
+    },
+    "L5C_Corridor_30": {
+      "L5C_Corridor_29": 1,
+      "L5C_Corridor_31": 1
+    },
+    "L5C_Corridor_31": {
+      "L5C_Corridor_30": 1,
+      "L5C_LecturersRooms_South": 1
+    },
+    "L5C_Corridor_32": {
+      "L5C_Corridor_33": 1,
+      "L5C_Corridor_17": 1
+    },
+    "L5C_Corridor_33": {
+      "L5C_Corridor_32": 1,
+      "L5C_Corridor_34": 1,
+      "L5C_Stairs": 1,
+      "L5C_LecturersRooms_East": 1
+    },
+    "L5C_Corridor_34": {
+      "L5C_Corridor_33": 1
+    },
+    "L5C_Corridor_35": {
+      "L5C_Corridor_36": 1,
+      "L5C_Corridor_21": 1
+    },
+    "L5C_Corridor_36": {
+      "L5C_Corridor_35": 1,
+      "L5C_Corridor_37": 1
+    },
+    "L5C_Corridor_37": {
+      "L5C_Corridor_36": 1,
+      "L5C_Corridor_38": 1
+    },
+    "L5C_Corridor_38": {
+      "L5C_Corridor_37": 1
     },
     "L2E_Corridor_1": {
       "L2E_Corridor_2": 1,
@@ -5631,12 +5958,12 @@
     "L1D_Corridor_2": {
       "L1D_Corridor_1": 1,
       "L1D_Corridor_3": 1,
+      "L1D_Corridor_17": 1,
       "L1D_Lift": 8
     },
     "L1D_Corridor_3": {
       "L1D_Corridor_2": 1,
-      "L1D_Corridor_4": 1,
-      "L1D_Corridor_18": 1
+      "L1D_Corridor_4": 1
     },
     "L1D_Corridor_4": {
       "L1D_Corridor_3": 1,
@@ -5659,8 +5986,7 @@
     "L1D_Corridor_8": {
       "L1D_Corridor_7": 1,
       "L1D_Corridor_9": 1,
-      "L1D_Corridor_15": 1,
-      "L1D_MOTION_U": 1
+      "L1D_Corridor_14": 1
     },
     "L1D_Corridor_9": {
       "L1D_Corridor_8": 1,
@@ -5682,15 +6008,11 @@
     },
     "L1D_Corridor_13": {
       "L1D_Corridor_12": 1,
-      "L1D_Corridor_14": 1,
+      "L1C_Corridor_1": 1,
       "L1C_Stairs_East": 1
     },
-    "L1D_Corridor_14": {
-      "L1D_Corridor_13": 1,
-      "L1C_Corridor_1": 1
-    },
     "L1C_Corridor_1": {
-      "L1D_Corridor_14": 1,
+      "L1D_Corridor_13": 1,
       "L1C_Corridor_2": 1,
       "L1C_Student_Lounge_F": 1
     },
@@ -5988,7 +6310,8 @@
       "L1C_Corridor_29": 1
     },
     "L1C_Corridor_29": {
-      "L1C_Corridor_28": 1
+      "L1C_Corridor_28": 1,
+      "L1C_Courtyard": 1
     },
     "L1A_Corridor_12": {
       "L1A_Corridor_13": 1,
@@ -6018,8 +6341,7 @@
     },
     "L1A_Corridor_18": {
       "L1A_Corridor_19": 1,
-      "L1A_Corridor_7": 1,
-      "L1C_Courtyard": 1
+      "L1A_Corridor_7": 1
     },
     "L1A_Corridor_19": {
       "L1A_Corridor_18": 1,
@@ -6029,414 +6351,356 @@
       "L1A_Corridor_19": 1,
       "L1A_Stairs_2": 1
     },
-    "L1D_Corridor_15": {
-      "L1D_Corridor_16": 1,
-      "L1D_Corridor_8": 1
-    },
-    "L1D_Corridor_16": {
+    "L1D_Corridor_14": {
       "L1D_Corridor_15": 1,
-      "L1D_Corridor_17": 1
+      "L1D_Corridor_8": 1,
+      "L1D_MOTION_U": 1
     },
-    "L1D_Corridor_17": {
+    "L1D_Corridor_15": {
+      "L1D_Corridor_14": 1,
       "L1D_Corridor_16": 1
     },
-    "L1D_Corridor_18": {
-      "L1D_Corridor_19": 1,
-      "L1D_Corridor_3": 1,
+    "L1D_Corridor_16": {
+      "L1D_Corridor_15": 1
+    },
+    "L1D_Corridor_17": {
+      "L1D_Corridor_18": 1,
+      "L1D_Corridor_2": 1,
       "L1E_Stairs_South": 1
     },
-    "L1D_Corridor_19": {
-      "L1D_Corridor_18": 1,
-      "L1D_Corridor_20": 1
-    },
-    "L1D_Corridor_20": {
+    "L1D_Corridor_18": {
+      "L1D_Corridor_17": 1,
       "L1D_Corridor_19": 1
     },
-    "L3D_Corridor_1": {
-      "L3D_Corridor_2": 1,
-      "L3E_Stairs": 1
-    },
-    "L3D_Corridor_2": {
-      "L3D_Corridor_1": 1,
-      "L3D_Corridor_3": 1
-    },
-    "L3D_Corridor_3": {
-      "L3D_Corridor_2": 1,
-      "L3D_Corridor_4": 1
-    },
-    "L3D_Corridor_4": {
-      "L3D_Corridor_3": 1,
-      "L3D_Corridor_5": 1,
-      "L3D_Seminar_Room_2": 1,
-      "L3D_Seminar_Room_3": 1
-    },
-    "L3D_Corridor_5": {
-      "L3D_Corridor_4": 1,
-      "L3D_Corridor_6": 1
-    },
-    "L3D_Corridor_6": {
-      "L3D_Corridor_5": 1,
-      "L3D_Corridor_7": 1
-    },
-    "L3D_Corridor_7": {
-      "L3D_Corridor_6": 1,
-      "L3D_Corridor_8": 1,
-      "L3D_Multipurpose_Room": 1,
-      "L3D_Seminar_Room_1": 1
-    },
-    "L3D_Corridor_8": {
-      "L3D_Corridor_7": 1,
-      "L3D_Corridor_9": 1
-    },
-    "L3D_Corridor_9": {
-      "L3D_Corridor_8": 1,
-      "L3D_Corridor_10": 1
-    },
-    "L3D_Corridor_10": {
-      "L3D_Corridor_9": 1,
-      "L3D_Corridor_11": 1,
-      "L3D_Server_Area": 1
-    },
-    "L3D_Corridor_11": {
-      "L3D_Corridor_10": 1,
-      "L3D_Corridor_12": 1
-    },
-    "L3D_Corridor_12": {
-      "L3D_Corridor_11": 1,
-      "L3D_Corridor_13": 1,
-      "L3E_Elevator": 8
-    },
-    "L3D_Corridor_13": {
-      "L3D_Corridor_12": 1,
-      "L3E_Corridor_1": 1,
-      "L3D_Stairs_1": 1
-    },
-    "L3E_Corridor_1": {
-      "L3D_Corridor_13": 1,
-      "L3E_Corridor_2": 1
-    },
-    "L3E_Corridor_2": {
-      "L3E_Corridor_1": 1,
-      "L3E_Corridor_3": 1
-    },
-    "L3E_Corridor_3": {
-      "L3E_Corridor_2": 1,
-      "L3E_Corridor_4": 1
-    },
-    "L3E_Corridor_4": {
-      "L3E_Corridor_3": 1,
-      "L3E_Corridor_5": 1,
-      "L3E_INHART_PG_Lounge": 1
-    },
-    "L3E_Corridor_5": {
-      "L3E_Corridor_4": 1,
-      "L3E_Corridor_6": 1
-    },
-    "L3E_Corridor_6": {
-      "L3E_Corridor_5": 1,
-      "L3E_Corridor_7": 1
-    },
-    "L3E_Corridor_7": {
-      "L3E_Corridor_6": 1,
-      "L3E_Corridor_8": 1,
-      "L3E_INHART_Laboratory": 1,
-      "L3E_IT_Unit": 1
-    },
-    "L3E_Corridor_8": {
-      "L3E_Corridor_7": 1,
-      "L3E_Corridor_9": 1
-    },
-    "L3E_Corridor_9": {
-      "L3E_Corridor_8": 1,
-      "L3E_Corridor_10": 1
-    },
-    "L3E_Corridor_10": {
-      "L3E_Corridor_9": 1,
-      "L3E_Corridor_11": 1
-    },
-    "L3E_Corridor_11": {
-      "L3E_Corridor_10": 1,
-      "L3E_Corridor_12": 1,
-      "L3E_Workshop_Area": 1
-    },
-    "L3E_Corridor_12": {
-      "L3E_Corridor_11": 1,
-      "L3E_Corridor_13": 1
-    },
-    "L3E_Corridor_13": {
-      "L3E_Corridor_12": 1,
-      "L3E_Corridor_14": 1,
-      "L3C_Stairs_1": 1
-    },
-    "L3E_Corridor_14": {
-      "L3E_Corridor_13": 1,
-      "L3C_Corridor_1": 1
-    },
-    "L3C_Corridor_1": {
-      "L3E_Corridor_14": 1,
-      "L3C_Corridor_2": 1
-    },
-    "L3C_Corridor_2": {
-      "L3C_Corridor_1": 1,
-      "L3C_Corridor_3": 1
-    },
-    "L3C_Corridor_3": {
-      "L3C_Corridor_2": 1,
-      "L3C_Corridor_4": 1,
-      "L3C_Corridor_22": 1
-    },
-    "L3C_Corridor_4": {
-      "L3C_Corridor_3": 1,
-      "L3C_Corridor_5": 1
-    },
-    "L3C_Corridor_5": {
-      "L3C_Corridor_4": 1,
-      "L3C_Corridor_6": 1,
-      "L3C_ICT_TL_5": 1
-    },
-    "L3C_Corridor_6": {
-      "L3C_Corridor_5": 1,
-      "L3C_Corridor_7": 1,
-      "L3C_Lecturers_Room": 1
-    },
-    "L3C_Corridor_7": {
-      "L3C_Corridor_6": 1,
-      "L3C_Corridor_8": 1,
-      "L3C_ICT_TL_4": 1
-    },
-    "L3C_Corridor_8": {
-      "L3C_Corridor_7": 1,
-      "L3C_Corridor_9": 1
-    },
-    "L3C_Corridor_9": {
-      "L3C_Corridor_8": 1,
-      "L3C_Corridor_10": 1,
-      "L3C_ICT_TL_3": 1
-    },
-    "L3C_Corridor_10": {
-      "L3C_Corridor_9": 1,
-      "L3C_Corridor_11": 1
-    },
-    "L3C_Corridor_11": {
-      "L3C_Corridor_10": 1,
-      "L3C_Corridor_12": 1
-    },
-    "L3C_Corridor_12": {
-      "L3C_Corridor_11": 1,
-      "L3C_Corridor_13": 1
-    },
-    "L3C_Corridor_13": {
-      "L3C_Corridor_12": 1,
-      "L3C_Corridor_14": 1
-    },
-    "L3C_Corridor_14": {
-      "L3C_Corridor_13": 1,
-      "L3C_Corridor_15": 1,
-      "L3C_Corridor_19": 1
-    },
-    "L3C_Corridor_15": {
-      "L3C_Corridor_14": 1,
-      "L3C_Corridor_16": 1
-    },
-    "L3C_Corridor_16": {
-      "L3C_Corridor_15": 1,
-      "L3C_Corridor_17": 1
-    },
-    "L3C_Corridor_17": {
-      "L3C_Corridor_16": 1,
-      "L3C_Corridor_18": 1
-    },
-    "L3C_Corridor_18": {
-      "L3C_Corridor_17": 1,
-      "L3B_Corridor_1": 1
-    },
-    "L3B_Corridor_1": {
-      "L3C_Corridor_18": 1,
-      "L3B_Corridor_2": 1,
-      "L3B_Corridor_14": 1
-    },
-    "L3B_Corridor_2": {
-      "L3B_Corridor_1": 1,
-      "L3B_Corridor_3": 1
-    },
-    "L3B_Corridor_3": {
-      "L3B_Corridor_2": 1,
-      "L3B_Corridor_4": 1,
-      "L3B_Cyber_Security_Centre_of_Excellence": 1
-    },
-    "L3B_Corridor_4": {
-      "L3B_Corridor_3": 1,
-      "L3B_Corridor_5": 1,
-      "L3B_Research_Unit_5": 1
-    },
-    "L3B_Corridor_5": {
-      "L3B_Corridor_4": 1,
-      "L3B_Corridor_6": 1
-    },
-    "L3B_Corridor_6": {
-      "L3B_Corridor_5": 1,
-      "L3B_Corridor_7": 1,
-      "L3B_OSHBE": 1
-    },
-    "L3B_Corridor_7": {
-      "L3B_Corridor_6": 1,
-      "L3B_Corridor_8": 1,
-      "L3B_Research_Unit_4": 1
-    },
-    "L3B_Corridor_8": {
-      "L3B_Corridor_7": 1,
-      "L3B_Corridor_9": 1
-    },
-    "L3B_Corridor_9": {
-      "L3B_Corridor_8": 1,
-      "L3B_Corridor_10": 1,
-      "L3B_Research_Unit_3": 1,
-      "L3B_INHART_Dean_s_Office": 1
-    },
-    "L3B_Corridor_10": {
-      "L3B_Corridor_9": 1,
-      "L3B_Corridor_11": 1
-    },
-    "L3B_Corridor_11": {
-      "L3B_Corridor_10": 1,
-      "L3B_Corridor_12": 1
-    },
-    "L3B_Corridor_12": {
-      "L3B_Corridor_11": 1,
-      "L3B_Corridor_13": 1
-    },
-    "L3B_Corridor_13": {
-      "L3B_Corridor_12": 1,
-      "L3A_Corridor_1": 1
-    },
-    "L3A_Corridor_1": {
-      "L3B_Corridor_13": 1,
-      "L3A_Corridor_2": 1
-    },
-    "L3A_Corridor_2": {
-      "L3A_Corridor_1": 1,
-      "L3A_Corridor_3": 1
-    },
-    "L3A_Corridor_3": {
-      "L3A_Corridor_2": 1,
-      "L3A_Corridor_4": 1,
-      "L3B_Corridor_23": 1
-    },
-    "L3A_Corridor_4": {
-      "L3A_Corridor_3": 1,
-      "L3A_Corridor_5": 1,
-      "L3B_Elevator": 8
-    },
-    "L3A_Corridor_5": {
-      "L3A_Corridor_4": 1,
-      "L3A_Corridor_6": 1
-    },
-    "L3A_Corridor_6": {
-      "L3A_Corridor_5": 1,
-      "L3A_Corridor_7": 1
-    },
-    "L3A_Corridor_7": {
-      "L3A_Corridor_6": 1,
-      "L3A_Corridor_8": 1,
-      "L3A_INHART_Admin_Office": 1,
-      "L3A_Research_Unit_2": 1
-    },
-    "L3A_Corridor_8": {
-      "L3A_Corridor_7": 1,
-      "L3A_Corridor_9": 1
-    },
-    "L3A_Corridor_9": {
-      "L3A_Corridor_8": 1,
-      "L3A_Corridor_10": 1
-    },
-    "L3A_Corridor_10": {
-      "L3A_Corridor_9": 1,
-      "L3A_Corridor_11": 1
-    },
-    "L3A_Corridor_11": {
-      "L3A_Corridor_10": 1,
-      "L3A_Corridor_12": 1
-    },
-    "L3A_Corridor_12": {
-      "L3A_Corridor_11": 1,
-      "L3A_Corridor_13": 1,
-      "L3A_Research_Unit_1": 1
-    },
-    "L3A_Corridor_13": {
-      "L3A_Corridor_12": 1,
-      "L3A_Corridor_14": 1
-    },
-    "L3A_Corridor_14": {
-      "L3A_Corridor_13": 1,
-      "L3A_Corridor_15": 1,
-      "L3A_Stairs": 1
-    },
-    "L3A_Corridor_15": {
-      "L3A_Corridor_14": 1
-    },
-    "L3B_Corridor_14": {
-      "L3B_Corridor_15": 1,
-      "L3B_Corridor_1": 1
-    },
-    "L3B_Corridor_15": {
-      "L3B_Corridor_14": 1,
-      "L3B_Corridor_16": 1
-    },
-    "L3B_Corridor_16": {
-      "L3B_Corridor_15": 1,
-      "L3B_Corridor_17": 1
-    },
-    "L3B_Corridor_17": {
-      "L3B_Corridor_16": 1,
-      "L3B_Corridor_18": 1
-    },
-    "L3B_Corridor_18": {
-      "L3B_Corridor_17": 1,
-      "L3B_Corridor_19": 1
-    },
-    "L3B_Corridor_19": {
-      "L3B_Corridor_18": 1,
-      "L3B_Corridor_20": 1
-    },
-    "L3B_Corridor_20": {
-      "L3B_Corridor_19": 1,
-      "L3B_Corridor_21": 1
-    },
-    "L3B_Corridor_21": {
-      "L3B_Corridor_20": 1,
-      "L3B_Corridor_22": 1
-    },
-    "L3B_Corridor_22": {
-      "L3B_Corridor_21": 1,
-      "L3B_Resting_Area": 1
-    },
-    "L3B_Corridor_23": {
-      "L3B_Corridor_24": 1,
-      "L3A_Corridor_3": 1
-    },
-    "L3B_Corridor_24": {
-      "L3B_Corridor_23": 1,
-      "L3B_Stairs_1": 1
-    },
-    "L3C_Corridor_19": {
-      "L3C_Corridor_20": 1,
-      "L3C_Corridor_14": 1
-    },
-    "L3C_Corridor_20": {
-      "L3C_Corridor_19": 1,
-      "L3C_Corridor_21": 1,
-      "L3C_Stairs_2": 1
-    },
-    "L3C_Corridor_21": {
-      "L3C_Corridor_20": 1
-    },
-    "L3C_Corridor_22": {
-      "L3C_Corridor_23": 1,
-      "L3C_Corridor_3": 1,
-      "L3C_ICT_TL_6": 1
-    },
-    "L3C_Corridor_23": {
-      "L3C_Corridor_22": 1
+    "L1D_Corridor_19": {
+      "L1D_Corridor_18": 1
+    },
+    "L4E_Corridor_1": {
+      "L4E_Corridor_2": 1,
+      "L4E_Stairs": 1
+    },
+    "L4E_Corridor_2": {
+      "L4E_Corridor_1": 1,
+      "L4E_Corridor_3": 1
+    },
+    "L4E_Corridor_3": {
+      "L4E_Corridor_2": 1,
+      "L4E_Corridor_4": 1
+    },
+    "L4E_Corridor_4": {
+      "L4E_Corridor_3": 1,
+      "L4E_Corridor_5": 1
+    },
+    "L4E_Corridor_5": {
+      "L4E_Corridor_4": 1,
+      "L4E_Corridor_6": 1,
+      "L4E_TL01": 1,
+      "L4E_CyberRange": 1
+    },
+    "L4E_Corridor_6": {
+      "L4E_Corridor_5": 1,
+      "L4E_Corridor_7": 1
+    },
+    "L4E_Corridor_7": {
+      "L4E_Corridor_6": 1,
+      "L4E_Corridor_8": 1
+    },
+    "L4E_Corridor_8": {
+      "L4E_Corridor_7": 1,
+      "L4E_Corridor_9": 1,
+      "L4E_TL02": 1,
+      "L4E_LR20": 1
+    },
+    "L4E_Corridor_9": {
+      "L4E_Corridor_8": 1,
+      "L4E_Corridor_10": 1
+    },
+    "L4E_Corridor_10": {
+      "L4E_Corridor_9": 1,
+      "L4E_Corridor_11": 1
+    },
+    "L4E_Corridor_11": {
+      "L4E_Corridor_10": 1,
+      "L4E_Corridor_12": 1,
+      "L4D_Elevator": 8
+    },
+    "L4E_Corridor_12": {
+      "L4E_Corridor_11": 1,
+      "L4D_Corridor_1": 1,
+      "L4D_Stairs_L": 1
+    },
+    "L4D_Corridor_1": {
+      "L4E_Corridor_12": 1,
+      "L4D_Corridor_2": 1
+    },
+    "L4D_Corridor_2": {
+      "L4D_Corridor_1": 1,
+      "L4D_Corridor_3": 1
+    },
+    "L4D_Corridor_3": {
+      "L4D_Corridor_2": 1,
+      "L4D_Corridor_4": 1,
+      "L4D_TL_D404": 1,
+      "L4D_LT2": 1
+    },
+    "L4D_Corridor_4": {
+      "L4D_Corridor_3": 1,
+      "L4D_Corridor_5": 1
+    },
+    "L4D_Corridor_5": {
+      "L4D_Corridor_4": 1,
+      "L4D_Corridor_6": 1,
+      "L4D_TL9": 1
+    },
+    "L4D_Corridor_6": {
+      "L4D_Corridor_5": 1,
+      "L4D_Corridor_7": 1,
+      "L4D_Corridor_12": 1
+    },
+    "L4D_Corridor_7": {
+      "L4D_Corridor_6": 1,
+      "L4D_Corridor_8": 1,
+      "L4D_TL8": 1
+    },
+    "L4D_Corridor_8": {
+      "L4D_Corridor_7": 1,
+      "L4D_Corridor_9": 1,
+      "L4D_TL7": 1,
+      "L4D_LT1": 1
+    },
+    "L4D_Corridor_9": {
+      "L4D_Corridor_8": 1,
+      "L4D_Corridor_10": 1
+    },
+    "L4D_Corridor_10": {
+      "L4D_Corridor_9": 1,
+      "L4D_Corridor_11": 1
+    },
+    "L4D_Corridor_11": {
+      "L4D_Corridor_10": 1,
+      "L4C_Corridor_1": 1,
+      "L4C_Stairs_L": 1
+    },
+    "L4C_Corridor_1": {
+      "L4D_Corridor_11": 1,
+      "L4C_Corridor_2": 1
+    },
+    "L4C_Corridor_2": {
+      "L4C_Corridor_1": 1,
+      "L4C_Corridor_3": 1,
+      "L4C_Corridor_17": 1,
+      "L4C_ICT_LR19": 1
+    },
+    "L4C_Corridor_3": {
+      "L4C_Corridor_2": 1,
+      "L4C_Corridor_4": 1
+    },
+    "L4C_Corridor_4": {
+      "L4C_Corridor_3": 1,
+      "L4C_Corridor_5": 1,
+      "L4C_HCILab": 1
+    },
+    "L4C_Corridor_5": {
+      "L4C_Corridor_4": 1,
+      "L4C_Corridor_6": 1,
+      "L4C_LecturersRoom": 1
+    },
+    "L4C_Corridor_6": {
+      "L4C_Corridor_5": 1,
+      "L4C_Corridor_7": 1,
+      "L4C_ACMLab": 1
+    },
+    "L4C_Corridor_7": {
+      "L4C_Corridor_6": 1,
+      "L4C_Corridor_8": 1
+    },
+    "L4C_Corridor_8": {
+      "L4C_Corridor_7": 1,
+      "L4C_Corridor_9": 1,
+      "L4C_CiscoLab": 1
+    },
+    "L4C_Corridor_9": {
+      "L4C_Corridor_8": 1,
+      "L4C_Corridor_10": 1
+    },
+    "L4C_Corridor_10": {
+      "L4C_Corridor_9": 1,
+      "L4C_Corridor_11": 1,
+      "L4C_OfficeArea": 1
+    },
+    "L4C_Corridor_11": {
+      "L4C_Corridor_10": 1,
+      "L4C_Corridor_12": 1
+    },
+    "L4C_Corridor_12": {
+      "L4C_Corridor_11": 1,
+      "L4C_Corridor_13": 1
+    },
+    "L4C_Corridor_13": {
+      "L4C_Corridor_12": 1,
+      "L4C_Corridor_14": 1,
+      "L4C_Corridor_19": 1
+    },
+    "L4C_Corridor_14": {
+      "L4C_Corridor_13": 1,
+      "L4C_Corridor_15": 1
+    },
+    "L4C_Corridor_15": {
+      "L4C_Corridor_14": 1,
+      "L4C_Corridor_16": 1
+    },
+    "L4C_Corridor_16": {
+      "L4C_Corridor_15": 1,
+      "L4B_Corridor_1": 1
+    },
+    "L4B_Corridor_1": {
+      "L4C_Corridor_16": 1,
+      "L4B_Corridor_2": 1
+    },
+    "L4B_Corridor_2": {
+      "L4B_Corridor_1": 1,
+      "L4B_Corridor_3": 1,
+      "L4B_RU10": 1
+    },
+    "L4B_Corridor_3": {
+      "L4B_Corridor_2": 1,
+      "L4B_Corridor_4": 1,
+      "L4B_Dept_CS": 1
+    },
+    "L4B_Corridor_4": {
+      "L4B_Corridor_3": 1,
+      "L4B_Corridor_5": 1
+    },
+    "L4B_Corridor_5": {
+      "L4B_Corridor_4": 1,
+      "L4B_Corridor_6": 1,
+      "L4B_Dept_LIS": 1,
+      "L4B_RU9": 1
+    },
+    "L4B_Corridor_6": {
+      "L4B_Corridor_5": 1,
+      "L4B_Corridor_7": 1
+    },
+    "L4B_Corridor_7": {
+      "L4B_Corridor_6": 1,
+      "L4B_Corridor_8": 1
+    },
+    "L4B_Corridor_8": {
+      "L4B_Corridor_7": 1,
+      "L4B_Corridor_9": 1,
+      "L4B_RU8": 1
+    },
+    "L4B_Corridor_9": {
+      "L4B_Corridor_8": 1,
+      "L4B_Corridor_10": 1,
+      "L4B_Dept_IS": 1
+    },
+    "L4B_Corridor_10": {
+      "L4B_Corridor_9": 1,
+      "L4B_Corridor_11": 1
+    },
+    "L4B_Corridor_11": {
+      "L4B_Corridor_10": 1,
+      "L4B_Corridor_12": 1,
+      "L4B_Corridor_13": 1
+    },
+    "L4B_Corridor_12": {
+      "L4B_Corridor_11": 1,
+      "L4A_Corridor_1": 1
+    },
+    "L4A_Corridor_1": {
+      "L4B_Corridor_12": 1,
+      "L4A_Corridor_2": 1
+    },
+    "L4A_Corridor_2": {
+      "L4A_Corridor_1": 1,
+      "L4A_Corridor_3": 1
+    },
+    "L4A_Corridor_3": {
+      "L4A_Corridor_2": 1,
+      "L4A_Corridor_4": 1,
+      "L4B_Elevator": 8
+    },
+    "L4A_Corridor_4": {
+      "L4A_Corridor_3": 1,
+      "L4A_Corridor_5": 1,
+      "L4A_IIIT": 1
+    },
+    "L4A_Corridor_5": {
+      "L4A_Corridor_4": 1,
+      "L4A_Corridor_6": 1
+    },
+    "L4A_Corridor_6": {
+      "L4A_Corridor_5": 1,
+      "L4A_Corridor_7": 1
+    },
+    "L4A_Corridor_7": {
+      "L4A_Corridor_6": 1,
+      "L4A_Corridor_8": 1,
+      "L4A_RU7": 1
+    },
+    "L4A_Corridor_8": {
+      "L4A_Corridor_7": 1,
+      "L4A_Corridor_9": 1
+    },
+    "L4A_Corridor_9": {
+      "L4A_Corridor_8": 1,
+      "L4A_Corridor_10": 1,
+      "L4A_RU6": 1
+    },
+    "L4A_Corridor_10": {
+      "L4A_Corridor_9": 1,
+      "L4A_Corridor_11": 1,
+      "L4A_Stairs": 1
+    },
+    "L4A_Corridor_11": {
+      "L4A_Corridor_10": 1,
+      "L4A_Corridor_12": 1
+    },
+    "L4A_Corridor_12": {
+      "L4A_Corridor_11": 1
+    },
+    "L4C_Corridor_17": {
+      "L4C_Corridor_18": 1,
+      "L4C_Corridor_2": 1
+    },
+    "L4C_Corridor_18": {
+      "L4C_Corridor_17": 1
+    },
+    "L4C_Corridor_19": {
+      "L4C_Corridor_20": 1,
+      "L4C_Corridor_13": 1
+    },
+    "L4C_Corridor_20": {
+      "L4C_Corridor_19": 1,
+      "L4C_Corridor_21": 1,
+      "L4C_Stairs_R": 1
+    },
+    "L4C_Corridor_21": {
+      "L4C_Corridor_20": 1
+    },
+    "L4D_Corridor_12": {
+      "L4D_Corridor_13": 1,
+      "L4D_Corridor_6": 1
+    },
+    "L4D_Corridor_13": {
+      "L4D_Corridor_12": 1
+    },
+    "L4B_Corridor_13": {
+      "L4B_Corridor_14": 1,
+      "L4B_Corridor_11": 1
+    },
+    "L4B_Corridor_14": {
+      "L4B_Corridor_13": 1,
+      "L4B_Corridor_15": 1
+    },
+    "L4B_Corridor_15": {
+      "L4B_Corridor_14": 1,
+      "L4B_Corridor_16": 1
+    },
+    "L4B_Corridor_16": {
+      "L4B_Corridor_15": 1,
+      "L4B_Stairs": 1
     }
   }
 }

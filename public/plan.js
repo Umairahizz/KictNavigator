@@ -66,8 +66,7 @@ const PLAN_GLYPHS = {
 
 
 // The outdoor site around the courtyard, laid out like the building overview (overview.js):
-// motorcycle bays, the road with a moving car, car bays, trees, the pavilion, the court and
-// the assembly point. Positions are the overview's site-plan angles/radii, turned to face the
+// motorcycle bays, the road with a moving car, car bays, trees, the pavilion and the court. Positions are the overview's site-plan angles/radii, turned to face the
 // same way as the floor plans and squeezed a little (SITE_K) so they fit on the plan.
 const PLAN_SITE = {
   centre: [652, 456], inner: 255, k: 1.3,
@@ -77,7 +76,7 @@ const PLAN_SITE = {
   pavilion: { at: [-92.5, 341], size: 36 },
   road: { from: -108, to: -26, width: 26, r: a => (a <= -75 ? 386 : a >= -55 ? 372 : 386 - (a + 75) * 0.7) },
   trees: [[-58.7, 419, 0], [-53, 428, 0], [-47.1, 445, 1], [-41, 438, 0], [-34.7, 441, 1], [-27.7, 444, 0]],
-  assembly: [497, 140], court: { centre: [262, 868], size: 125, turn: -42 }
+  court: { centre: [262, 868], size: 125, turn: -42 }
 };
 
 function planSurroundings(plan, uid) {
@@ -140,12 +139,6 @@ function planSurroundings(plan, uid) {
   }).join("");
   const [pvx, pvy] = pol(...S.pavilion.at), pv = S.pavilion.size * k;
   const pavilion = `<rect class="ov-pavilion" x="${f1(pvx - pv / 2)}" y="${f1(pvy - pv / 2)}" width="${f1(pv)}" height="${f1(pv)}" rx="6"/>`;
-  const [asx, asy] = toData(...S.assembly);
-  const assembly = `
-    <g class="ov-assembly" transform="translate(${f1(asx)} ${f1(asy)}) scale(0.8)">
-      <g class="ov-pin"><path d="M0 0 C-14 -26 -38 -40 -38 -70 A38 38 0 1 1 38 -70 C38 -40 14 -26 0 0 Z"/><circle cy="-70" r="15" class="ov-pin-dot"/></g>
-      <text y="-118" text-anchor="middle">ASSEMBLY POINT</text>
-    </g>`;
   const [ctx2, cty] = toData(...S.court.centre), cs = S.court.size * k, cell = cs / 3;
   const court = `
     <g class="ov-court" transform="translate(${f1(ctx2)} ${f1(cty)}) rotate(${S.court.turn})">
@@ -160,7 +153,7 @@ function planSurroundings(plan, uid) {
     <rect width="${plan.size[0]}" height="${plan.size[1]}" fill="url(#${uid}-paving)"/>
     ${court}${planting}${road}${carRows}${motorRows}${trees}${motorLabels}
     <text class="ov-lot-label" text-anchor="middle" transform="translate(${f1(lx)} ${f1(ly)}) rotate(54)">CAR PARK</text>
-    ${pavilion}${assembly}
+    ${pavilion}
   </g>`;
 }
 
