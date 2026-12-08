@@ -2672,6 +2672,6 @@ body.text-lg .segmented, body.text-xl .segmented { grid-template-columns: 1fr; }
 .plan-site .ov-lot-label { fill: #8a7a68; }
 .plan-site .ov-pavilion { fill: #e6d9bf; stroke: #c9a86a; }
 
-/* Place photos: fit the whole picture inside the box (nothing cropped); spare space shows a dark backdrop. */
-.card-photo:not(.slim) { background: #1f1914; }
-.card-photo img { object-fit: contain; object-position: center; }
+/* Place photos: full width, the bottom 1/4 of the picture is cropped off (box height set from the photo on load). */
+.card-photo:not(.slim) { height: auto; aspect-ratio: 16 / 9; max-height: 300px; background: #1f1914; }
+.card-photo img { object-fit: cover; object-position: center top; }

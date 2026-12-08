@@ -778,7 +778,7 @@ function createMapViewer(wrapper, floorKey, route) {
       <button type="button" class="card-close" aria-label="Close">&times;</button>
       <div class="card-photo${details.photo ? "" : " slim"}">
         <i class="fas ${details.type.icon}"></i>
-        ${details.photo ? `<img alt="${escapeHtml(location.label)}" src="${escapeHtml(details.photo)}">` : ""}
+        ${details.photo ? `<img alt="${escapeHtml(location.label)}" src="${escapeHtml(details.photo)}" onload="this.parentNode.style.aspectRatio=this.naturalWidth+'/'+this.naturalHeight*0.75">` : ""}
       </div>
       <div class="card-body">
         <h4>${escapeHtml(location.label)}</h4>
