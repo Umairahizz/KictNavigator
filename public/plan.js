@@ -23,8 +23,8 @@ function placeNeedsPhoto(location) {
 function layoutPlanLabel(text, length, thickness, minSize) {
   const words = text.replace(/-/g, "- ").split(/\s+/).filter(Boolean);
 
-  for (let size = 17; size >= (minSize || 9); size--) {
-    const maxChars = Math.floor((length - 18) / (size * 0.68));
+  for (let size = 22; size >= (minSize || 9); size--) {
+    const maxChars = Math.floor((length - 12) / (size * 0.68));
     const lines = [];
     let line = "";
 
@@ -63,6 +63,106 @@ const PLAN_GLYPHS = {
   f: '<circle cy="-8" r="3.2" fill="#fff"/><path d="M0 -3 l-7 12 h14 z" fill="#fff"/>',
   m: '<circle cy="-8" r="3.2" fill="#fff"/><rect x="-4" y="-3" width="8" height="13" rx="2.5" fill="#fff"/>'
 };
+
+
+// The outdoor site around the courtyard, laid out like the building overview (overview.js):
+// motorcycle bays, the road with a moving car, car bays, trees, the pavilion, the court and
+// the assembly point. Positions are the overview's site-plan angles/radii, turned to face the
+// same way as the floor plans and squeezed a little (SITE_K) so they fit on the plan.
+const PLAN_SITE = {
+  centre: [652, 456], inner: 255, k: 1.3,
+  motorcycles: [{ from: -114, to: -73, rows: [[262, 280], [284, 304]] }, { from: -60, to: -20, rows: [[270, 286], [286, 302]] }],
+  cars: [[-115, -97, 334, 372, 6], [-88, -70, 334, 372, 6], [-58, -22, 316, 356, 11], [-56, -19, 455, 500, 11]],
+  planting: [[-114, -73, 306, 332], [-59, -26, 410, 450]],
+  pavilion: { at: [-92.5, 341], size: 36 },
+  road: { from: -108, to: -26, width: 26, r: a => (a <= -75 ? 386 : a >= -55 ? 372 : 386 - (a + 75) * 0.7) },
+  trees: [[-58.7, 419, 0], [-53, 428, 0], [-47.1, 445, 1], [-41, 438, 0], [-34.7, 441, 1], [-27.7, 444, 0]],
+  assembly: [497, 140], court: { centre: [262, 868], size: 125, turn: -42 }
+};
+
+function planSurroundings(plan, uid) {
+  const c = plan.courtyard, S = PLAN_SITE, k = S.k;
+  if (!c) return "";
+  const ringR = c.r + 34;
+  const f1 = v => v.toFixed(1);
+  const radius = r => ringR + (r - S.inner) * k;
+  const toData = (px, py) => {
+    const dx = px - S.centre[0], dy = py - S.centre[1], r = Math.hypot(dx, dy) || 1, R = radius(r);
+    return [c.cx - dx / r * R, c.cy - dy / r * R];
+  };
+  const pol = (deg, r) => toData(S.centre[0] + Math.cos(deg * Math.PI / 180) * r, S.centre[1] + Math.sin(deg * Math.PI / 180) * r);
+  const pathOf = pts => pts.map((p, i) => `${i ? "L" : "M"}${f1(p[0])} ${f1(p[1])}`).join(" ");
+  const arcPts = (a0, a1, r) => {
+    const n = Math.max(2, Math.ceil(Math.abs(a1 - a0)));
+    return Array.from({ length: n + 1 }, (_, i) => pol(a0 + (a1 - a0) * i / n, typeof r === "function" ? r(a0 + (a1 - a0) * i / n) : r));
+  };
+  const band = (a0, a1, r0, r1) => pathOf([...arcPts(a0, a1, r1), ...arcPts(a1, a0, r0)]) + " Z";
+  const lines = (a0, a1, r0, r1, n) => Array.from({ length: n + 1 }, (_, i) => {
+    const a = a0 + (a1 - a0) * i / n, [x0, y0] = pol(a, r0), [x1, y1] = pol(a, r1);
+    return `<line x1="${f1(x0)}" y1="${f1(y0)}" x2="${f1(x1)}" y2="${f1(y1)}"/>`;
+  }).join("");
+  const vehicles = (a0, a1, r0, r1, n, pattern, cls, fill = 0.72, thick = 0.62) => Array.from({ length: n }, (_, i) => {
+    if (!pattern[i % pattern.length]) return "";
+    const a = a0 + (a1 - a0) * (i + 0.5) / n, [x, y] = pol(a, (r0 + r1) / 2);
+    const [ix, iy] = pol(a, r0), [ox, oy] = pol(a, r1);
+    const len = Math.hypot(ox - ix, oy - iy) * fill, wide = Math.abs(a1 - a0) / n * Math.PI / 180 * radius((r0 + r1) / 2) * thick;
+    const rot = Math.atan2(oy - iy, ox - ix) * 180 / Math.PI;
+    return `<rect class="${cls} c${i % 4}" x="${f1(-len / 2)}" y="${f1(-wide / 2)}" width="${f1(len)}" height="${f1(wide)}" rx="${f1(Math.min(6, wide / 3))}"
+      transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(rot)})" style="--k:${i}"/>`;
+  }).join("");
+
+  const carRows = S.cars.map(([a0, a1, r0, r1, n], j) => `
+    <path d="${band(a0, a1, r0, r1)}" class="ov-lot"/>
+    <g class="ov-bays">${lines(a0, a1, r0, r1, n)}</g>
+    ${vehicles(a0, a1, r0, r1, n, [[1, 1, 0, 1, 0, 1], [0, 1, 1, 0, 1, 1], [1, 0, 1, 1, 1, 0, 0, 1], [0, 1, 1, 1, 0, 1, 0, 1, 1]][j], "ov-parked")}`).join("");
+  const motorRows = S.motorcycles.map(side => side.rows.map(([r0, r1], j) => {
+    const n = Math.round(Math.abs(side.to - side.from) / 1.15);
+    return `<path d="${band(side.from, side.to, r0, r1)}" class="ov-motor-lot"/>
+      <g class="ov-bays thin">${lines(side.from, side.to, r0, r1, n)}</g>
+      ${vehicles(side.from, side.to, r0, r1, n, j ? [0, 1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 0] : [1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0], "ov-bike", 0.7, 0.55)}`;
+  }).join("")).join("");
+  const motorLabels = S.motorcycles.map((side, i) => `
+    <path id="${uid}-motor${i}" d="${pathOf(arcPts(side.to, side.from, side.rows[1][1] + 22))}" fill="none"/>
+    <text class="ov-lot-label small"><textPath href="#${uid}-motor${i}" startOffset="50%" text-anchor="middle">MOTORCYCLES</textPath></text>`).join("");
+
+  const RD = S.road, edge = s => a => RD.r(a) + s * RD.width / 2;
+  const road = `
+    <path d="${pathOf([...arcPts(RD.from, RD.to, edge(1)), ...arcPts(RD.to, RD.from, edge(-1))])} Z" class="ov-aisle"/>
+    <path d="${pathOf(arcPts(RD.from + 1, RD.to - 1, RD.r))}" class="ov-aisle-line"/>
+    <g class="ov-car"><rect x="-24" y="-12" width="48" height="24" rx="7"/><rect x="4" y="-9" width="12" height="18" rx="3" class="ov-car-glass"/>
+      <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1;0;0" keyTimes="0;0.46;0.5;0.96;1" calcMode="linear"
+        path="${pathOf(arcPts(RD.from + 2, RD.to - 2, RD.r))}"/></g>`;
+
+  const planting = S.planting.map(([a0, a1, r0, r1]) => `<path d="${band(a0, a1, r0, r1)}" class="ov-verge"/>`).join("");
+  const trees = S.trees.map(([a, r, big], i) => {
+    const [x, y] = pol(a, r);
+    return `<circle class="ov-park-tree" cx="${f1(x)}" cy="${f1(y)}" r="${big ? 30 : 18}" style="--d:${(i * 0.4).toFixed(1)}s"/>`;
+  }).join("");
+  const [pvx, pvy] = pol(...S.pavilion.at), pv = S.pavilion.size * k;
+  const pavilion = `<rect class="ov-pavilion" x="${f1(pvx - pv / 2)}" y="${f1(pvy - pv / 2)}" width="${f1(pv)}" height="${f1(pv)}" rx="6"/>`;
+  const [asx, asy] = toData(...S.assembly);
+  const assembly = `
+    <g class="ov-assembly" transform="translate(${f1(asx)} ${f1(asy)}) scale(0.8)">
+      <g class="ov-pin"><path d="M0 0 C-14 -26 -38 -40 -38 -70 A38 38 0 1 1 38 -70 C38 -40 14 -26 0 0 Z"/><circle cy="-70" r="15" class="ov-pin-dot"/></g>
+      <text y="-118" text-anchor="middle">ASSEMBLY POINT</text>
+    </g>`;
+  const [ctx2, cty] = toData(...S.court.centre), cs = S.court.size * k, cell = cs / 3;
+  const court = `
+    <g class="ov-court" transform="translate(${f1(ctx2)} ${f1(cty)}) rotate(${S.court.turn})">
+      <rect x="${f1(-cs / 2)}" y="${f1(-cs / 2)}" width="${f1(cs)}" height="${f1(cs)}" rx="6"/>
+      ${[1, 2].map(i => `<line x1="${f1(-cs / 2 + i * cell)}" y1="${f1(-cs / 2)}" x2="${f1(-cs / 2 + i * cell)}" y2="${f1(cs / 2)}"/><line x1="${f1(-cs / 2)}" y1="${f1(-cs / 2 + i * cell)}" x2="${f1(cs / 2)}" y2="${f1(-cs / 2 + i * cell)}"/>`).join("")}
+    </g>`;
+  const [lx, ly] = pol(-36, 532);
+
+  return `<g class="plan-site">
+    <defs><pattern id="${uid}-paving" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" class="ov-paving-line"/></pattern></defs>
+    <rect width="${plan.size[0]}" height="${plan.size[1]}" class="ov-ground"/>
+    <rect width="${plan.size[0]}" height="${plan.size[1]}" fill="url(#${uid}-paving)"/>
+    ${court}${planting}${road}${carRows}${motorRows}${trees}${motorLabels}
+    <text class="ov-lot-label" text-anchor="middle" transform="translate(${f1(lx)} ${f1(ly)}) rotate(54)">CAR PARK</text>
+    ${pavilion}${assembly}
+  </g>`;
+}
 
 function planMarkup(plan, places, nodes, floorKey, helpers) {
   const { typeOf, color, esc } = helpers;
@@ -155,6 +255,6 @@ function planMarkup(plan, places, nodes, floorKey, helpers) {
         </filter>
       </defs>
       <rect width="${w}" height="${h}" class="plan-ground"/>
-      ${court}${floors}${dividers}${walkways}${corridors}${rooms}${toilets}${badges}${blocks}
+      ${planSurroundings(plan, uid)}${court}${floors}${dividers}${walkways}${corridors}${rooms}${toilets}${badges}${blocks}
     </svg>`;
 }

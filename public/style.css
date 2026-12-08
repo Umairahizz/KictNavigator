@@ -2657,3 +2657,17 @@ body.high-contrast :focus-visible { outline: 4px solid #000; outline-offset: 3px
 body.text-lg .segmented, body.text-xl .segmented { grid-template-columns: 1fr; }
 
 .chip[hidden] { display: none !important; }
+
+/* Site surroundings on the floor plans keep their light look in dark mode too. */
+.plan-site .ov-verge { fill: #cfdcbc; }
+.plan-site .ov-motor-lot { fill: #e3d6c4; stroke: #c9a86a; }
+.plan-site .ov-bike { fill: #6b5b4d; }
+.plan-site .ov-park-tree { stroke: #f3ede2; }
+.plan-site .ov-assembly text { fill: #4f7a45; }
+.plan-site .ov-ground { fill: #f3ede2; }
+.plan-site .ov-aisle { fill: #b9b3aa; }
+.plan-site .ov-lot { fill: #dad4ca; }
+.plan-site .ov-bays line { stroke: #f6f1e6; }
+.plan-site .ov-aisle-line { stroke: #f6f1e6; }
+.plan-site .ov-lot-label { fill: #8a7a68; }
+.plan-site .ov-pavilion { fill: #e6d9bf; stroke: #c9a86a; }
