@@ -26,7 +26,7 @@ const LOCATION_TYPES = {
   food:       { name: "Food & Drink",    icon: "fa-utensils",           color: "#a8684a", priority: 1, about: "Place to eat and drink." },
   facility:   { name: "Facility",         icon: "fa-door-open",          color: "#64798f", priority: 2, about: "Shared space or facility." },
   prayer:     { name: "Prayer Room",      icon: "fa-mosque",             color: "#5f8470", priority: 2, about: "Prayer room (surau)." },
-  office:     { name: "Office",           icon: "fa-briefcase",          color: "#6b5b4d", priority: 1, about: "Staff and administration area." }
+  office:     { name: "Office",           icon: "fa-briefcase",          color: "#6e1f2f", priority: 1, about: "Staff and administration area." }
 };
 
 // Zoom level at which a marker icon / its label first becomes visible, by priority.

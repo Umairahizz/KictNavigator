@@ -30,7 +30,7 @@
 }
 
 .tab:hover { color: var(--ink); }
-.tab.active { color: var(--ink); background: var(--surface); box-shadow: 0 2px 8px rgba(57, 46, 38, 0.12); }
+.tab.active { color: var(--ink); background: var(--surface); box-shadow: 0 2px 8px rgba(27, 20, 22, 0.12); }
 .tab.active i { color: var(--c-clay); }
 
 .top-actions { display: flex; gap: 8px; }
@@ -52,7 +52,7 @@
   padding: 24px;
   overflow: hidden;
   background:
-    linear-gradient(125deg, #2b221b 0%, #3d3027 40%, #5f5043 85%, #7d6c5c 120%);
+    linear-gradient(125deg, #1b1416 0%, #2e1a21 40%, #4e1a27 85%, #6e1f2f 120%);
 }
 
 .login-page .blob-1 { background: #b5bdac; }
@@ -139,7 +139,7 @@
 }
 
 .tool:hover { color: var(--ink); }
-.tool.active { color: var(--accent); background: var(--surface); box-shadow: 0 2px 8px rgba(57, 46, 38, 0.14); }
+.tool.active { color: var(--accent); background: var(--surface); box-shadow: 0 2px 8px rgba(27, 20, 22, 0.14); }
 
 .ed-viewport {
   position: relative;
@@ -172,7 +172,7 @@
 .ed-node circle.dot { stroke: #fff; cursor: pointer; transition: fill 0.15s; }
 .ed-node .ring { fill: none; stroke: var(--c-clay); }
 .ed-node .cross { fill: none; stroke: var(--c-sage); stroke-dasharray: 3 3; }
-.ed-node text { fill: #2b221b; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-linejoin: round; pointer-events: none; }
+.ed-node text { fill: #1b1416; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-linejoin: round; pointer-events: none; }
 .ed-node.connect-from .ring { stroke: var(--c-sage); }
 
 .ed-node:hover circle.dot { filter: brightness(1.15); }
@@ -355,7 +355,7 @@ select.input.plain { padding-right: 8px; }
   max-width: 360px;
   padding: 12px 16px;
   color: #fff;
-  background: #2b221b;
+  background: #1b1416;
   border-radius: 12px;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
   font-size: 14px;
