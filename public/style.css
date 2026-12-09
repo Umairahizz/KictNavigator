@@ -2848,3 +2848,14 @@ body { background: var(--bg); background-image: radial-gradient(900px 520px at 1
 .direction-distance { color: var(--pop); background: var(--pop-soft); }
 .scan-btn, .chip .fa-qrcode { color: var(--pop); }
 .search-result-item:hover { border-left-color: var(--pop); }
+
+/* Hero photo: aerial view of KICT, faded into the burgundy grid-and-rings pattern */
+.hero-photo {
+  position: absolute; top: 0; bottom: 0; right: 189px; width: 84%; z-index: 0; pointer-events: none;
+  background: url("hero.jpg") center 40% / cover no-repeat;
+  opacity: 0.22;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, rgba(0, 0, 0, 0.55) 26%, #000 55%, rgba(0, 0, 0, 0.55) 80%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, rgba(0, 0, 0, 0.55) 26%, #000 55%, rgba(0, 0, 0, 0.55) 80%, transparent 100%);
+}
+.hero::before, .hero::after { z-index: 1; }
+.blob { z-index: 0; }
