@@ -2832,3 +2832,19 @@ body { background: var(--bg); background-image: radial-gradient(900px 520px at 1
 .hero-stats { margin-top: 26px; }
 .hero-stats span { padding: 8px 14px; font-size: 13px; }
 .hero h1 { max-width: 16em; }
+
+/* ============ Pop colour: jade, the one fresh note against burgundy and gold ============ */
+:root { --pop: #0f8f73; --pop-soft: color-mix(in srgb, #0f8f73 14%, var(--surface)); --ok: #0f8f73; }
+@media (prefers-color-scheme: dark) { :root { --pop: #3fd0aa; --pop-soft: color-mix(in srgb, #3fd0aa 16%, var(--surface)); --ok: #3fd0aa; } }
+
+/* The route itself: jade stands out on the ivory plans */
+.map-viewport { --route: var(--pop); }
+
+/* Selected / helpful states */
+.route-choice.active { box-shadow: inset 0 0 0 1.5px var(--pop); }
+#accessibilityBtn.on { color: var(--pop); background: var(--pop-soft); border-color: var(--pop); }
+.direction-step:first-child .direction-icon { background: var(--pop-soft); border-color: var(--pop); color: var(--pop); }
+.route-badge { color: var(--pop); background: var(--pop-soft); }
+.direction-distance { color: var(--pop); background: var(--pop-soft); }
+.scan-btn, .chip .fa-qrcode { color: var(--pop); }
+.search-result-item:hover { border-left-color: var(--pop); }
