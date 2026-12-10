@@ -24,6 +24,14 @@
       <span class="brand-mark"><i class="fas fa-compass"></i></span>
       <span>KICT <strong>Navigator</strong></span>
     </a>
+    <div class="ts-wrap">
+      <button type="button" id="textSizeBtn" class="ts-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="textSizeMenu" title="Text size" onclick="toggleTextSizeMenu()"><span aria-hidden="true">A<small>A</small></span><span class="sr-only">Text size</span></button>
+      <div id="textSizeMenu" class="textsize" role="group" aria-label="Text size" hidden>
+        <button type="button" data-size="md" aria-pressed="true" onclick="setTextSize('md'); closeTextSizeMenu()"><b style="font-size:14px">A</b> Normal</button>
+        <button type="button" data-size="lg" aria-pressed="false" onclick="setTextSize('lg'); closeTextSizeMenu()"><b style="font-size:17px">A</b> Large</button>
+        <button type="button" data-size="xl" aria-pressed="false" onclick="setTextSize('xl'); closeTextSizeMenu()"><b style="font-size:20px">A</b> Extra large</button>
+      </div>
+    </div>
     <nav class="topnav">
       <a href="index.html" class="active"><i class="fas fa-map-location-dot"></i> Navigate</a>
       <button type="button" class="nav-report" onclick="openReport()"><i class="fas fa-flag"></i> <span>Report an issue</span></button>
@@ -129,15 +137,6 @@
           <button id="contrastBtn" type="button" class="chip" hidden onclick="toggleContrast()" aria-pressed="false">
             <i class="fas fa-circle-half-stroke" aria-hidden="true"></i> High Contrast: OFF
           </button>
-        </div>
-
-        <div class="a11y-row" role="group" aria-label="Text size">
-          <span class="label">Text size</span>
-          <div class="textsize">
-            <button type="button" data-size="md" aria-pressed="true" aria-label="Normal text" onclick="setTextSize('md')">A</button>
-            <button type="button" data-size="lg" aria-pressed="false" aria-label="Large text" onclick="setTextSize('lg')" style="font-size:17px">A</button>
-            <button type="button" data-size="xl" aria-pressed="false" aria-label="Extra large text" onclick="setTextSize('xl')" style="font-size:20px">A</button>
-          </div>
         </div>
 
         <button class="btn-primary" onclick="findRoute()">

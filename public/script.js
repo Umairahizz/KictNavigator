@@ -916,6 +916,18 @@ function setTextSize(size, save = true) {
   if (save) remember(TEXT_KEY, size);
 }
 
+function closeTextSizeMenu() {
+  $("textSizeMenu").hidden = true;
+  $("textSizeBtn").setAttribute("aria-expanded", "false");
+}
+function toggleTextSizeMenu() {
+  const menu = $("textSizeMenu");
+  menu.hidden = !menu.hidden;
+  $("textSizeBtn").setAttribute("aria-expanded", String(!menu.hidden));
+}
+document.addEventListener("click", e => { if (!e.target.closest(".ts-wrap")) closeTextSizeMenu(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeTextSizeMenu(); });
+
 restoreAccessibility();
 {
   const contrast = recall(CONTRAST_KEY);

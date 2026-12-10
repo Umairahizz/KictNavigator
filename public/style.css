@@ -2859,3 +2859,34 @@ body { background: var(--bg); background-image: radial-gradient(900px 520px at 1
 }
 .hero::before, .hero::after { z-index: 1; }
 .blob { z-index: 0; }
+
+/* Text size lives in the top bar: one button that opens a small menu */
+.topbar { gap: 14px; }
+.ts-wrap { position: relative; margin-left: auto; flex: none; }
+.ts-toggle {
+  display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px;
+  border: 1px solid var(--hair); border-radius: 10px; background: transparent; color: var(--ink);
+  font: 700 17px "Plus Jakarta Sans", sans-serif; cursor: pointer; transition: border-color 0.2s, color 0.2s;
+}
+.ts-toggle small { font-size: 11px; margin-left: 1px; }
+.ts-toggle:hover, .ts-toggle[aria-expanded="true"] { border-color: var(--gold); color: var(--accent); }
+.ts-wrap .textsize {
+  position: absolute; top: calc(100% + 8px); right: 0; z-index: 200; min-width: 168px;
+  flex-direction: column; border: 1px solid var(--hair); border-radius: 12px;
+  background: var(--surface); box-shadow: 0 18px 40px -16px rgba(58, 24, 34, 0.45); overflow: hidden;
+}
+.ts-wrap .textsize[hidden] { display: none; }
+.ts-wrap .textsize button { display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 16px; text-align: left; font-size: 14px; }
+.ts-wrap .textsize button b { width: 22px; text-align: center; font-weight: 700; }
+.ts-wrap .textsize button + button { border-left: 0; border-top: 1px solid var(--hair); }
+.ts-wrap .textsize button:hover { background: var(--accent-soft); }
+.ts-wrap .textsize button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 640px) { .topbar { gap: 6px; } .ts-toggle { width: 34px; height: 34px; } }
+
+/* Hero pills: glass beads with a bevel and a faint shadow */
+.eyebrow, .hero-stats span {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.06) 55%, rgba(255, 255, 255, 0.12));
+  -webkit-backdrop-filter: blur(12px) saturate(1.5); backdrop-filter: blur(12px) saturate(1.5);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 -1px 0 rgba(0, 0, 0, 0.18), inset 1px 0 0 rgba(255, 255, 255, 0.18), inset -1px 0 0 rgba(255, 255, 255, 0.08), 0 10px 22px -12px rgba(0, 0, 0, 0.55);
+}
