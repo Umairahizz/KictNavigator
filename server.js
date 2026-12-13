@@ -177,8 +177,8 @@ function loadAdmins() {
   const first = { user: process.env.ADMIN_USER || "admin", ...hashPassword(process.env.ADMIN_PASS || "admin123") };
 
   if (!process.env.ADMIN_PASS) {
-    console.warn("\n  ⚠  Admin account created with the default login  admin / admin123");
-    console.warn("     Change it in Admin → Settings (or set ADMIN_USER / ADMIN_PASS before the first run).\n");
+    console.warn("\n  WARNING: Admin account created with the default login  admin / admin123");
+    console.warn("     Change it in Admin > Settings (or set ADMIN_USER / ADMIN_PASS before the first run).\n");
   }
   return [first];
 }

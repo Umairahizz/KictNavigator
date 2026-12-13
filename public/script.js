@@ -477,18 +477,18 @@ async function findRoute() {
   const preference = state.accessibility ? "elevator" : (chosen ? chosen.value : "any");
 
   if (!start || !end) {
-    showOutput("⚠️ Please search and choose both start location and destination.");
+    showOutput('<i class="fas fa-triangle-exclamation"></i> Please search and choose both start location and destination.');
     resetFloorButtonsBeforeRoute();
     return;
   }
 
   if (start === end) {
-    showOutput("⚠️ Start and destination are the same. Please choose different locations.");
+    showOutput('<i class="fas fa-triangle-exclamation"></i> Start and destination are the same. Please choose different locations.');
     resetFloorButtonsBeforeRoute();
     return;
   }
 
-  showOutput("⏳ Finding route…");
+  showOutput('<i class="fas fa-spinner fa-spin"></i> Finding route…');
 
   try {
     const res = await fetch("/route", {
@@ -500,7 +500,7 @@ async function findRoute() {
     const data = await res.json();
 
     if (data.error || !data.path || data.path.length < 2) {
-      showOutput("❌ " + escapeHtml(data.error || "No route found for this preference."));
+      showOutput('<i class="fas fa-circle-xmark"></i> ' + escapeHtml(data.error || "No route found for this preference."));
       resetFloorButtonsBeforeRoute();
       return;
     }
@@ -527,7 +527,7 @@ async function findRoute() {
     }
   } catch (err) {
     console.error("Route error:", err);
-    showOutput(`🔴 System error while finding route.<br><br><strong>Details:</strong> ${escapeHtml(err.message)}`);
+    showOutput(`<i class="fas fa-circle-exclamation"></i> System error while finding route.<br><br><strong>Details:</strong> ${escapeHtml(err.message)}`);
     resetFloorButtonsBeforeRoute();
   }
 }
@@ -567,24 +567,24 @@ function buildSteps(path, nodes) {
 
     if (index === 0) {
       instruction = "Start at " + label;
-      icon = "🔵";
+      icon = "fa-circle-dot";
     } else if (index === path.length - 1) {
       instruction = "Arrive at " + label;
-      icon = "📍";
+      icon = "fa-location-dot";
     } else if (isFloorChange(prev, node)) {
       if (/Elevator|Lift/.test(nodeId)) {
         instruction = "Take the elevator to Level " + node.floor;
-        icon = "🛗";
+        icon = "fa-elevator";
       } else if (nodeId.includes("Stairs")) {
         instruction = "Use the stairs to Level " + node.floor;
-        icon = "🪜";
+        icon = "fa-stairs";
       } else {
         instruction = "Change floor to Level " + node.floor;
-        icon = Number(node.floor) > Number(prev.floor) ? "⬆️" : "⬇️";
+        icon = Number(node.floor) > Number(prev.floor) ? "fa-arrow-up" : "fa-arrow-down";
       }
     } else if (prev.block !== node.block) {
       instruction = "Move toward Block " + node.block;
-      icon = "➡️";
+      icon = "fa-arrow-right";
     } else {
       const turn = getTurnDirection(prev, node, next);
       instruction = {
@@ -592,7 +592,7 @@ function buildSteps(path, nodes) {
         right: "Turn right toward ",
         straight: "Go straight toward "
       }[turn] + label;
-      icon = { left: "↰", right: "↱", straight: "⬆️" }[turn];
+      icon = { left: "fa-arrow-left", right: "fa-arrow-right", straight: "fa-arrow-up" }[turn];
     }
 
     const location = `Level ${node.floor}, Block ${node.block}`;
@@ -619,9 +619,9 @@ function buildSteps(path, nodes) {
 }
 
 function renderTextRoute(steps, preference, data = {}) {
-  const items = steps.map(step => `
-    <div class="direction-step">
-      <div class="direction-icon">${step.icon}</div>
+  const items = steps.map((step, i) => `
+    <div class="direction-step${i === 0 ? " is-start" : i === steps.length - 1 ? " is-end" : ""}">
+      <div class="direction-icon"><i class="fas ${step.icon}"></i></div>
       <div class="direction-body">
         <div class="direction-text">${escapeHtml(step.instruction)}</div>
         <div class="direction-meta">${step.location}</div>
@@ -630,7 +630,7 @@ function renderTextRoute(steps, preference, data = {}) {
     </div>`).join("");
 
   showOutput(`
-    <div class="directions-title">🚶 Walking Directions</div>
+    <div class="directions-title"><i class="fas fa-person-walking"></i> Walking Directions</div>
     <div class="route-badge">Route preference: <strong>${getPreferenceText(preference)}</strong></div>
     ${stepFreeBadge(steps, data)}
     ${routeNoticesHtml(data)}

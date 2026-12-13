@@ -460,7 +460,7 @@ async function connectClick(id) {
   if (exists) {
     toast("Those points are already connected.", "error");
   } else {
-    await act(() => api("POST", "/admin/api/edges", { a: from, b: id }), `Connected ${nodeLabel(from)} ↔ ${nodeLabel(id)}`);
+    await act(() => api("POST", "/admin/api/edges", { a: from, b: id }), `Connected ${nodeLabel(from)} and ${nodeLabel(id)}`);
   }
 
   state.connectFrom = id;

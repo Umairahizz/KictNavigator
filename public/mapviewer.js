@@ -73,8 +73,11 @@ function createMapViewer(wrapper, floorKey, route) {
   viewport.appendChild(stage);
   wrapper.appendChild(viewport);
 
-  const view = { scale: 1, x: 0, y: 0 };
+  // rot: map rotation in degrees, applied around the viewport centre on top of
+  // the pan/zoom (so x/y/scale keep working in the unrotated frame).
+  const view = { scale: 1, x: 0, y: 0, rot: 0 };
   const markers = [];
+  let compassBtn = null, compassNeedle = null;
   let card = null;
   let cardFor = null;   // { location, details } of the open card, so it can be refreshed
   let frame = 0;
@@ -93,8 +96,63 @@ function createMapViewer(wrapper, floorKey, route) {
     const sw = w * view.scale;
     const sh = stageHeight() * view.scale;
 
+    if (isRotated()) {
+      // Rotated: the window no longer lines up with the plan's edges, so only
+      // keep the centre of the screen somewhere over the plan.
+      view.x = Math.min(w / 2, Math.max(w / 2 - sw, view.x));
+      view.y = Math.min(h / 2, Math.max(h / 2 - sh, view.y));
+      return;
+    }
     view.x = sw <= w ? (w - sw) / 2 : Math.min(0, Math.max(w - sw, view.x));
     view.y = sh <= h ? (h - sh) / 2 : Math.min(0, Math.max(h - sh, view.y));
+  }
+
+  // view.rot is left unwrapped (e.g. 370) so animated turns never spin the long
+  // way round; wrapDeg() gives the equivalent angle in (-180, 180].
+  const wrapDeg = deg => ((deg % 360) + 540) % 360 - 180;
+  const isRotated = () => Math.abs(wrapDeg(view.rot)) > 0.01;
+  const northOf = deg => deg - wrapDeg(deg);   // nearest "facing north" angle
+
+  // Rotate a vector by `deg` degrees.
+  function turn(dx, dy, deg) {
+    const r = deg * Math.PI / 180;
+    const c = Math.cos(r), s = Math.sin(r);
+    return { x: dx * c - dy * s, y: dx * s + dy * c };
+  }
+
+  // Screen point (viewport coords) -> point in the unrotated frame, and back.
+  function toFrame(px, py) {
+    const cx = viewport.clientWidth / 2, cy = viewport.clientHeight / 2;
+    const p = turn(px - cx, py - cy, -view.rot);
+    return { x: p.x + cx, y: p.y + cy };
+  }
+  function toScreen(px, py) {
+    const cx = viewport.clientWidth / 2, cy = viewport.clientHeight / 2;
+    const p = turn(px - cx, py - cy, view.rot);
+    return { x: p.x + cx, y: p.y + cy };
+  }
+
+  // Rotate by `delta` degrees keeping the screen point (px, py) fixed.
+  function rotateAt(delta, px, py, smooth) {
+    touched = true;
+    autoFit = null;
+    const before = toFrame(px, py);
+    view.rot += delta;
+    if (!isRotated()) view.rot = northOf(view.rot);   // exact, so the normal edge clamp applies
+    const after = toFrame(px, py);
+    view.x += after.x - before.x;
+    view.y += after.y - before.y;
+    apply(smooth);
+  }
+
+  // Snap back to north when the map is left almost straight.
+  function snapNorth() {
+    if (Math.abs(wrapDeg(view.rot)) < 5) setNorth(true);
+  }
+
+  function setNorth(smooth) {
+    if (!isRotated()) return;
+    rotateAt(-wrapDeg(view.rot), viewport.clientWidth / 2, viewport.clientHeight / 2, smooth);
   }
 
   function apply(smooth) {
@@ -106,17 +164,24 @@ function createMapViewer(wrapper, floorKey, route) {
       smoothTimer = setTimeout(() => stage.classList.remove("smooth"), SMOOTH_MS + 40);
     }
 
-    stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
+    const cx = viewport.clientWidth / 2, cy = viewport.clientHeight / 2;
+    stage.style.transform =
+      `translate(${cx}px, ${cy}px) rotate(${view.rot}deg) translate(${-cx}px, ${-cy}px) ` +
+      `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
     stage.style.setProperty("--zoom", view.scale);
+    stage.style.setProperty("--unrot", -view.rot + "deg");
+    if (compassNeedle) compassNeedle.style.transform = `rotate(${view.rot}deg)`;
+    if (compassBtn) compassBtn.classList.toggle("rotated", isRotated());
     viewport.classList.toggle("zoomed", view.scale > 1.01);
 
     scheduleDetail();
   }
 
   // Zoom keeping the point (px, py), in viewport coordinates, fixed.
-  function zoomAt(factor, px, py, smooth) {
+  function zoomAt(factor, sx, sy, smooth) {
     touched = true;
     autoFit = null;
+    const { x: px, y: py } = toFrame(sx, sy);
     const next = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, view.scale * factor));
     const ratio = next / view.scale;
     view.x = px - (px - view.x) * ratio;
@@ -140,6 +205,7 @@ function createMapViewer(wrapper, floorKey, route) {
 
   function home(smooth) {
     autoFit = null;
+    view.rot = northOf(view.rot);
     const w = viewport.clientWidth;
     const h = viewport.clientHeight;
 
@@ -184,8 +250,9 @@ function createMapViewer(wrapper, floorKey, route) {
     touched = true;
     autoFit = null;
     view.scale = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, scale));
-    view.x = vw * anchorX - (point.x / canvas.width) * vw * view.scale;
-    view.y = vh * anchorY - (point.y / canvas.height) * stageHeight() * view.scale;
+    const anchor = toFrame(vw * anchorX, vh * anchorY);   // screen anchor, in the unrotated frame
+    view.x = anchor.x - (point.x / canvas.width) * vw * view.scale;
+    view.y = anchor.y - (point.y / canvas.height) * stageHeight() * view.scale;
     apply(true);
   }
 
@@ -196,12 +263,20 @@ function createMapViewer(wrapper, floorKey, route) {
   controls.innerHTML = `
     <button type="button" title="Zoom in" aria-label="Zoom in"><i class="fas fa-plus"></i></button>
     <button type="button" title="Zoom out" aria-label="Zoom out"><i class="fas fa-minus"></i></button>
+    <button type="button" title="Rotate left" aria-label="Rotate map left" class="rotate-btn"><i class="fas fa-rotate-left"></i></button>
+    <button type="button" title="Rotate right" aria-label="Rotate map right" class="rotate-btn"><i class="fas fa-rotate-right"></i></button>
+    <button type="button" title="Face north (undo rotation)" aria-label="Reset rotation to north" class="compass-btn"><span class="compass-needle"><b>N</b></span></button>
     <button type="button" title="Reset view" aria-label="Reset view"><i class="fas fa-expand"></i></button>
-    <button type="button" title="Show or hide clickable room highlights" aria-label="Toggle room highlights" class="toggle-rooms"><i class="fas fa-eye"></i></button>
     <button type="button" title="Full screen" aria-label="Full screen" class="toggle-full"><i class="fas fa-maximize"></i></button>`;
-  const [zoomInBtn, zoomOutBtn, resetBtn, roomsBtn, fullBtn] = controls.querySelectorAll("button");
+  const [zoomInBtn, zoomOutBtn, rotLeftBtn, rotRightBtn, northBtn, resetBtn, fullBtn] = controls.querySelectorAll("button");
   zoomInBtn.onclick = () => zoomCenter(1.6);
   zoomOutBtn.onclick = () => zoomCenter(1 / 1.6);
+  const rotateCenter = delta => rotateAt(delta, viewport.clientWidth / 2, viewport.clientHeight / 2, true);
+  rotLeftBtn.onclick = () => rotateCenter(-30);
+  rotRightBtn.onclick = () => rotateCenter(30);
+  northBtn.onclick = () => setNorth(true);
+  compassBtn = northBtn;
+  compassNeedle = northBtn.querySelector(".compass-needle");
   resetBtn.onclick = reset;
   fullBtn.onclick = () => {
     if (document.fullscreenElement) document.exitFullscreen();
@@ -213,15 +288,13 @@ function createMapViewer(wrapper, floorKey, route) {
     fullBtn.title = on ? "Exit full screen" : "Full screen";
     if (on || viewport.clientWidth) setTimeout(() => (view.scale <= 1.01 ? reset() : apply()), 60);
   });
-  roomsBtn.onclick = () => {
-    const hidden = document.body.classList.toggle("hide-regions");
-    document.querySelectorAll(".toggle-rooms i").forEach(i => { i.className = hidden ? "fas fa-eye-slash" : "fas fa-eye"; });
-  };
   viewport.appendChild(controls);
 
   const hint = document.createElement("div");
   hint.className = "map-hint";
-  hint.textContent = "Tap any room for details · drag to move · pinch or use + / − to zoom";
+  hint.textContent = window.matchMedia("(pointer: coarse)").matches
+    ? "Tap any room for details · drag to move · pinch to zoom · twist two fingers to rotate"
+    : "Click any room for details · drag to move · Ctrl+scroll to zoom · right-drag or Shift+drag to rotate";
   viewport.appendChild(hint);
 
   const zoomBadge = document.createElement("div");
@@ -231,10 +304,19 @@ function createMapViewer(wrapper, floorKey, route) {
   /* ----- Wheel, double-click, drag, pinch ----- */
 
   viewport.addEventListener("wheel", event => {
+    const rect = viewport.getBoundingClientRect();
+
+    if (event.shiftKey) {   // Shift+scroll rotates around the cursor
+      event.preventDefault();
+      const d = event.deltaY || event.deltaX;
+      rotateAt(Math.max(-15, Math.min(15, d * 0.15)), event.clientX - rect.left, event.clientY - rect.top);
+      clearTimeout(wheelSnap);
+      wheelSnap = setTimeout(snapNorth, 250);
+      return;
+    }
     if (!event.ctrlKey && !event.metaKey) return;
     event.preventDefault();
 
-    const rect = viewport.getBoundingClientRect();
     zoomAt(event.deltaY < 0 ? 1.2 : 1 / 1.2, event.clientX - rect.left, event.clientY - rect.top);
   }, { passive: false });
 
@@ -248,6 +330,12 @@ function createMapViewer(wrapper, floorKey, route) {
   const pointers = new Map();
   let dragMoved = false;
   let pinchDistance = 0;
+  let pinchAngle = null;
+  let rotating = false;   // mouse drag that rotates (right button or Shift)
+  let wheelSnap = 0;
+
+  const angleAround = (p, rect) =>
+    Math.atan2(p.y - rect.top - viewport.clientHeight / 2, p.x - rect.left - viewport.clientWidth / 2) * 180 / Math.PI;
 
   viewport.addEventListener("pointerdown", event => {
     if (event.target.closest(".location-card, .map-controls, .block-bar")) return;
@@ -255,6 +343,13 @@ function createMapViewer(wrapper, floorKey, route) {
     pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
     dragMoved = false;
     pinchDistance = 0;
+    pinchAngle = null;
+    rotating = event.pointerType === "mouse" && (event.button === 2 || event.shiftKey);
+  });
+
+  // Right-drag rotates, so keep the browser menu off the map.
+  viewport.addEventListener("contextmenu", event => {
+    if (!event.target.closest(".location-card")) event.preventDefault();
   });
 
   window.addEventListener("pointermove", event => {
@@ -262,17 +357,21 @@ function createMapViewer(wrapper, floorKey, route) {
     if (!last) return;
 
     const current = { x: event.clientX, y: event.clientY };
+    const rect = viewport.getBoundingClientRect();
 
+    // Two fingers: pinch to zoom, twist to rotate, around the midpoint.
     if (pointers.size === 2) {
       pointers.set(event.pointerId, current);
       const [a, b] = [...pointers.values()];
       const distance = Math.hypot(a.x - b.x, a.y - b.y);
-      const rect = viewport.getBoundingClientRect();
+      const angle = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+      const mx = (a.x + b.x) / 2 - rect.left;
+      const my = (a.y + b.y) / 2 - rect.top;
 
-      if (pinchDistance) {
-        zoomAt(distance / pinchDistance, (a.x + b.x) / 2 - rect.left, (a.y + b.y) / 2 - rect.top);
-      }
+      if (pinchDistance) zoomAt(distance / pinchDistance, mx, my);
+      if (pinchAngle !== null) rotateAt(wrapDeg(angle - pinchAngle), mx, my);
       pinchDistance = distance;
+      pinchAngle = angle;
       dragMoved = true;
       return;
     }
@@ -283,19 +382,32 @@ function createMapViewer(wrapper, floorKey, route) {
     if (!dragMoved && Math.hypot(dx, dy) < 4) return;
 
     dragMoved = true;
+    viewport.classList.add("dragging");
+    pointers.set(event.pointerId, current);
+
+    if (rotating) {   // turn the map like a steering wheel around the screen centre
+      rotateAt(wrapDeg(angleAround(current, rect) - angleAround(last, rect)),
+        viewport.clientWidth / 2, viewport.clientHeight / 2);
+      return;
+    }
+
     touched = true;
     autoFit = null;
-    viewport.classList.add("dragging");
-    view.x += dx;
-    view.y += dy;
-    pointers.set(event.pointerId, current);
+    const d = turn(dx, dy, -view.rot);   // screen movement -> unrotated frame
+    view.x += d.x;
+    view.y += d.y;
     apply();
   });
 
   const endPointer = event => {
+    if (!pointers.has(event.pointerId)) return;
+    const wasTurning = rotating || pinchAngle !== null;
     pointers.delete(event.pointerId);
     pinchDistance = 0;
+    pinchAngle = null;
+    rotating = false;
     viewport.classList.remove("dragging");
+    if (wasTurning) snapNorth();
   };
   window.addEventListener("pointerup", endPointer);
   window.addEventListener("pointercancel", endPointer);
@@ -349,8 +461,7 @@ function createMapViewer(wrapper, floorKey, route) {
     const visible = [];
 
     markers.forEach(m => {
-      const sx = view.x + m.fx * vw * z;
-      const sy = view.y + m.fy * stageHeight() * z;
+      const { x: sx, y: sy } = toScreen(view.x + m.fx * vw * z, view.y + m.fy * stageHeight() * z);
       const inView = sx > -30 && sx < vw + 30 && sy > -30 && sy < vh + 30;
       const show = !m.skip && inView && z >= ICON_MIN_ZOOM[m.priority];
 
