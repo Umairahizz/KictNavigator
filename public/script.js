@@ -65,9 +65,77 @@ window.addEventListener("DOMContentLoaded", async () => {
     radio.addEventListener("change", () => {
       document.querySelectorAll(".route-choice").forEach(el => el.classList.remove("active"));
       radio.closest(".route-choice").classList.add("active");
+      updatePrefHint();
     });
   });
+  updatePrefHint();
 });
+
+const PREF_HINTS = {
+  any: "Shortest time. May use stairs or the elevator.",
+  stairs: "Uses stairs between floors. Not step-free.",
+  elevator: "Uses the elevator between floors. Step-free."
+};
+
+function updatePrefHint() {
+  const hint = $("prefHint");
+  const chosen = document.querySelector('input[name="routePreference"]:checked');
+  if (!hint || !chosen) return;
+  hint.textContent = state.accessibility
+    ? "Accessibility Mode is on: step-free routes using the elevator only."
+    : PREF_HINTS[chosen.value];
+}
+
+/* ---------- Form messages ---------- */
+
+// Shows a problem right above the form fields (the directions panel can be off-screen on phones).
+function showFormError(message, fieldId) {
+  const box = $("formError");
+  box.innerHTML = `<i class="fas fa-triangle-exclamation" aria-hidden="true"></i> <span>${escapeHtml(message)}</span>`;
+  box.hidden = false;
+  document.querySelectorAll(".field.invalid").forEach(f => f.classList.remove("invalid"));
+  if (fieldId) {
+    const input = $(fieldId);
+    input.closest(".field").classList.add("invalid");
+    input.focus({ preventScroll: false });
+  }
+}
+
+function clearFormError() {
+  const box = $("formError");
+  if (box) box.hidden = true;
+  document.querySelectorAll(".field.invalid").forEach(f => f.classList.remove("invalid"));
+}
+
+/* ---------- Choose a location on the map ---------- */
+
+function pickOnMap(type) {
+  state.pickTarget = type;
+  hideAllSearchResults();
+  clearFormError();
+
+  const word = type === "start" ? "start" : "destination";
+  const banner = $("pickBanner");
+  banner.innerHTML = `<i class="fas fa-hand-pointer" aria-hidden="true"></i>
+    <span><strong>Choose your ${word} on the map.</strong> Pick a level, tap a room, then press <b>${type === "start" ? "Start here" : "Go here"}</b>.</span>
+    <button type="button" onclick="cancelPickOnMap()">Cancel</button>`;
+  banner.dataset.type = type;
+  banner.hidden = false;
+
+  state.mapVisible = true;
+  applyMapVisibility();
+  // No level open yet (or the building overview): jump to the first level so rooms can be tapped.
+  if (state.mapFilter === "all" || (state.routeGenerated && !state.routeFloors.has(state.mapFilter))) {
+    if (state.routeGenerated) resetFloorButtonsBeforeRoute();
+    filterFloorMap("1", true);
+  }
+  document.querySelector(".maps-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function cancelPickOnMap() {
+  state.pickTarget = "";
+  $("pickBanner").hidden = true;
+}
 
 /* ---------- Toggles ---------- */
 
@@ -109,6 +177,7 @@ function swapLocations() {
     [a.value, b.value] = [b.value, a.value];
   });
   [state.picked.start, state.picked.end] = [state.picked.end, state.picked.start];
+  clearFormError();
   resetFloorButtonsBeforeRoute();
 }
 
@@ -120,6 +189,7 @@ function setAccessibility(on, save = true) {
 
   setChip("accessibilityBtn", "fa-wheelchair", "Accessibility Mode", on);
   renderContrast();
+  updatePrefHint();
 
   if (on) {
     // Accessible routes avoid stairs, so lock the preference to elevator.
@@ -205,6 +275,8 @@ function selectLocation(type, location) {
   $(type + "Search").value = location.label;
   $(type).value = location.id;
   $(type + "Results").style.display = "none";
+  clearFormError();
+  cancelPickOnMap();
 
   state.picked[type] = location.id;
   state.lastPick = type;
@@ -476,14 +548,22 @@ async function findRoute() {
   const chosen = document.querySelector('input[name="routePreference"]:checked');
   const preference = state.accessibility ? "elevator" : (chosen ? chosen.value : "any");
 
+  clearFormError();
+
   if (!start || !end) {
-    showOutput('<i class="fas fa-triangle-exclamation"></i> Please search and choose both start location and destination.');
+    const missing = !start ? "start" : "end";
+    const typed = $(missing + "Search").value.trim();
+    showFormError(
+      typed
+        ? `Please pick "${typed}" from the list of results, or choose it on the map.`
+        : `Please choose your ${missing === "start" ? "start location" : "destination"}.`,
+      missing + "Search");
     resetFloorButtonsBeforeRoute();
     return;
   }
 
   if (start === end) {
-    showOutput('<i class="fas fa-triangle-exclamation"></i> Start and destination are the same. Please choose different locations.');
+    showFormError("Start and destination are the same. Please choose two different places.", "endSearch");
     resetFloorButtonsBeforeRoute();
     return;
   }
@@ -774,7 +854,7 @@ function clearRoute() {
   showOutput(`
     <div class="empty-state">
       <i class="fas fa-signs-post"></i>
-      <p>Choose a start and destination, then press <strong>Find route</strong>.</p>
+      <p>Set your <strong>start</strong> and <strong>destination</strong>, then press <strong>Find route</strong>. Your step-by-step directions will appear here.</p>
     </div>`);
 }
 
@@ -819,21 +899,25 @@ let scanStream = null;
 
 async function openQrScanner() {
   const modal = $("scanModal"), video = $("scanVideo"), msg = $("scanMsg");
-  msg.textContent = "Point the camera at a KICT QR code.";
+  msg.textContent = "Point the camera at a QR code on a wall or door sign.";
 
   if (!navigator.mediaDevices?.getUserMedia) {
-    alert("Camera scanning needs a secure (https) connection. You can also scan with your phone's normal camera, or search for your start below.");
+    scanProblem("Camera scanning needs a secure (https) connection and a supported browser. You can scan with your phone's normal camera app instead, or type your start location.");
     return;
   }
 
   try {
-    scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
-  } catch {
-    alert("Could not use the camera. Allow camera access, or search for your start below.");
+    scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: "environment" } }, audio: false });
+  } catch (err) {
+    scanProblem(err && err.name === "NotAllowedError"
+      ? "Camera access was blocked. Allow the camera in your browser settings and try again, or type your start location."
+      : "No camera could be started on this device. Type your start location instead.");
     return;
   }
 
+  scanReturnFocus = document.activeElement;
   modal.hidden = false;
+  $("scanClose").focus();
   video.srcObject = scanStream;
   await video.play().catch(() => {});
 
@@ -883,7 +967,22 @@ function closeQrScanner() {
   scanStream = null;
   $("scanVideo").srcObject = null;
   $("scanModal").hidden = true;
+  if (scanReturnFocus && scanReturnFocus.focus) scanReturnFocus.focus();
+  scanReturnFocus = null;
 }
+
+let scanReturnFocus = null;
+
+// Camera trouble is explained in the planner (no pop-up), and the search box stays ready to use.
+function scanProblem(message) {
+  const banner = $("qrBanner");
+  banner.innerHTML = `<i class="fas fa-circle-exclamation" aria-hidden="true"></i> <span>${escapeHtml(message)}</span>`;
+  banner.classList.add("error");
+  banner.hidden = false;
+  $("startSearch").focus();
+}
+
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("scanModal").hidden) closeQrScanner(); });
 
 const CONTRAST_KEY = "kict.contrast";
 const TEXT_KEY = "kict.textsize";

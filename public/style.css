@@ -2931,3 +2931,253 @@ body { background: var(--bg); background-image: radial-gradient(900px 520px at 1
 /* Directions: start step green, destination step red (same as the map pins). */
 .direction-step.is-start .direction-icon { color: #3f9b68; background: color-mix(in srgb, #3f9b68 16%, var(--surface)); border-color: #3f9b68; }
 .direction-step.is-end .direction-icon { color: #c4505a; background: color-mix(in srgb, #c4505a 14%, var(--surface)); border-color: #c4505a; }
+
+
+/* ============ Usability pass: clearer planner, compact hero, friendlier scanner ============ */
+
+/* Hero: shorter, so the planner is visible without scrolling. */
+.hero { padding: clamp(28px, 4.5vw, 52px) clamp(16px, 4vw, 40px) clamp(96px, 9vw, 120px); }
+.hero h1 { font-size: clamp(32px, 4.6vw, 56px); max-width: 14em; }
+.hero-sub { margin-top: 12px; font-size: 17px; max-width: 34em; }
+.hero-stats { margin-top: 20px; }
+.arches { opacity: 0.55; transform: scale(0.8); transform-origin: right bottom; }
+
+/* Start / destination fields: numbered, sentence-case labels. */
+.locations .field > label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.locations .field > label small { color: var(--muted); font-size: 13px; font-weight: 500; }
+.step-no {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  color: #fff;
+  background: var(--ok);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 800;
+}
+.step-no.to { background: var(--danger); }
+.field-from .input:focus { border-color: var(--ok); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ok) 18%, transparent); }
+.field-to .input:focus { border-color: var(--danger); box-shadow: 0 0 0 4px color-mix(in srgb, var(--danger) 16%, transparent); }
+.input { height: 48px; }
+
+/* Ways to set a location. */
+.set-methods { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.method-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 14px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.method-btn i { color: var(--accent); }
+.method-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+#scanBtn { border-color: var(--pop); }
+#scanBtn i { color: var(--pop); }
+#scanBtn:hover { background: var(--pop-soft); }
+.method-btn:focus-visible, .swap-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Swap sits between the two fields instead of floating over them. */
+.locations .swap-btn {
+  position: static;
+  align-self: center;
+  margin: -6px 0;
+  transform: none;
+}
+.locations .swap-btn i { transform: rotate(90deg); transition: transform 0.25s; }
+.locations .swap-btn:hover { transform: none; }
+.locations .swap-btn:hover i { transform: rotate(270deg); }
+
+/* Route type hint and messages. */
+.pref-hint { margin: 8px 2px 0; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.form-error {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  color: #7f1d1d;
+  background: #fdecec;
+  border: 1px solid #f3b8b8;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.form-error[hidden] { display: none; }
+.field.invalid .input { border-color: var(--danger); }
+@media (prefers-color-scheme: dark) {
+  .form-error { color: #fecaca; background: #3b1517; border-color: #7f2a2f; }
+}
+
+/* "Choose on map" banner above the floor plan. */
+.pick-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 12px 0;
+  padding: 10px 14px;
+  color: var(--ink);
+  background: var(--pop-soft);
+  border: 1.5px solid var(--pop);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.pick-banner[hidden] { display: none; }
+.pick-banner i { color: var(--pop); }
+.pick-banner span { flex: 1; }
+.pick-banner button {
+  min-height: 36px;
+  padding: 0 12px;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.card-actions .wanted { outline: 3px solid var(--pop); outline-offset: 2px; }
+
+/* QR scanner. */
+.scan-box h2 { margin: 4px 0 10px; font-size: 18px; }
+.scan-frame { position: relative; }
+.scan-guide {
+  position: absolute;
+  inset: 18%;
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  border-radius: 18px;
+  box-shadow: 0 0 0 999px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  clip-path: inset(-999px);
+}
+.scan-frame video { display: block; }
+#scanMsg { margin: 12px 4px 4px; font-size: 14.5px; line-height: 1.4; }
+.scan-close { color: #111; background: #fff; min-width: 120px; }
+.scan-close:focus-visible { outline: 3px solid var(--pop); outline-offset: 2px; }
+
+/* Directions: roomier steps. */
+.direction-text { line-height: 1.35; }
+
+@media (max-width: 700px) {
+  .hero { padding: 18px 16px 56px; }
+  .hero h1 { font-size: clamp(26px, 8vw, 32px); }
+  .hero-sub { font-size: 14.5px; margin-top: 8px; }
+  .hero-stats, .arches { display: none; }
+  .eyebrow { margin-bottom: 10px; }
+  .layout { margin-top: -30px; }
+  .set-methods .method-btn { flex: 1 1 calc(50% - 4px); justify-content: center; }
+  .pick-banner { margin: 10px 10px 0; flex-wrap: wrap; }
+  .pick-banner span { flex: 1 1 100%; order: 2; }
+  .pick-banner button { margin-left: auto; order: 1; }
+}
+@media (max-width: 380px) {
+  .locations .field > label small { display: none; }
+}
+
+/* Sticky top bar: keep scrolled-to sections clear of it. */
+.planner, .maps-panel, .route-summary, .directions { scroll-margin-top: 92px; }
+
+/* Top bar never wraps its labels. */
+.brand, .topnav a, .nav-report { white-space: nowrap; }
+@media (max-width: 960px) {
+  .brand-mark { display: none; }
+  .map-hint { display: none; }
+}
+@media (max-width: 560px) {
+  .topnav a:not(.active) span, .nav-report span { display: none; }
+  .topnav { gap: 2px; }
+}
+
+@media (min-width: 961px) {
+  .hero { padding-top: 26px; padding-bottom: 92px; }
+  .hero h1 { max-width: none; font-size: clamp(34px, 3.8vw, 48px); }
+  .hero-sub { margin-top: 8px; font-size: 16px; }
+  .hero-stats { margin-top: 14px; }
+  .hero-stats span { padding: 6px 14px; font-size: 13px; }
+  .eyebrow { margin-bottom: 12px; }
+}
+
+/* FROM / TO: numbered labels, Scan QR beside FROM, swap centred between the fields. */
+.locations { gap: 10px; }
+.locations .field > .field-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.locations .field-head > label { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.method-btn.small { min-height: 32px; padding: 0 12px; font-size: 12.5px; }
+.locations .swap-btn { margin: 0 auto; }
+@media (pointer: coarse), (max-width: 960px) { .method-btn.small { min-height: 44px; } }
+
+/* ---- Planner spacing: one rhythm (8 / 16 / 20px) for the whole panel ---- */
+.locations { gap: 0; margin-bottom: 20px; }
+.locations .field > .field-head { height: 36px; margin-bottom: 6px; }
+.locations .step-no { width: 24px; height: 24px; line-height: 1; }
+.locations .field-head > label { line-height: 24px; }
+.locations .input { width: 100%; height: 48px; padding: 0 14px 0 40px; }
+.locations .field-icon { left: 15px; width: 16px; text-align: center; }
+.locations .swap-btn { margin: 8px auto; flex: none; }
+.planner .field + .chips, .planner .field + .field { margin-top: 0; }
+.planner > .field { margin-bottom: 16px; }
+.planner .label { margin-bottom: 8px; }
+.pref-hint { margin: 8px 0 0; }
+.planner .chips { margin-bottom: 16px; gap: 8px; }
+.planner > .btn-primary { margin-top: 0; }
+@media (max-width: 700px) {
+  .locations { margin-bottom: 18px; }
+  .planner .chip { flex: 1 1 100%; }
+}
+@media (pointer: coarse), (max-width: 960px) { .locations .field > .field-head { height: 44px; margin-bottom: 4px; } .locations .swap-btn { margin: 6px auto; } }
+.planner > .locations { margin-bottom: 24px; }
+
+/* ---- Compact planner: tight inside groups, more room between groups ---- */
+.planner > .panel-head { padding: 12px 20px; margin-bottom: 12px; }
+.planner .panel-head h2 { font-size: 18px; }
+.planner > .locations { margin-bottom: 14px; }
+.planner .locations .field > .field-head { height: 28px; margin-bottom: 4px; }
+.planner .locations .step-no { width: 22px; height: 22px; font-size: 12px; }
+.planner .locations .field-head > label { line-height: 22px; font-size: 12.5px; }
+.planner .method-btn.small { min-height: 28px; padding: 0 11px; font-size: 12px; }
+.planner .locations .input { height: 42px; }
+.planner .locations .swap-btn { width: 30px; height: 30px; min-height: 0; min-width: 0; margin: 4px auto; font-size: 12px; }
+.planner > .field { margin-bottom: 12px; }
+.planner .label { margin-bottom: 6px; }
+.planner .segmented { padding: 3px; }
+.planner .field .route-choice { min-height: 36px; padding-block: 0; }
+.pref-hint { margin: 6px 0 0; font-size: 12.5px; line-height: 1.35; }
+.planner .chips { gap: 6px; margin-bottom: 12px; }
+.planner .chip { min-height: 36px; padding-block: 0; font-size: 13px; }
+.planner > .btn-primary { height: 44px; }
+.planner > :last-child { margin-bottom: 16px; }
+
+@media (pointer: coarse), (max-width: 960px) {
+  .planner .locations .field > .field-head { height: 36px; }
+  .planner .method-btn.small { min-height: 36px; }
+  .planner .locations .swap-btn { width: 36px; height: 36px; margin: 2px auto; }
+  .planner .chip, .planner .field .route-choice { min-height: 40px; }
+  .planner > .btn-primary { height: 46px; }
+}
+@media (max-width: 700px) {
+  .planner > .panel-head { padding: 10px 16px; margin-bottom: 8px; }
+}
+
+/* Swap button: equal breathing room above (search bar) and below (TO label). */
+.planner .locations .swap-btn { margin: 10px auto 7px; box-shadow: 0 1px 3px rgba(57, 46, 38, 0.12); }
+@media (pointer: coarse), (max-width: 960px) { .planner .locations .swap-btn { margin: 9px auto 2px; } }

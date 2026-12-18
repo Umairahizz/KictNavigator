@@ -900,8 +900,8 @@ function createMapViewer(wrapper, floorKey, route) {
         <p class="card-desc">${escapeHtml(details.description)}</p>
         ${details.tags.length ? `<div class="card-tags">${details.tags.map(t => `<span>${escapeHtml(t)}</span>`).join("")}</div>` : ""}
         <div class="card-actions">
-          <button type="button" class="act-start" data-set="start"><i class="fas fa-map-marker-alt"></i> Start here</button>
-          <button type="button" class="act-end" data-set="end"><i class="fas fa-flag-checkered"></i> Go here</button>
+          <button type="button" class="act-start${state.pickTarget === "start" ? " wanted" : ""}" data-set="start"><i class="fas fa-map-marker-alt"></i> Start here</button>
+          <button type="button" class="act-end${state.pickTarget === "end" ? " wanted" : ""}" data-set="end"><i class="fas fa-flag-checkered"></i> Go here</button>
         </div>
         <button type="button" class="card-report" data-report><i class="fas fa-flag"></i> Report a problem here</button>
       </div>`;
@@ -915,7 +915,7 @@ function createMapViewer(wrapper, floorKey, route) {
         selectLocation(btn.dataset.set, location);
         $("output").innerHTML =
           `<div class="empty-state"><i class="fas fa-location-dot"></i><p><strong>${escapeHtml(location.label)}</strong> set as your ${btn.dataset.set === "start" ? "start location" : "destination"}.</p></div>`;
-        document.querySelector(".planner").scrollIntoView({ behavior: "smooth", block: "center" });
+        if (window.matchMedia("(max-width: 960px)").matches) document.querySelector(".planner").scrollIntoView({ behavior: "smooth", block: "center" });
       };
     });
 
